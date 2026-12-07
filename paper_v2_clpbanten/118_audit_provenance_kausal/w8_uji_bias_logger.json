@@ -1,0 +1,200 @@
+[
+ {
+  "situs": "banten",
+  "var": "tekanan",
+  "slot_terkoreksi": 192431,
+  "replikasi_r": 0.89326,
+  "replikasi_sama_tol": 0.9884,
+  "konstanta_tekanan": 3.25,
+  "granger_n": 16905,
+  "r_parsial_bias_vs_depan": 0.738,
+  "kalibrasi_terpusat_bocor": 0.838
+ },
+ {
+  "situs": "banten",
+  "var": "angin",
+  "slot_terkoreksi": 200818,
+  "replikasi_r": 0.62353,
+  "replikasi_sama_tol": 0.0,
+  "konstanta_tekanan": null,
+  "granger_n": 8970,
+  "r_parsial_bias_vs_depan": -0.014,
+  "kalibrasi_terpusat_bocor": 0.478
+ },
+ {
+  "situs": "bengkulu",
+  "var": "suhu",
+  "slot_terkoreksi": 208735,
+  "replikasi_r": 0.99077,
+  "replikasi_sama_tol": 0.8816,
+  "konstanta_tekanan": null,
+  "granger_n": 17925,
+  "r_parsial_bias_vs_depan": 0.308,
+  "kalibrasi_terpusat_bocor": 0.508
+ },
+ {
+  "situs": "bengkulu",
+  "var": "rh",
+  "slot_terkoreksi": 209456,
+  "replikasi_r": 0.998,
+  "replikasi_sama_tol": 0.7484,
+  "konstanta_tekanan": null,
+  "granger_n": 18119,
+  "r_parsial_bias_vs_depan": 0.091,
+  "kalibrasi_terpusat_bocor": 0.643
+ },
+ {
+  "situs": "bengkulu",
+  "var": "tekanan",
+  "slot_terkoreksi": 162873,
+  "replikasi_r": 0.98231,
+  "replikasi_sama_tol": 0.8277,
+  "konstanta_tekanan": 1.023,
+  "granger_n": 11878,
+  "r_parsial_bias_vs_depan": 0.071,
+  "kalibrasi_terpusat_bocor": 0.768
+ },
+ {
+  "situs": "bengkulu",
+  "var": "angin",
+  "slot_terkoreksi": 171023,
+  "replikasi_r": 0.22121,
+  "replikasi_sama_tol": 0.8592,
+  "konstanta_tekanan": null,
+  "granger_n": 12727,
+  "r_parsial_bias_vs_depan": 0.042,
+  "kalibrasi_terpusat_bocor": 0.681
+ },
+ {
+  "situs": "jogja",
+  "var": "suhu",
+  "slot_terkoreksi": 209375,
+  "replikasi_r": 0.99136,
+  "replikasi_sama_tol": 0.8875,
+  "konstanta_tekanan": null,
+  "granger_n": 18411,
+  "r_parsial_bias_vs_depan": 0.369,
+  "kalibrasi_terpusat_bocor": 0.71
+ },
+ {
+  "situs": "jogja",
+  "var": "rh",
+  "slot_terkoreksi": 209395,
+  "replikasi_r": 0.99328,
+  "replikasi_sama_tol": 0.511,
+  "konstanta_tekanan": null,
+  "granger_n": 18359,
+  "r_parsial_bias_vs_depan": 0.143,
+  "kalibrasi_terpusat_bocor": 0.73
+ },
+ {
+  "situs": "jogja",
+  "var": "tekanan",
+  "slot_terkoreksi": 208596,
+  "replikasi_r": 0.99548,
+  "replikasi_sama_tol": 0.7174,
+  "konstanta_tekanan": 0.269,
+  "granger_n": 17423,
+  "r_parsial_bias_vs_depan": -0.092,
+  "kalibrasi_terpusat_bocor": 0.739
+ },
+ {
+  "situs": "jogja",
+  "var": "angin",
+  "slot_terkoreksi": 209205,
+  "replikasi_r": 0.99126,
+  "replikasi_sama_tol": 0.9494,
+  "konstanta_tekanan": null,
+  "granger_n": 14330,
+  "r_parsial_bias_vs_depan": 0.061,
+  "kalibrasi_terpusat_bocor": 0.553
+ },
+ {
+  "situs": "kalbar",
+  "var": "suhu",
+  "slot_terkoreksi": 209715,
+  "replikasi_r": 0.99991,
+  "replikasi_sama_tol": 0.9452,
+  "konstanta_tekanan": null,
+  "granger_n": 18819,
+  "r_parsial_bias_vs_depan": 0.053,
+  "kalibrasi_terpusat_bocor": 0.73
+ },
+ {
+  "situs": "kalbar",
+  "var": "rh",
+  "slot_terkoreksi": 209766,
+  "replikasi_r": 0.9994,
+  "replikasi_sama_tol": 0.8798,
+  "konstanta_tekanan": null,
+  "granger_n": 18868,
+  "r_parsial_bias_vs_depan": -0.064,
+  "kalibrasi_terpusat_bocor": 0.684
+ },
+ {
+  "situs": "kalbar",
+  "var": "tekanan",
+  "slot_terkoreksi": 209253,
+  "replikasi_r": 1.0,
+  "replikasi_sama_tol": 1.0,
+  "konstanta_tekanan": 0.546,
+  "granger_n": 18810,
+  "r_parsial_bias_vs_depan": 0.006,
+  "kalibrasi_terpusat_bocor": 0.777
+ },
+ {
+  "situs": "kalbar",
+  "var": "angin",
+  "slot_terkoreksi": 208578,
+  "replikasi_r": 0.99901,
+  "replikasi_sama_tol": 0.953,
+  "konstanta_tekanan": null,
+  "granger_n": 13732,
+  "r_parsial_bias_vs_depan": -0.095,
+  "kalibrasi_terpusat_bocor": 0.628
+ },
+ {
+  "situs": "semarang",
+  "var": "suhu",
+  "slot_terkoreksi": 206581,
+  "replikasi_r": 0.76891,
+  "replikasi_sama_tol": 0.6583,
+  "konstanta_tekanan": null,
+  "granger_n": 20893,
+  "r_parsial_bias_vs_depan": 0.188,
+  "kalibrasi_terpusat_bocor": 0.589
+ },
+ {
+  "situs": "semarang",
+  "var": "rh",
+  "slot_terkoreksi": 207935,
+  "replikasi_r": 0.94049,
+  "replikasi_sama_tol": 0.3328,
+  "konstanta_tekanan": null,
+  "granger_n": 21153,
+  "r_parsial_bias_vs_depan": 0.408,
+  "kalibrasi_terpusat_bocor": 0.717
+ },
+ {
+  "situs": "semarang",
+  "var": "tekanan",
+  "slot_terkoreksi": 209533,
+  "replikasi_r": 0.99389,
+  "replikasi_sama_tol": 0.9314,
+  "konstanta_tekanan": 0.535,
+  "granger_n": 22886,
+  "r_parsial_bias_vs_depan": 0.177,
+  "kalibrasi_terpusat_bocor": 0.671
+ },
+ {
+  "situs": "semarang",
+  "var": "angin",
+  "slot_terkoreksi": 208215,
+  "replikasi_r": 0.92034,
+  "replikasi_sama_tol": 0.6976,
+  "konstanta_tekanan": null,
+  "granger_n": 14385,
+  "r_parsial_bias_vs_depan": 0.064,
+  "kalibrasi_terpusat_bocor": 0.823
+ }
+]

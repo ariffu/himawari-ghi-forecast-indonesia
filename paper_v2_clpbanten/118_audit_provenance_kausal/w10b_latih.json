@@ -1,0 +1,750 @@
+{
+ "metrik": [
+  {
+   "situs": "banten",
+   "varian": "v610",
+   "model": "LightGBM",
+   "n_uji": 24670,
+   "R2": 0.84459,
+   "RMSE": 98.738,
+   "skill": 0.24501,
+   "reproduksi_naskah_maks_abs": 0.0
+  },
+  {
+   "situs": "banten",
+   "varian": "v610",
+   "model": "XGBoost",
+   "n_uji": 24670,
+   "R2": 0.8458,
+   "RMSE": 98.352,
+   "skill": 0.24796,
+   "reproduksi_naskah_maks_abs": 0.0
+  },
+  {
+   "situs": "banten",
+   "varian": "kausal",
+   "model": "LightGBM",
+   "n_uji": 24670,
+   "R2": 0.8453,
+   "RMSE": 98.509,
+   "skill": 0.24676
+  },
+  {
+   "situs": "banten",
+   "varian": "kausal",
+   "model": "XGBoost",
+   "n_uji": 24670,
+   "R2": 0.84564,
+   "RMSE": 98.401,
+   "skill": 0.24759
+  },
+  {
+   "situs": "banten",
+   "varian": "tanpa_meteo",
+   "model": "LightGBM",
+   "n_uji": 24670,
+   "R2": 0.8409,
+   "RMSE": 99.902,
+   "skill": 0.23611
+  },
+  {
+   "situs": "banten",
+   "varian": "tanpa_meteo",
+   "model": "XGBoost",
+   "n_uji": 24670,
+   "R2": 0.84058,
+   "RMSE": 100.004,
+   "skill": 0.23534
+  },
+  {
+   "situs": "bengkulu",
+   "varian": "v610",
+   "model": "LightGBM",
+   "n_uji": 24714,
+   "R2": 0.90753,
+   "RMSE": 90.255,
+   "skill": 0.24522,
+   "reproduksi_naskah_maks_abs": 0.0
+  },
+  {
+   "situs": "bengkulu",
+   "varian": "v610",
+   "model": "XGBoost",
+   "n_uji": 24714,
+   "R2": 0.90587,
+   "RMSE": 91.064,
+   "skill": 0.23845,
+   "reproduksi_naskah_maks_abs": 0.0
+  },
+  {
+   "situs": "bengkulu",
+   "varian": "kausal",
+   "model": "LightGBM",
+   "n_uji": 24714,
+   "R2": 0.90785,
+   "RMSE": 90.098,
+   "skill": 0.24653
+  },
+  {
+   "situs": "bengkulu",
+   "varian": "kausal",
+   "model": "XGBoost",
+   "n_uji": 24714,
+   "R2": 0.90606,
+   "RMSE": 90.972,
+   "skill": 0.23922
+  },
+  {
+   "situs": "bengkulu",
+   "varian": "tanpa_meteo",
+   "model": "LightGBM",
+   "n_uji": 24714,
+   "R2": 0.90571,
+   "RMSE": 91.141,
+   "skill": 0.23781
+  },
+  {
+   "situs": "bengkulu",
+   "varian": "tanpa_meteo",
+   "model": "XGBoost",
+   "n_uji": 24714,
+   "R2": 0.90746,
+   "RMSE": 90.292,
+   "skill": 0.24491
+  },
+  {
+   "situs": "jambi",
+   "varian": "v610",
+   "model": "LightGBM",
+   "n_uji": 24758,
+   "R2": 0.87713,
+   "RMSE": 89.974,
+   "skill": 0.3143,
+   "reproduksi_naskah_maks_abs": 0.0
+  },
+  {
+   "situs": "jambi",
+   "varian": "v610",
+   "model": "XGBoost",
+   "n_uji": 24758,
+   "R2": 0.87628,
+   "RMSE": 90.283,
+   "skill": 0.31194,
+   "reproduksi_naskah_maks_abs": 0.0
+  },
+  {
+   "situs": "jambi",
+   "varian": "kausal",
+   "model": "LightGBM",
+   "n_uji": 24758,
+   "R2": 0.87713,
+   "RMSE": 89.974,
+   "skill": 0.3143
+  },
+  {
+   "situs": "jambi",
+   "varian": "kausal",
+   "model": "XGBoost",
+   "n_uji": 24758,
+   "R2": 0.87628,
+   "RMSE": 90.283,
+   "skill": 0.31194
+  },
+  {
+   "situs": "jambi",
+   "varian": "tanpa_meteo",
+   "model": "LightGBM",
+   "n_uji": 24758,
+   "R2": 0.87704,
+   "RMSE": 90.008,
+   "skill": 0.31404
+  },
+  {
+   "situs": "jambi",
+   "varian": "tanpa_meteo",
+   "model": "XGBoost",
+   "n_uji": 24758,
+   "R2": 0.87655,
+   "RMSE": 90.185,
+   "skill": 0.31269
+  },
+  {
+   "situs": "jogja",
+   "varian": "v610",
+   "model": "LightGBM",
+   "n_uji": 24750,
+   "R2": 0.86874,
+   "RMSE": 103.177,
+   "skill": 0.29659,
+   "reproduksi_naskah_maks_abs": 0.0
+  },
+  {
+   "situs": "jogja",
+   "varian": "v610",
+   "model": "XGBoost",
+   "n_uji": 24750,
+   "R2": 0.86928,
+   "RMSE": 102.965,
+   "skill": 0.29803,
+   "reproduksi_naskah_maks_abs": 0.0
+  },
+  {
+   "situs": "jogja",
+   "varian": "kausal",
+   "model": "LightGBM",
+   "n_uji": 24750,
+   "R2": 0.86909,
+   "RMSE": 103.039,
+   "skill": 0.29753
+  },
+  {
+   "situs": "jogja",
+   "varian": "kausal",
+   "model": "XGBoost",
+   "n_uji": 24750,
+   "R2": 0.86915,
+   "RMSE": 103.015,
+   "skill": 0.29769
+  },
+  {
+   "situs": "jogja",
+   "varian": "tanpa_meteo",
+   "model": "LightGBM",
+   "n_uji": 24750,
+   "R2": 0.86741,
+   "RMSE": 103.7,
+   "skill": 0.29302
+  },
+  {
+   "situs": "jogja",
+   "varian": "tanpa_meteo",
+   "model": "XGBoost",
+   "n_uji": 24750,
+   "R2": 0.86743,
+   "RMSE": 103.689,
+   "skill": 0.2931
+  },
+  {
+   "situs": "kalbar",
+   "varian": "v610",
+   "model": "LightGBM",
+   "n_uji": 24724,
+   "R2": 0.8968,
+   "RMSE": 98.583,
+   "skill": 0.27276,
+   "reproduksi_naskah_maks_abs": 0.0
+  },
+  {
+   "situs": "kalbar",
+   "varian": "v610",
+   "model": "XGBoost",
+   "n_uji": 24724,
+   "R2": 0.89754,
+   "RMSE": 98.231,
+   "skill": 0.27535,
+   "reproduksi_naskah_maks_abs": 0.0
+  },
+  {
+   "situs": "kalbar",
+   "varian": "kausal",
+   "model": "LightGBM",
+   "n_uji": 24724,
+   "R2": 0.89708,
+   "RMSE": 98.451,
+   "skill": 0.27373
+  },
+  {
+   "situs": "kalbar",
+   "varian": "kausal",
+   "model": "XGBoost",
+   "n_uji": 24724,
+   "R2": 0.89755,
+   "RMSE": 98.225,
+   "skill": 0.2754
+  },
+  {
+   "situs": "kalbar",
+   "varian": "tanpa_meteo",
+   "model": "LightGBM",
+   "n_uji": 24724,
+   "R2": 0.89538,
+   "RMSE": 99.261,
+   "skill": 0.26776
+  },
+  {
+   "situs": "kalbar",
+   "varian": "tanpa_meteo",
+   "model": "XGBoost",
+   "n_uji": 24724,
+   "R2": 0.89617,
+   "RMSE": 98.882,
+   "skill": 0.27055
+  },
+  {
+   "situs": "semarang",
+   "varian": "v610",
+   "model": "LightGBM",
+   "n_uji": 24730,
+   "R2": 0.9014,
+   "RMSE": 90.224,
+   "skill": 0.20807,
+   "reproduksi_naskah_maks_abs": 0.0
+  },
+  {
+   "situs": "semarang",
+   "varian": "v610",
+   "model": "XGBoost",
+   "n_uji": 24730,
+   "R2": 0.90161,
+   "RMSE": 90.128,
+   "skill": 0.20891,
+   "reproduksi_naskah_maks_abs": 0.0
+  },
+  {
+   "situs": "semarang",
+   "varian": "kausal",
+   "model": "LightGBM",
+   "n_uji": 24730,
+   "R2": 0.90124,
+   "RMSE": 90.298,
+   "skill": 0.20742
+  },
+  {
+   "situs": "semarang",
+   "varian": "kausal",
+   "model": "XGBoost",
+   "n_uji": 24730,
+   "R2": 0.90186,
+   "RMSE": 90.017,
+   "skill": 0.20989
+  },
+  {
+   "situs": "semarang",
+   "varian": "tanpa_meteo",
+   "model": "LightGBM",
+   "n_uji": 24730,
+   "R2": 0.90142,
+   "RMSE": 90.218,
+   "skill": 0.20812
+  },
+  {
+   "situs": "semarang",
+   "varian": "tanpa_meteo",
+   "model": "XGBoost",
+   "n_uji": 24730,
+   "R2": 0.90148,
+   "RMSE": 90.188,
+   "skill": 0.20839
+  }
+ ],
+ "beda_vs_v610": [
+  {
+   "situs": "banten",
+   "model": "LightGBM",
+   "varian": "kausal",
+   "dR2": 0.00072,
+   "dR2_CI95": [
+    -0.00034,
+    0.00178
+   ],
+   "dRMSE": -0.229,
+   "dRMSE_CI95": [
+    -0.567,
+    0.11
+   ],
+   "korelasi_prediksi": 0.998799,
+   "maks_abs_beda_prediksi": 152.65
+  },
+  {
+   "situs": "banten",
+   "model": "LightGBM",
+   "varian": "tanpa_meteo",
+   "dR2": -0.00369,
+   "dR2_CI95": [
+    -0.00634,
+    -0.00097
+   ],
+   "dRMSE": 1.164,
+   "dRMSE_CI95": [
+    0.3,
+    2.001
+   ],
+   "korelasi_prediksi": 0.995128,
+   "maks_abs_beda_prediksi": 166.85
+  },
+  {
+   "situs": "banten",
+   "model": "XGBoost",
+   "varian": "kausal",
+   "dR2": -0.00015,
+   "dR2_CI95": [
+    -0.00106,
+    0.00074
+   ],
+   "dRMSE": 0.049,
+   "dRMSE_CI95": [
+    -0.237,
+    0.337
+   ],
+   "korelasi_prediksi": 0.999017,
+   "maks_abs_beda_prediksi": 155.32
+  },
+  {
+   "situs": "banten",
+   "model": "XGBoost",
+   "varian": "tanpa_meteo",
+   "dR2": -0.00522,
+   "dR2_CI95": [
+    -0.00773,
+    -0.00257
+   ],
+   "dRMSE": 1.652,
+   "dRMSE_CI95": [
+    0.809,
+    2.451
+   ],
+   "korelasi_prediksi": 0.99542,
+   "maks_abs_beda_prediksi": 165.64
+  },
+  {
+   "situs": "bengkulu",
+   "model": "LightGBM",
+   "varian": "kausal",
+   "dR2": 0.00032,
+   "dR2_CI95": [
+    -0.00032,
+    0.00098
+   ],
+   "dRMSE": -0.157,
+   "dRMSE_CI95": [
+    -0.474,
+    0.155
+   ],
+   "korelasi_prediksi": 0.999405,
+   "maks_abs_beda_prediksi": 81.32
+  },
+  {
+   "situs": "bengkulu",
+   "model": "LightGBM",
+   "varian": "tanpa_meteo",
+   "dR2": -0.00182,
+   "dR2_CI95": [
+    -0.00301,
+    -0.00065
+   ],
+   "dRMSE": 0.886,
+   "dRMSE_CI95": [
+    0.322,
+    1.451
+   ],
+   "korelasi_prediksi": 0.99822,
+   "maks_abs_beda_prediksi": 131.96
+  },
+  {
+   "situs": "bengkulu",
+   "model": "XGBoost",
+   "varian": "kausal",
+   "dR2": 0.00019,
+   "dR2_CI95": [
+    -0.00028,
+    0.00066
+   ],
+   "dRMSE": -0.091,
+   "dRMSE_CI95": [
+    -0.322,
+    0.135
+   ],
+   "korelasi_prediksi": 0.999448,
+   "maks_abs_beda_prediksi": 86.49
+  },
+  {
+   "situs": "bengkulu",
+   "model": "XGBoost",
+   "varian": "tanpa_meteo",
+   "dR2": 0.00159,
+   "dR2_CI95": [
+    0.00062,
+    0.00255
+   ],
+   "dRMSE": -0.772,
+   "dRMSE_CI95": [
+    -1.238,
+    -0.297
+   ],
+   "korelasi_prediksi": 0.998552,
+   "maks_abs_beda_prediksi": 134.5
+  },
+  {
+   "situs": "jambi",
+   "model": "LightGBM",
+   "varian": "kausal",
+   "dR2": 0.0,
+   "dR2_CI95": [
+    0.0,
+    0.0
+   ],
+   "dRMSE": 0.0,
+   "dRMSE_CI95": [
+    0.0,
+    0.0
+   ],
+   "korelasi_prediksi": 1.0,
+   "maks_abs_beda_prediksi": 0.0
+  },
+  {
+   "situs": "jambi",
+   "model": "LightGBM",
+   "varian": "tanpa_meteo",
+   "dR2": -9e-05,
+   "dR2_CI95": [
+    -0.00146,
+    0.00133
+   ],
+   "dRMSE": 0.034,
+   "dRMSE_CI95": [
+    -0.487,
+    0.534
+   ],
+   "korelasi_prediksi": 0.998516,
+   "maks_abs_beda_prediksi": 105.45
+  },
+  {
+   "situs": "jambi",
+   "model": "XGBoost",
+   "varian": "kausal",
+   "dR2": 0.0,
+   "dR2_CI95": [
+    0.0,
+    0.0
+   ],
+   "dRMSE": 0.0,
+   "dRMSE_CI95": [
+    0.0,
+    0.0
+   ],
+   "korelasi_prediksi": 1.0,
+   "maks_abs_beda_prediksi": 0.0
+  },
+  {
+   "situs": "jambi",
+   "model": "XGBoost",
+   "varian": "tanpa_meteo",
+   "dR2": 0.00027,
+   "dR2_CI95": [
+    -0.00113,
+    0.00175
+   ],
+   "dRMSE": -0.098,
+   "dRMSE_CI95": [
+    -0.626,
+    0.41
+   ],
+   "korelasi_prediksi": 0.998378,
+   "maks_abs_beda_prediksi": 128.84
+  },
+  {
+   "situs": "jogja",
+   "model": "LightGBM",
+   "varian": "kausal",
+   "dR2": 0.00035,
+   "dR2_CI95": [
+    -0.00028,
+    0.00096
+   ],
+   "dRMSE": -0.138,
+   "dRMSE_CI95": [
+    -0.38,
+    0.108
+   ],
+   "korelasi_prediksi": 0.999421,
+   "maks_abs_beda_prediksi": 74.77
+  },
+  {
+   "situs": "jogja",
+   "model": "LightGBM",
+   "varian": "tanpa_meteo",
+   "dR2": -0.00133,
+   "dR2_CI95": [
+    -0.00287,
+    0.00015
+   ],
+   "dRMSE": 0.523,
+   "dRMSE_CI95": [
+    -0.057,
+    1.116
+   ],
+   "korelasi_prediksi": 0.997666,
+   "maks_abs_beda_prediksi": 151.62
+  },
+  {
+   "situs": "jogja",
+   "model": "XGBoost",
+   "varian": "kausal",
+   "dR2": -0.00013,
+   "dR2_CI95": [
+    -0.00065,
+    0.00039
+   ],
+   "dRMSE": 0.05,
+   "dRMSE_CI95": [
+    -0.155,
+    0.256
+   ],
+   "korelasi_prediksi": 0.999542,
+   "maks_abs_beda_prediksi": 67.07
+  },
+  {
+   "situs": "jogja",
+   "model": "XGBoost",
+   "varian": "tanpa_meteo",
+   "dR2": -0.00184,
+   "dR2_CI95": [
+    -0.00324,
+    -0.00038
+   ],
+   "dRMSE": 0.724,
+   "dRMSE_CI95": [
+    0.153,
+    1.27
+   ],
+   "korelasi_prediksi": 0.997635,
+   "maks_abs_beda_prediksi": 194.43
+  },
+  {
+   "situs": "kalbar",
+   "model": "LightGBM",
+   "varian": "kausal",
+   "dR2": 0.00028,
+   "dR2_CI95": [
+    -0.00024,
+    0.00078
+   ],
+   "dRMSE": -0.132,
+   "dRMSE_CI95": [
+    -0.371,
+    0.11
+   ],
+   "korelasi_prediksi": 0.999595,
+   "maks_abs_beda_prediksi": 62.72
+  },
+  {
+   "situs": "kalbar",
+   "model": "LightGBM",
+   "varian": "tanpa_meteo",
+   "dR2": -0.00142,
+   "dR2_CI95": [
+    -0.00234,
+    -0.00053
+   ],
+   "dRMSE": 0.678,
+   "dRMSE_CI95": [
+    0.25,
+    1.111
+   ],
+   "korelasi_prediksi": 0.998758,
+   "maks_abs_beda_prediksi": 137.68
+  },
+  {
+   "situs": "kalbar",
+   "model": "XGBoost",
+   "varian": "kausal",
+   "dR2": 1e-05,
+   "dR2_CI95": [
+    -0.0004,
+    0.00043
+   ],
+   "dRMSE": -0.006,
+   "dRMSE_CI95": [
+    -0.205,
+    0.188
+   ],
+   "korelasi_prediksi": 0.9997,
+   "maks_abs_beda_prediksi": 68.37
+  },
+  {
+   "situs": "kalbar",
+   "model": "XGBoost",
+   "varian": "tanpa_meteo",
+   "dR2": -0.00136,
+   "dR2_CI95": [
+    -0.0022,
+    -0.00057
+   ],
+   "dRMSE": 0.651,
+   "dRMSE_CI95": [
+    0.27,
+    1.062
+   ],
+   "korelasi_prediksi": 0.998967,
+   "maks_abs_beda_prediksi": 129.06
+  },
+  {
+   "situs": "semarang",
+   "model": "LightGBM",
+   "varian": "kausal",
+   "dR2": -0.00016,
+   "dR2_CI95": [
+    -0.00068,
+    0.00035
+   ],
+   "dRMSE": 0.074,
+   "dRMSE_CI95": [
+    -0.164,
+    0.314
+   ],
+   "korelasi_prediksi": 0.999499,
+   "maks_abs_beda_prediksi": 70.54
+  },
+  {
+   "situs": "semarang",
+   "model": "LightGBM",
+   "varian": "tanpa_meteo",
+   "dR2": 1e-05,
+   "dR2_CI95": [
+    -0.0011,
+    0.00116
+   ],
+   "dRMSE": -0.006,
+   "dRMSE_CI95": [
+    -0.519,
+    0.505
+   ],
+   "korelasi_prediksi": 0.998356,
+   "maks_abs_beda_prediksi": 185.12
+  },
+  {
+   "situs": "semarang",
+   "model": "XGBoost",
+   "varian": "kausal",
+   "dR2": 0.00024,
+   "dR2_CI95": [
+    -0.00027,
+    0.00077
+   ],
+   "dRMSE": -0.112,
+   "dRMSE_CI95": [
+    -0.353,
+    0.126
+   ],
+   "korelasi_prediksi": 0.999497,
+   "maks_abs_beda_prediksi": 85.16
+  },
+  {
+   "situs": "semarang",
+   "model": "XGBoost",
+   "varian": "tanpa_meteo",
+   "dR2": -0.00013,
+   "dR2_CI95": [
+    -0.00121,
+    0.00093
+   ],
+   "dRMSE": 0.06,
+   "dRMSE_CI95": [
+    -0.425,
+    0.555
+   ],
+   "korelasi_prediksi": 0.998591,
+   "maks_abs_beda_prediksi": 153.48
+  }
+ ]
+}

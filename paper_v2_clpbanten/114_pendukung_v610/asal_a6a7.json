@@ -1,0 +1,58 @@
+{
+ "keterangan": "Skrip S12-S13 naskah v6a. a6 dan a7 versi 2026-11-19 (naskah v6) belum memuat batas target. Audit 2026-12-06 menjalankannya lewat ulang_fold.py, yang menyisipkan aturan batas saat eksekusi (satu proses per stasiun, 2 utas). Versi rilis memuat aturan yang sama secara langsung. Kode komputasi identik dengan sumber yang dieksekusi audit; perbedaannya hanya argumen --situs/--threads (a6), folder keluaran a6a7_batas/, dan kolom pencatat batas a6 (uji_mulai, latih_akhir, dibuang). a9 adalah bagian pelatihan ulang dari sensitivitas_banten.py tanpa pembacaan arsip prediksi.",
+ "sumber": {
+  "a6_walkforward_6situs.py (2026-11-19)": {
+   "jalur": "solardata_new_v2/paper_v2_clpbanten/114_pendukung_v610/a6_walkforward_6situs.py",
+   "sha256": "7c5ec9596d1402fa25908466c55f3f86d842a44acc0c4c5339041b3cd97c78dd"
+  },
+  "a7_walkforward_arsitektur.py (2026-11-19)": {
+   "jalur": "solardata_new_v2/paper_v2_clpbanten/114_pendukung_v610/a7_walkforward_arsitektur.py",
+   "sha256": "b301f9010b6d7e4a40587456d5311b67d87ca1e1ea45726613a1b0dc060a8f1b"
+  },
+  "ulang_fold.py (audit 2026-12-06)": {
+   "jalur": "copilot/projects/citasi Ver6/outputs/audit_v6a_20261206/ulang_fold.py",
+   "sha256": "422eae6c27958f71a6576d8cda3119abbe6c75580d911217a14d0799bd3908f7",
+   "salinan": "Manuskrip_versi6a/audit_20261206/ulang_fold.py"
+  },
+  "sensitivitas_banten.py (audit 2026-12-06)": {
+   "jalur": "copilot/projects/citasi Ver6/outputs/audit_v6a_20261206/sensitivitas_banten.py",
+   "sha256": "7bc97ac54bba41ab94a34ab777e8014e603af343f29294070ee5444381705e30",
+   "salinan": "Manuskrip_versi6a/audit_20261206/sensitivitas_banten.py"
+  }
+ },
+ "penggantian": {
+  "a6_walkforward_6situs.py": [
+   {
+    "lama": "n_jobs=-1",
+    "baru": "n_jobs=A.threads (bawaan 2, seperti audit)"
+   },
+   {
+    "lama": "for site in SITES: (satu berkas gabungan)",
+    "baru": "for site in A.situs: (satu berkas per stasiun di a6a7_batas/)"
+   },
+   {
+    "lama": "        y = te.y_mean.to_numpy()",
+    "baru": "        n_pool = len(tr)\n        first_issue = te.ts_wib.iloc[0] + pd.Timedelta(minutes=10)\n        tr = tr[tr.ts_wib + pd.Timedelta(minutes=70) <= first_issue]\n        assert tr.ts_wib.max() + pd.Timedelta(minutes=70) <= first_issue\n        y = te.y_mean.to_numpy()"
+   }
+  ],
+  "a7_walkforward_arsitektur.py": [
+   {
+    "lama": "OUT = os.path.join(HERE, f\"a7_walkforward_arsitektur...csv\")",
+    "baru": "OUT = os.path.join(HERE, \"a6a7_batas\", ...)"
+   },
+   {
+    "lama": "        yt, bt = y[te], b[te]; rtr, rva = y[tr] - b[tr], y[va] - b[va]; r2sp = r2_score(yt, bt)",
+    "baru": "        timestamps = df.ts_wib.to_numpy()\n        def eligible(indices, next_indices): ...  (lihat skrip)\n        tr = eligible(tr, va)\n        va = eligible(va, te)\n        yt, bt = y[te], b[te]; rtr, rva = y[tr] - b[tr], y[va] - b[va]; r2sp = r2_score(yt, bt)"
+   }
+  ]
+ },
+ "rilis": {
+  "a6_walkforward_6situs.py": "bbc0227b49cf407d836536fe083b552f6c95e77388f93a2155b5545def87b8ef",
+  "a7_walkforward_arsitektur.py": "2212a4a60af2d8b0ba0d210b0d54466a71590bbd6ca7987841e7554919150cf9",
+  "a8_ringkas_walkforward.py": "edd35914c77315d23329d381478440aacd48de7aacc4c01661f0911746991c09",
+  "a9_sensitivitas_banten.py": "7828d6057a9a06b325610b7a100e2bacbced747d5323afba862da98a2fd6b5d7",
+  "jalankan.ps1": "2dabf0ed3ac0071b1184245bd628c5d89a271a74223e6c5097aea87313cf925b"
+ },
+ "rilis_keterangan": "SHA-256 atas isi dengan akhir baris LF (seperti tersimpan di git).",
+ "verifikasi": "2026-12-07, dari tata letak repositori, satu proses per stasiun dan 2 utas: a6 (30 baris) dan a7 (90 baris) identik sel per sel dengan keluaran audit 2026-12-06 (0 sel berbeda); 54 sel Tabel S12 dari a8 sama dengan Online Resource 1 naskah v6a; a9 memberi dR2 0.015495 [0.011244, 0.019968] pada 23.670 origin uji, sama dengan audit."
+}

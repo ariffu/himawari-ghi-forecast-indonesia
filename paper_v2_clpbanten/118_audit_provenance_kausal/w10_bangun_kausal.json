@@ -1,0 +1,968 @@
+{
+ "penggantian": [
+  [
+   "    return np.nanmean(np.c_[np.r_[np.nan, x[:-1]], np.r_[x[1:], np.nan]], axis=1)",
+   "    return np.r_[np.nan, x[:-1]]   # KAUSAL F2: slot sebelumnya saja"
+  ],
+  [
+   " & (np.r_[aW[1:], np.nan] < aW / 2) & ~sis_w",
+   " & ~sis_w"
+  ],
+  [
+   "    if gagal is None:\n        gagal = {}\n        for v, thr in ((\"suhu\", 1.5), (\"rh\", 10.0), (\"tekanan\", 1.0)):\n            m = rep[v] & np.isfinite(cor[v]) & ~sis[v]; f = pd.Series(np.abs(cor[v] - ref[v])[m] > thr).groupby(kun[m]).agg([\"mean\", \"size\"])\n            gagal[v] = set(f.index[(f[\"mean\"] > 0.2) & (f[\"size\"] >= 20)]) if v not in RB else set()\n        raw = d.aws_wind_speed_ms.to_numpy(float); m = rep_w & np.isfinite(raw)\n        g = pd.DataFrame({\"z\": ((raw == 0) & (sW >= 2))[m], \"s2\": (sW >= 2)[m], \"a\": raw[m], \"s\": sW[m], \"k\": kun[m]}).groupby(\"k\")\n        z = g.z.sum() / g.s2.sum().clip(lower=1); r = g.apply(lambda q_: q_.a.corr(q_.s) if len(q_) >= 20 and q_.a.std() > 0 and q_.s.std() > 0 else np.nan, include_groups=False)\n        gagal[\"angin\"] = (set(z.index[z > 0.05]) | set(r.index[r < 0.4]) | set(np.unique(kun[isi3[\"angin\"]]))) if \"angin\" not in RB else set()\n        dd = np.abs((sD - cD) + 180) % 360 - 180; gd = pd.Series(np.abs(dd[okd])).groupby(kun[okd]).agg([\"median\", \"size\"]); gagal[\"arah\"] = set(gd.index[(gd[\"median\"] > 45) & (gd[\"size\"] >= 20)])\n",
+   "    if gagal is None:   # KAUSAL F1: jendela 7 hari ke belakang (t-7h, t] di jam laporan, ffill ke semua slot\n        gagal = {}; NOL = np.zeros(len(t), bool); ffb = lambda ser: ke_semua(ser.astype(float), t, 0.0) > 0.5\n        for v, thr in ((\"suhu\", 1.5), (\"rh\", 10.0), (\"tekanan\", 1.0)):\n            m = rep[v] & np.isfinite(cor[v]) & ~sis[v]\n            if v in RB or not m.any(): gagal[v] = NOL.copy(); continue\n            mu = pd.Series((np.abs(cor[v] - ref[v])[m] > thr).astype(float), index=t[m]).rolling(W7, min_periods=20).mean(); gagal[v] = ffb(mu > 0.2)\n        raw = d.aws_wind_speed_ms.to_numpy(float); m = rep_w & np.isfinite(raw)\n        if \"angin\" in RB or not m.any(): gagal[\"angin\"] = NOL.copy()\n        else:\n            Q = pd.DataFrame({\"z\": ((raw == 0) & (sW >= 2))[m].astype(float), \"s2\": (sW >= 2)[m].astype(float), \"a\": raw[m], \"s\": sW[m]}, index=t[m])\n            z = Q.z.rolling(W7).sum() / Q.s2.rolling(W7).sum().clip(lower=1); r = Q.a.rolling(W7, min_periods=20).corr(Q.s)\n            i3 = pd.Series(isi3[\"angin\"].astype(float), index=t).rolling(W7).max().to_numpy() > 0.5\n            gagal[\"angin\"] = ffb((z > 0.05) | (r < 0.4)) | i3\n        if okd.any():\n            dd = np.abs((sD - cD) + 180) % 360 - 180; G = pd.Series(np.abs(dd[okd]), index=t[okd]).rolling(W7, min_periods=20).median(); gagal[\"arah\"] = ffb(G > 45)\n        else: gagal[\"arah\"] = np.zeros(len(t), bool)\n"
+  ],
+  [
+   "gm = np.isin(kun, list(gagal[v])); x = cor[v].copy()",
+   "gm = np.asarray(gagal[v], bool); x = cor[v].copy()"
+  ],
+  [
+   "gm = np.isin(kun, list(gagal[\"arah\"])); cD",
+   "gm = np.asarray(gagal[\"arah\"], bool); cD"
+  ],
+  [
+   "L[\"minggu_gagal\"] = {v: len(g_) for v, g_ in gagal.items()}",
+   "L[\"minggu_gagal\"] = {v: int(np.sum(g_)) for v, g_ in gagal.items()}   # varian kausal: jumlah slot"
+  ]
+ ],
+ "hasil": {
+  "banten": {
+   "reproduksi_asli_vs_v610": {
+    "aws_temp_c": 1.0,
+    "aws_rh_pct": 1.0,
+    "aws_pressure_hpa": 1.0,
+    "aws_wind_speed_ms": 1.0,
+    "aws_wind_dir_deg": 1.0,
+    "aws_wind_dir_sin": 1.0,
+    "aws_wind_dir_cos": 1.0,
+    "aws_temp_lag_10m": 1.0,
+    "aws_temp_lag_30m": 1.0,
+    "aws_temp_lag_60m": 1.0,
+    "aws_temp_delta_60m": 1.0,
+    "aws_temp_roll_180m_mean": 1.0,
+    "aws_rh_lag_60m": 1.0,
+    "aws_rh_delta_60m": 1.0,
+    "aws_rh_roll_180m_mean": 1.0,
+    "aws_pressure_lag_60m": 1.0,
+    "aws_pressure_delta_60m": 1.0,
+    "aws_wind_speed_roll_180m_mean": 1.0
+   },
+   "reproduksi_min": 1.0,
+   "kausal_vs_v610": {
+    "aws_temp_c": {
+     "semua": 0.0,
+     "origin_2025": 0.0,
+     "mae_origin_2025": 0.0
+    },
+    "aws_rh_pct": {
+     "semua": 0.0,
+     "origin_2025": 0.0,
+     "mae_origin_2025": 0.0
+    },
+    "aws_pressure_hpa": {
+     "semua": 0.0344,
+     "origin_2025": 0.0035,
+     "mae_origin_2025": 0.0002
+    },
+    "aws_wind_speed_ms": {
+     "semua": 0.914,
+     "origin_2025": 0.9617,
+     "mae_origin_2025": 0.1366
+    },
+    "aws_wind_dir_deg": {
+     "semua": 0.2713,
+     "origin_2025": 0.2764,
+     "mae_origin_2025": 0.0406
+    },
+    "aws_wind_dir_sin": {
+     "semua": 0.2689,
+     "origin_2025": 0.2724,
+     "mae_origin_2025": 0.0129
+    },
+    "aws_wind_dir_cos": {
+     "semua": 0.2708,
+     "origin_2025": 0.2778,
+     "mae_origin_2025": 0.0117
+    },
+    "aws_temp_lag_10m": {
+     "semua": 0.0,
+     "origin_2025": 0.0,
+     "mae_origin_2025": 0.0
+    },
+    "aws_temp_lag_30m": {
+     "semua": 0.0,
+     "origin_2025": 0.0,
+     "mae_origin_2025": 0.0
+    },
+    "aws_temp_lag_60m": {
+     "semua": 0.0,
+     "origin_2025": 0.0,
+     "mae_origin_2025": 0.0
+    },
+    "aws_temp_delta_60m": {
+     "semua": 0.0,
+     "origin_2025": 0.0,
+     "mae_origin_2025": 0.0
+    },
+    "aws_temp_roll_180m_mean": {
+     "semua": 0.0,
+     "origin_2025": 0.0,
+     "mae_origin_2025": 0.0
+    },
+    "aws_rh_lag_60m": {
+     "semua": 0.0,
+     "origin_2025": 0.0,
+     "mae_origin_2025": 0.0
+    },
+    "aws_rh_delta_60m": {
+     "semua": 0.0,
+     "origin_2025": 0.0,
+     "mae_origin_2025": 0.0
+    },
+    "aws_rh_roll_180m_mean": {
+     "semua": 0.0,
+     "origin_2025": 0.0,
+     "mae_origin_2025": 0.0
+    },
+    "aws_pressure_lag_60m": {
+     "semua": 0.0344,
+     "origin_2025": 0.0029,
+     "mae_origin_2025": 0.0002
+    },
+    "aws_pressure_delta_60m": {
+     "semua": 0.0496,
+     "origin_2025": 0.0164,
+     "mae_origin_2025": 0.0003
+    },
+    "aws_wind_speed_roll_180m_mean": {
+     "semua": 0.9689,
+     "origin_2025": 0.9924,
+     "mae_origin_2025": 0.0968
+    }
+   },
+   "slot_gagal_kausal": {
+    "suhu": 0,
+    "rh": 0,
+    "tekanan": 4200,
+    "angin": 5382,
+    "arah": 0
+   },
+   "uji_potong_kausal": [
+    {
+     "potong": "2024-03-04 08:15",
+     "beda_sebelum_T": 0
+    },
+    {
+     "potong": "2024-03-07 13:35",
+     "beda_sebelum_T": 0
+    },
+    {
+     "potong": "2025-06-19 12:25",
+     "beda_sebelum_T": 0
+    },
+    {
+     "potong": "2022-04-04 12:05",
+     "beda_sebelum_T": 0
+    },
+    {
+     "potong": "2023-06-14 12:05",
+     "beda_sebelum_T": 0
+    },
+    {
+     "potong": "2022-10-27 12:05",
+     "beda_sebelum_T": 0
+    },
+    {
+     "potong": "2025-11-18 12:05",
+     "beda_sebelum_T": 0
+    }
+   ],
+   "uji_potong_lolos": true
+  },
+  "bengkulu": {
+   "reproduksi_asli_vs_v610": {
+    "aws_temp_c": 1.0,
+    "aws_rh_pct": 1.0,
+    "aws_pressure_hpa": 1.0,
+    "aws_wind_speed_ms": 1.0,
+    "aws_wind_dir_deg": 1.0,
+    "aws_wind_dir_sin": 1.0,
+    "aws_wind_dir_cos": 1.0,
+    "aws_temp_lag_10m": 1.0,
+    "aws_temp_lag_30m": 1.0,
+    "aws_temp_lag_60m": 1.0,
+    "aws_temp_delta_60m": 1.0,
+    "aws_temp_roll_180m_mean": 1.0,
+    "aws_rh_lag_60m": 1.0,
+    "aws_rh_delta_60m": 1.0,
+    "aws_rh_roll_180m_mean": 1.0,
+    "aws_pressure_lag_60m": 1.0,
+    "aws_pressure_delta_60m": 1.0,
+    "aws_wind_speed_roll_180m_mean": 1.0
+   },
+   "reproduksi_min": 1.0,
+   "kausal_vs_v610": {
+    "aws_temp_c": {
+     "semua": 0.0215,
+     "origin_2025": 0.001,
+     "mae_origin_2025": 0.0
+    },
+    "aws_rh_pct": {
+     "semua": 0.0042,
+     "origin_2025": 0.0,
+     "mae_origin_2025": 0.0
+    },
+    "aws_pressure_hpa": {
+     "semua": 0.1519,
+     "origin_2025": 0.2256,
+     "mae_origin_2025": 0.0022
+    },
+    "aws_wind_speed_ms": {
+     "semua": 0.0956,
+     "origin_2025": 0.2814,
+     "mae_origin_2025": 0.017
+    },
+    "aws_wind_dir_deg": {
+     "semua": 0.0045,
+     "origin_2025": 0.0025,
+     "mae_origin_2025": 0.0
+    },
+    "aws_wind_dir_sin": {
+     "semua": 0.0045,
+     "origin_2025": 0.0025,
+     "mae_origin_2025": 0.0019
+    },
+    "aws_wind_dir_cos": {
+     "semua": 0.0045,
+     "origin_2025": 0.0025,
+     "mae_origin_2025": 0.0012
+    },
+    "aws_temp_lag_10m": {
+     "semua": 0.0215,
+     "origin_2025": 0.001,
+     "mae_origin_2025": 0.0
+    },
+    "aws_temp_lag_30m": {
+     "semua": 0.0215,
+     "origin_2025": 0.001,
+     "mae_origin_2025": 0.0
+    },
+    "aws_temp_lag_60m": {
+     "semua": 0.0215,
+     "origin_2025": 0.001,
+     "mae_origin_2025": 0.0
+    },
+    "aws_temp_delta_60m": {
+     "semua": 0.0218,
+     "origin_2025": 0.0019,
+     "mae_origin_2025": 0.0
+    },
+    "aws_temp_roll_180m_mean": {
+     "semua": 0.0246,
+     "origin_2025": 0.0037,
+     "mae_origin_2025": 0.0
+    },
+    "aws_rh_lag_60m": {
+     "semua": 0.0042,
+     "origin_2025": 0.0,
+     "mae_origin_2025": 0.0
+    },
+    "aws_rh_delta_60m": {
+     "semua": 0.0042,
+     "origin_2025": 0.0,
+     "mae_origin_2025": 0.0
+    },
+    "aws_rh_roll_180m_mean": {
+     "semua": 0.0043,
+     "origin_2025": 0.0,
+     "mae_origin_2025": 0.0
+    },
+    "aws_pressure_lag_60m": {
+     "semua": 0.1519,
+     "origin_2025": 0.2261,
+     "mae_origin_2025": 0.0031
+    },
+    "aws_pressure_delta_60m": {
+     "semua": 0.125,
+     "origin_2025": 0.2432,
+     "mae_origin_2025": 0.0037
+    },
+    "aws_wind_speed_roll_180m_mean": {
+     "semua": 0.1044,
+     "origin_2025": 0.2851,
+     "mae_origin_2025": 0.0141
+    }
+   },
+   "slot_gagal_kausal": {
+    "suhu": 3432,
+    "rh": 1302,
+    "tekanan": 4602,
+    "angin": 63480,
+    "arah": 0
+   },
+   "uji_potong_kausal": [
+    {
+     "potong": "2024-03-04 08:15",
+     "beda_sebelum_T": 0
+    },
+    {
+     "potong": "2024-03-07 13:35",
+     "beda_sebelum_T": 0
+    },
+    {
+     "potong": "2025-06-19 12:25",
+     "beda_sebelum_T": 0
+    },
+    {
+     "potong": "2022-05-01 12:05",
+     "beda_sebelum_T": 0
+    },
+    {
+     "potong": "2024-06-21 12:05",
+     "beda_sebelum_T": 0
+    },
+    {
+     "potong": "2024-06-08 12:05",
+     "beda_sebelum_T": 0
+    },
+    {
+     "potong": "2024-06-17 12:05",
+     "beda_sebelum_T": 0
+    },
+    {
+     "potong": "2022-04-27 12:05",
+     "beda_sebelum_T": 0
+    },
+    {
+     "potong": "2023-02-23 12:05",
+     "beda_sebelum_T": 0
+    },
+    {
+     "potong": "2022-04-27 12:05",
+     "beda_sebelum_T": 0
+    },
+    {
+     "potong": "2025-09-07 12:05",
+     "beda_sebelum_T": 0
+    }
+   ],
+   "uji_potong_lolos": true
+  },
+  "jambi": {
+   "reproduksi_asli_vs_v610": {
+    "aws_temp_c": 1.0,
+    "aws_rh_pct": 1.0,
+    "aws_pressure_hpa": 1.0,
+    "aws_wind_speed_ms": 1.0,
+    "aws_wind_dir_deg": 1.0,
+    "aws_wind_dir_sin": 1.0,
+    "aws_wind_dir_cos": 1.0,
+    "aws_temp_lag_10m": 1.0,
+    "aws_temp_lag_30m": 1.0,
+    "aws_temp_lag_60m": 1.0,
+    "aws_temp_delta_60m": 1.0,
+    "aws_temp_roll_180m_mean": 1.0,
+    "aws_rh_lag_60m": 1.0,
+    "aws_rh_delta_60m": 1.0,
+    "aws_rh_roll_180m_mean": 1.0,
+    "aws_pressure_lag_60m": 1.0,
+    "aws_pressure_delta_60m": 1.0,
+    "aws_wind_speed_roll_180m_mean": 1.0
+   },
+   "reproduksi_min": 1.0,
+   "kausal_vs_v610": {
+    "aws_temp_c": {
+     "semua": 0.0,
+     "origin_2025": 0.0,
+     "mae_origin_2025": 0.0
+    },
+    "aws_rh_pct": {
+     "semua": 0.0,
+     "origin_2025": 0.0,
+     "mae_origin_2025": 0.0
+    },
+    "aws_pressure_hpa": {
+     "semua": 0.0,
+     "origin_2025": 0.0,
+     "mae_origin_2025": 0.0
+    },
+    "aws_wind_speed_ms": {
+     "semua": 0.0,
+     "origin_2025": 0.0,
+     "mae_origin_2025": 0.0
+    },
+    "aws_wind_dir_deg": {
+     "semua": 0.0,
+     "origin_2025": 0.0,
+     "mae_origin_2025": 0.0
+    },
+    "aws_wind_dir_sin": {
+     "semua": 0.0,
+     "origin_2025": 0.0,
+     "mae_origin_2025": 0.0
+    },
+    "aws_wind_dir_cos": {
+     "semua": 0.0,
+     "origin_2025": 0.0,
+     "mae_origin_2025": 0.0
+    },
+    "aws_temp_lag_10m": {
+     "semua": 0.0,
+     "origin_2025": 0.0,
+     "mae_origin_2025": 0.0
+    },
+    "aws_temp_lag_30m": {
+     "semua": 0.0,
+     "origin_2025": 0.0,
+     "mae_origin_2025": 0.0
+    },
+    "aws_temp_lag_60m": {
+     "semua": 0.0,
+     "origin_2025": 0.0,
+     "mae_origin_2025": 0.0
+    },
+    "aws_temp_delta_60m": {
+     "semua": 0.0,
+     "origin_2025": 0.0,
+     "mae_origin_2025": 0.0
+    },
+    "aws_temp_roll_180m_mean": {
+     "semua": 0.0,
+     "origin_2025": 0.0,
+     "mae_origin_2025": 0.0
+    },
+    "aws_rh_lag_60m": {
+     "semua": 0.0,
+     "origin_2025": 0.0,
+     "mae_origin_2025": 0.0
+    },
+    "aws_rh_delta_60m": {
+     "semua": 0.0,
+     "origin_2025": 0.0,
+     "mae_origin_2025": 0.0
+    },
+    "aws_rh_roll_180m_mean": {
+     "semua": 0.0,
+     "origin_2025": 0.0,
+     "mae_origin_2025": 0.0
+    },
+    "aws_pressure_lag_60m": {
+     "semua": 0.0,
+     "origin_2025": 0.0,
+     "mae_origin_2025": 0.0
+    },
+    "aws_pressure_delta_60m": {
+     "semua": 0.0,
+     "origin_2025": 0.0,
+     "mae_origin_2025": 0.0
+    },
+    "aws_wind_speed_roll_180m_mean": {
+     "semua": 0.0,
+     "origin_2025": 0.0,
+     "mae_origin_2025": 0.0
+    }
+   },
+   "slot_gagal_kausal": {
+    "suhu": 0,
+    "rh": 0,
+    "tekanan": 0,
+    "angin": 0,
+    "arah": 0
+   },
+   "uji_potong_kausal": [
+    {
+     "potong": "2024-03-04 08:15",
+     "beda_sebelum_T": 0
+    },
+    {
+     "potong": "2024-03-07 13:35",
+     "beda_sebelum_T": 0
+    },
+    {
+     "potong": "2025-06-19 12:25",
+     "beda_sebelum_T": 0
+    }
+   ],
+   "uji_potong_lolos": true
+  },
+  "jogja": {
+   "reproduksi_asli_vs_v610": {
+    "aws_temp_c": 1.0,
+    "aws_rh_pct": 1.0,
+    "aws_pressure_hpa": 1.0,
+    "aws_wind_speed_ms": 1.0,
+    "aws_wind_dir_deg": 1.0,
+    "aws_wind_dir_sin": 1.0,
+    "aws_wind_dir_cos": 1.0,
+    "aws_temp_lag_10m": 1.0,
+    "aws_temp_lag_30m": 1.0,
+    "aws_temp_lag_60m": 1.0,
+    "aws_temp_delta_60m": 1.0,
+    "aws_temp_roll_180m_mean": 1.0,
+    "aws_rh_lag_60m": 1.0,
+    "aws_rh_delta_60m": 1.0,
+    "aws_rh_roll_180m_mean": 1.0,
+    "aws_pressure_lag_60m": 1.0,
+    "aws_pressure_delta_60m": 1.0,
+    "aws_wind_speed_roll_180m_mean": 1.0
+   },
+   "reproduksi_min": 1.0,
+   "kausal_vs_v610": {
+    "aws_temp_c": {
+     "semua": 0.0,
+     "origin_2025": 0.0,
+     "mae_origin_2025": 0.0
+    },
+    "aws_rh_pct": {
+     "semua": 0.0,
+     "origin_2025": 0.0,
+     "mae_origin_2025": 0.0
+    },
+    "aws_pressure_hpa": {
+     "semua": 0.0388,
+     "origin_2025": 0.0944,
+     "mae_origin_2025": 0.058
+    },
+    "aws_wind_speed_ms": {
+     "semua": 0.0182,
+     "origin_2025": 0.0043,
+     "mae_origin_2025": 0.0001
+    },
+    "aws_wind_dir_deg": {
+     "semua": 0.0002,
+     "origin_2025": 0.0,
+     "mae_origin_2025": 0.0
+    },
+    "aws_wind_dir_sin": {
+     "semua": 0.0002,
+     "origin_2025": 0.0,
+     "mae_origin_2025": 0.0
+    },
+    "aws_wind_dir_cos": {
+     "semua": 0.0002,
+     "origin_2025": 0.0,
+     "mae_origin_2025": 0.0
+    },
+    "aws_temp_lag_10m": {
+     "semua": 0.0,
+     "origin_2025": 0.0,
+     "mae_origin_2025": 0.0
+    },
+    "aws_temp_lag_30m": {
+     "semua": 0.0,
+     "origin_2025": 0.0,
+     "mae_origin_2025": 0.0
+    },
+    "aws_temp_lag_60m": {
+     "semua": 0.0,
+     "origin_2025": 0.0,
+     "mae_origin_2025": 0.0
+    },
+    "aws_temp_delta_60m": {
+     "semua": 0.0,
+     "origin_2025": 0.0,
+     "mae_origin_2025": 0.0
+    },
+    "aws_temp_roll_180m_mean": {
+     "semua": 0.0,
+     "origin_2025": 0.0,
+     "mae_origin_2025": 0.0
+    },
+    "aws_rh_lag_60m": {
+     "semua": 0.0,
+     "origin_2025": 0.0,
+     "mae_origin_2025": 0.0
+    },
+    "aws_rh_delta_60m": {
+     "semua": 0.0,
+     "origin_2025": 0.0,
+     "mae_origin_2025": 0.0
+    },
+    "aws_rh_roll_180m_mean": {
+     "semua": 0.0,
+     "origin_2025": 0.0,
+     "mae_origin_2025": 0.0
+    },
+    "aws_pressure_lag_60m": {
+     "semua": 0.0388,
+     "origin_2025": 0.0951,
+     "mae_origin_2025": 0.059
+    },
+    "aws_pressure_delta_60m": {
+     "semua": 0.0393,
+     "origin_2025": 0.0962,
+     "mae_origin_2025": 0.0278
+    },
+    "aws_wind_speed_roll_180m_mean": {
+     "semua": 0.0271,
+     "origin_2025": 0.0156,
+     "mae_origin_2025": 0.0
+    }
+   },
+   "slot_gagal_kausal": {
+    "suhu": 0,
+    "rh": 0,
+    "tekanan": 21372,
+    "angin": 204,
+    "arah": 0
+   },
+   "uji_potong_kausal": [
+    {
+     "potong": "2024-03-04 08:15",
+     "beda_sebelum_T": 0
+    },
+    {
+     "potong": "2024-03-07 13:35",
+     "beda_sebelum_T": 0
+    },
+    {
+     "potong": "2025-06-19 12:25",
+     "beda_sebelum_T": 0
+    },
+    {
+     "potong": "2024-03-09 12:05",
+     "beda_sebelum_T": 0
+    },
+    {
+     "potong": "2025-10-06 12:05",
+     "beda_sebelum_T": 0
+    },
+    {
+     "potong": "2022-06-22 12:05",
+     "beda_sebelum_T": 0
+    },
+    {
+     "potong": "2022-08-26 12:05",
+     "beda_sebelum_T": 0
+    }
+   ],
+   "uji_potong_lolos": true
+  },
+  "kalbar": {
+   "reproduksi_asli_vs_v610": {
+    "aws_temp_c": 1.0,
+    "aws_rh_pct": 1.0,
+    "aws_pressure_hpa": 1.0,
+    "aws_wind_speed_ms": 1.0,
+    "aws_wind_dir_deg": 1.0,
+    "aws_wind_dir_sin": 1.0,
+    "aws_wind_dir_cos": 1.0,
+    "aws_temp_lag_10m": 1.0,
+    "aws_temp_lag_30m": 1.0,
+    "aws_temp_lag_60m": 1.0,
+    "aws_temp_delta_60m": 1.0,
+    "aws_temp_roll_180m_mean": 1.0,
+    "aws_rh_lag_60m": 1.0,
+    "aws_rh_delta_60m": 1.0,
+    "aws_rh_roll_180m_mean": 1.0,
+    "aws_pressure_lag_60m": 1.0,
+    "aws_pressure_delta_60m": 1.0,
+    "aws_wind_speed_roll_180m_mean": 1.0
+   },
+   "reproduksi_min": 1.0,
+   "kausal_vs_v610": {
+    "aws_temp_c": {
+     "semua": 0.011,
+     "origin_2025": 0.0369,
+     "mae_origin_2025": 0.0377
+    },
+    "aws_rh_pct": {
+     "semua": 0.0001,
+     "origin_2025": 0.0009,
+     "mae_origin_2025": 0.0041
+    },
+    "aws_pressure_hpa": {
+     "semua": 0.0199,
+     "origin_2025": 0.0527,
+     "mae_origin_2025": 0.0107
+    },
+    "aws_wind_speed_ms": {
+     "semua": 0.1088,
+     "origin_2025": 0.1074,
+     "mae_origin_2025": 0.0131
+    },
+    "aws_wind_dir_deg": {
+     "semua": 0.0063,
+     "origin_2025": 0.0004,
+     "mae_origin_2025": 0.0
+    },
+    "aws_wind_dir_sin": {
+     "semua": 0.006,
+     "origin_2025": 0.0004,
+     "mae_origin_2025": 0.0003
+    },
+    "aws_wind_dir_cos": {
+     "semua": 0.0057,
+     "origin_2025": 0.0004,
+     "mae_origin_2025": 0.0002
+    },
+    "aws_temp_lag_10m": {
+     "semua": 0.011,
+     "origin_2025": 0.037,
+     "mae_origin_2025": 0.038
+    },
+    "aws_temp_lag_30m": {
+     "semua": 0.011,
+     "origin_2025": 0.0373,
+     "mae_origin_2025": 0.0385
+    },
+    "aws_temp_lag_60m": {
+     "semua": 0.011,
+     "origin_2025": 0.0375,
+     "mae_origin_2025": 0.0393
+    },
+    "aws_temp_delta_60m": {
+     "semua": 0.0113,
+     "origin_2025": 0.0384,
+     "mae_origin_2025": 0.0249
+    },
+    "aws_temp_roll_180m_mean": {
+     "semua": 0.0122,
+     "origin_2025": 0.0405,
+     "mae_origin_2025": 0.0353
+    },
+    "aws_rh_lag_60m": {
+     "semua": 0.0001,
+     "origin_2025": 0.0009,
+     "mae_origin_2025": 0.0041
+    },
+    "aws_rh_delta_60m": {
+     "semua": 0.0001,
+     "origin_2025": 0.0012,
+     "mae_origin_2025": 0.005
+    },
+    "aws_rh_roll_180m_mean": {
+     "semua": 0.0002,
+     "origin_2025": 0.0016,
+     "mae_origin_2025": 0.0041
+    },
+    "aws_pressure_lag_60m": {
+     "semua": 0.0199,
+     "origin_2025": 0.0528,
+     "mae_origin_2025": 0.011
+    },
+    "aws_pressure_delta_60m": {
+     "semua": 0.02,
+     "origin_2025": 0.0703,
+     "mae_origin_2025": 0.0066
+    },
+    "aws_wind_speed_roll_180m_mean": {
+     "semua": 0.1688,
+     "origin_2025": 0.1507,
+     "mae_origin_2025": 0.0082
+    }
+   },
+   "slot_gagal_kausal": {
+    "suhu": 23016,
+    "rh": 18,
+    "tekanan": 3828,
+    "angin": 13896,
+    "arah": 0
+   },
+   "uji_potong_kausal": [
+    {
+     "potong": "2024-03-04 08:15",
+     "beda_sebelum_T": 0
+    },
+    {
+     "potong": "2024-03-07 13:35",
+     "beda_sebelum_T": 0
+    },
+    {
+     "potong": "2025-06-19 12:25",
+     "beda_sebelum_T": 0
+    },
+    {
+     "potong": "2022-07-22 12:05",
+     "beda_sebelum_T": 0
+    },
+    {
+     "potong": "2025-12-19 12:05",
+     "beda_sebelum_T": 0
+    },
+    {
+     "potong": "2025-12-09 12:05",
+     "beda_sebelum_T": 0
+    },
+    {
+     "potong": "2025-12-05 12:05",
+     "beda_sebelum_T": 0
+    },
+    {
+     "potong": "2025-12-19 12:05",
+     "beda_sebelum_T": 0
+    },
+    {
+     "potong": "2022-02-10 12:05",
+     "beda_sebelum_T": 0
+    },
+    {
+     "potong": "2025-12-19 12:05",
+     "beda_sebelum_T": 0
+    }
+   ],
+   "uji_potong_lolos": true
+  },
+  "semarang": {
+   "reproduksi_asli_vs_v610": {
+    "aws_temp_c": 1.0,
+    "aws_rh_pct": 1.0,
+    "aws_pressure_hpa": 1.0,
+    "aws_wind_speed_ms": 1.0,
+    "aws_wind_dir_deg": 1.0,
+    "aws_wind_dir_sin": 1.0,
+    "aws_wind_dir_cos": 1.0,
+    "aws_temp_lag_10m": 1.0,
+    "aws_temp_lag_30m": 1.0,
+    "aws_temp_lag_60m": 1.0,
+    "aws_temp_delta_60m": 1.0,
+    "aws_temp_roll_180m_mean": 1.0,
+    "aws_rh_lag_60m": 1.0,
+    "aws_rh_delta_60m": 1.0,
+    "aws_rh_roll_180m_mean": 1.0,
+    "aws_pressure_lag_60m": 1.0,
+    "aws_pressure_delta_60m": 1.0,
+    "aws_wind_speed_roll_180m_mean": 1.0
+   },
+   "reproduksi_min": 1.0,
+   "kausal_vs_v610": {
+    "aws_temp_c": {
+     "semua": 0.0,
+     "origin_2025": 0.0,
+     "mae_origin_2025": 0.0
+    },
+    "aws_rh_pct": {
+     "semua": 0.0255,
+     "origin_2025": 0.0005,
+     "mae_origin_2025": 0.0001
+    },
+    "aws_pressure_hpa": {
+     "semua": 0.2062,
+     "origin_2025": 0.0928,
+     "mae_origin_2025": 0.0014
+    },
+    "aws_wind_speed_ms": {
+     "semua": 0.0292,
+     "origin_2025": 0.0252,
+     "mae_origin_2025": 0.0006
+    },
+    "aws_wind_dir_deg": {
+     "semua": 0.0964,
+     "origin_2025": 0.1,
+     "mae_origin_2025": 6.9863
+    },
+    "aws_wind_dir_sin": {
+     "semua": 0.0964,
+     "origin_2025": 0.1,
+     "mae_origin_2025": 0.0508
+    },
+    "aws_wind_dir_cos": {
+     "semua": 0.0964,
+     "origin_2025": 0.1,
+     "mae_origin_2025": 0.0673
+    },
+    "aws_temp_lag_10m": {
+     "semua": 0.0,
+     "origin_2025": 0.0,
+     "mae_origin_2025": 0.0
+    },
+    "aws_temp_lag_30m": {
+     "semua": 0.0,
+     "origin_2025": 0.0,
+     "mae_origin_2025": 0.0
+    },
+    "aws_temp_lag_60m": {
+     "semua": 0.0,
+     "origin_2025": 0.0,
+     "mae_origin_2025": 0.0
+    },
+    "aws_temp_delta_60m": {
+     "semua": 0.0,
+     "origin_2025": 0.0,
+     "mae_origin_2025": 0.0
+    },
+    "aws_temp_roll_180m_mean": {
+     "semua": 0.0,
+     "origin_2025": 0.0,
+     "mae_origin_2025": 0.0
+    },
+    "aws_rh_lag_60m": {
+     "semua": 0.0255,
+     "origin_2025": 0.0005,
+     "mae_origin_2025": 0.0001
+    },
+    "aws_rh_delta_60m": {
+     "semua": 0.0275,
+     "origin_2025": 0.001,
+     "mae_origin_2025": 0.0001
+    },
+    "aws_rh_roll_180m_mean": {
+     "semua": 0.0323,
+     "origin_2025": 0.0019,
+     "mae_origin_2025": 0.0001
+    },
+    "aws_pressure_lag_60m": {
+     "semua": 0.2061,
+     "origin_2025": 0.0931,
+     "mae_origin_2025": 0.0013
+    },
+    "aws_pressure_delta_60m": {
+     "semua": 0.131,
+     "origin_2025": 0.07,
+     "mae_origin_2025": 0.0011
+    },
+    "aws_wind_speed_roll_180m_mean": {
+     "semua": 0.0409,
+     "origin_2025": 0.0377,
+     "mae_origin_2025": 0.0005
+    }
+   },
+   "slot_gagal_kausal": {
+    "suhu": 0,
+    "rh": 3096,
+    "tekanan": 0,
+    "angin": 4482,
+    "arah": 30438
+   },
+   "uji_potong_kausal": [
+    {
+     "potong": "2024-03-04 08:15",
+     "beda_sebelum_T": 0
+    },
+    {
+     "potong": "2024-03-07 13:35",
+     "beda_sebelum_T": 0
+    },
+    {
+     "potong": "2025-06-19 12:25",
+     "beda_sebelum_T": 0
+    },
+    {
+     "potong": "2022-05-13 12:05",
+     "beda_sebelum_T": 0
+    },
+    {
+     "potong": "2022-06-23 12:05",
+     "beda_sebelum_T": 0
+    },
+    {
+     "potong": "2022-11-30 12:05",
+     "beda_sebelum_T": 0
+    },
+    {
+     "potong": "2022-12-31 12:05",
+     "beda_sebelum_T": 0
+    },
+    {
+     "potong": "2022-06-07 12:05",
+     "beda_sebelum_T": 0
+    },
+    {
+     "potong": "2025-12-19 12:05",
+     "beda_sebelum_T": 0
+    }
+   ],
+   "uji_potong_lolos": true
+  }
+ }
+}

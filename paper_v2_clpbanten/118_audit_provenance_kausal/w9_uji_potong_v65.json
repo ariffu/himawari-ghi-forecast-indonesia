@@ -1,0 +1,1968 @@
+[
+ {
+  "situs": "banten",
+  "potong": "2024-03-04 08:15",
+  "jenis": "acak",
+  "mode": "gagal_dioper (uji asli)",
+  "total_beda": 0
+ },
+ {
+  "situs": "banten",
+  "potong": "2024-03-04 08:15",
+  "jenis": "acak",
+  "mode": "gagal_dihitung_ulang",
+  "total_beda": 0,
+  "minggu_T_gagal_penuh_vs_terpotong": {
+   "suhu": [
+    false,
+    false
+   ],
+   "rh": [
+    false,
+    false
+   ],
+   "tekanan": [
+    false,
+    false
+   ],
+   "angin": [
+    false,
+    false
+   ],
+   "arah": [
+    false,
+    false
+   ]
+  }
+ },
+ {
+  "situs": "banten",
+  "potong": "2024-03-07 13:35",
+  "jenis": "acak",
+  "mode": "gagal_dioper (uji asli)",
+  "total_beda": 0
+ },
+ {
+  "situs": "banten",
+  "potong": "2024-03-07 13:35",
+  "jenis": "acak",
+  "mode": "gagal_dihitung_ulang",
+  "total_beda": 0,
+  "minggu_T_gagal_penuh_vs_terpotong": {
+   "suhu": [
+    false,
+    false
+   ],
+   "rh": [
+    false,
+    false
+   ],
+   "tekanan": [
+    false,
+    false
+   ],
+   "angin": [
+    false,
+    false
+   ],
+   "arah": [
+    false,
+    false
+   ]
+  }
+ },
+ {
+  "situs": "banten",
+  "potong": "2025-06-19 12:25",
+  "jenis": "acak",
+  "mode": "gagal_dioper (uji asli)",
+  "total_beda": 0
+ },
+ {
+  "situs": "banten",
+  "potong": "2025-06-19 12:25",
+  "jenis": "acak",
+  "mode": "gagal_dihitung_ulang",
+  "total_beda": 0,
+  "minggu_T_gagal_penuh_vs_terpotong": {
+   "suhu": [
+    false,
+    false
+   ],
+   "rh": [
+    false,
+    false
+   ],
+   "tekanan": [
+    false,
+    false
+   ],
+   "angin": [
+    false,
+    false
+   ],
+   "arah": [
+    false,
+    false
+   ]
+  }
+ },
+ {
+  "situs": "banten",
+  "potong": "2022-04-06 12:05:00",
+  "jenis": "tengah minggu gagal tekanan 202214",
+  "mode": "gagal_dioper (uji asli)",
+  "total_beda": 0
+ },
+ {
+  "situs": "banten",
+  "potong": "2022-04-06 12:05:00",
+  "jenis": "tengah minggu gagal tekanan 202214",
+  "mode": "gagal_dihitung_ulang",
+  "total_beda": 0,
+  "minggu_T_gagal_penuh_vs_terpotong": {
+   "suhu": [
+    false,
+    false
+   ],
+   "rh": [
+    false,
+    false
+   ],
+   "tekanan": [
+    true,
+    true
+   ],
+   "angin": [
+    false,
+    false
+   ],
+   "arah": [
+    false,
+    false
+   ]
+  }
+ },
+ {
+  "situs": "banten",
+  "potong": "2022-04-13 12:05:00",
+  "jenis": "tengah minggu gagal tekanan 202215",
+  "mode": "gagal_dioper (uji asli)",
+  "total_beda": 2,
+  "beda_W": 1,
+  "beda_W_minggu_T": 1,
+  "beda_W_paling_awal_jam_sebelum_T": 0.1,
+  "beda_met_bias_angin": 1
+ },
+ {
+  "situs": "banten",
+  "potong": "2022-04-13 12:05:00",
+  "jenis": "tengah minggu gagal tekanan 202215",
+  "mode": "gagal_dihitung_ulang",
+  "total_beda": 2,
+  "beda_W": 1,
+  "beda_W_minggu_T": 1,
+  "beda_W_paling_awal_jam_sebelum_T": 0.1,
+  "beda_met_bias_angin": 1,
+  "minggu_T_gagal_penuh_vs_terpotong": {
+   "suhu": [
+    false,
+    false
+   ],
+   "rh": [
+    false,
+    false
+   ],
+   "tekanan": [
+    true,
+    true
+   ],
+   "angin": [
+    false,
+    false
+   ],
+   "arah": [
+    false,
+    false
+   ]
+  }
+ },
+ {
+  "situs": "banten",
+  "potong": "2023-06-07 12:05:00",
+  "jenis": "tengah minggu gagal tekanan 202323",
+  "mode": "gagal_dioper (uji asli)",
+  "total_beda": 0
+ },
+ {
+  "situs": "banten",
+  "potong": "2023-06-07 12:05:00",
+  "jenis": "tengah minggu gagal tekanan 202323",
+  "mode": "gagal_dihitung_ulang",
+  "total_beda": 321,
+  "beda_P": 321,
+  "beda_P_minggu_T": 321,
+  "beda_P_paling_awal_jam_sebelum_T": 60.1,
+  "minggu_T_gagal_penuh_vs_terpotong": {
+   "suhu": [
+    false,
+    false
+   ],
+   "rh": [
+    false,
+    false
+   ],
+   "tekanan": [
+    true,
+    false
+   ],
+   "angin": [
+    false,
+    false
+   ],
+   "arah": [
+    false,
+    false
+   ]
+  }
+ },
+ {
+  "situs": "banten",
+  "potong": "2023-12-27 12:05:00",
+  "jenis": "tengah minggu gagal angin 202352",
+  "mode": "gagal_dioper (uji asli)",
+  "total_beda": 0
+ },
+ {
+  "situs": "banten",
+  "potong": "2023-12-27 12:05:00",
+  "jenis": "tengah minggu gagal angin 202352",
+  "mode": "gagal_dihitung_ulang",
+  "total_beda": 335,
+  "beda_W": 335,
+  "beda_W_minggu_T": 335,
+  "beda_W_paling_awal_jam_sebelum_T": 60.1,
+  "minggu_T_gagal_penuh_vs_terpotong": {
+   "suhu": [
+    false,
+    false
+   ],
+   "rh": [
+    false,
+    false
+   ],
+   "tekanan": [
+    false,
+    false
+   ],
+   "angin": [
+    true,
+    false
+   ],
+   "arah": [
+    false,
+    false
+   ]
+  }
+ },
+ {
+  "situs": "banten",
+  "potong": "2025-01-01 12:05:00",
+  "jenis": "tengah minggu gagal angin 202501",
+  "mode": "gagal_dioper (uji asli)",
+  "total_beda": 0
+ },
+ {
+  "situs": "banten",
+  "potong": "2025-01-01 12:05:00",
+  "jenis": "tengah minggu gagal angin 202501",
+  "mode": "gagal_dihitung_ulang",
+  "total_beda": 0,
+  "minggu_T_gagal_penuh_vs_terpotong": {
+   "suhu": [
+    false,
+    false
+   ],
+   "rh": [
+    false,
+    false
+   ],
+   "tekanan": [
+    false,
+    false
+   ],
+   "angin": [
+    true,
+    true
+   ],
+   "arah": [
+    false,
+    false
+   ]
+  }
+ },
+ {
+  "situs": "banten",
+  "potong": "2025-11-12 12:05:00",
+  "jenis": "tengah minggu gagal angin 202546",
+  "mode": "gagal_dioper (uji asli)",
+  "total_beda": 0
+ },
+ {
+  "situs": "banten",
+  "potong": "2025-11-12 12:05:00",
+  "jenis": "tengah minggu gagal angin 202546",
+  "mode": "gagal_dihitung_ulang",
+  "total_beda": 0,
+  "minggu_T_gagal_penuh_vs_terpotong": {
+   "suhu": [
+    false,
+    false
+   ],
+   "rh": [
+    false,
+    false
+   ],
+   "tekanan": [
+    false,
+    false
+   ],
+   "angin": [
+    true,
+    true
+   ],
+   "arah": [
+    false,
+    false
+   ]
+  }
+ },
+ {
+  "situs": "bengkulu",
+  "potong": "2024-03-04 08:15",
+  "jenis": "acak",
+  "mode": "gagal_dioper (uji asli)",
+  "total_beda": 0
+ },
+ {
+  "situs": "bengkulu",
+  "potong": "2024-03-04 08:15",
+  "jenis": "acak",
+  "mode": "gagal_dihitung_ulang",
+  "total_beda": 0,
+  "minggu_T_gagal_penuh_vs_terpotong": {
+   "suhu": [
+    false,
+    false
+   ],
+   "rh": [
+    false,
+    false
+   ],
+   "tekanan": [
+    false,
+    false
+   ],
+   "angin": [
+    false,
+    false
+   ],
+   "arah": [
+    false,
+    false
+   ]
+  }
+ },
+ {
+  "situs": "bengkulu",
+  "potong": "2024-03-07 13:35",
+  "jenis": "acak",
+  "mode": "gagal_dioper (uji asli)",
+  "total_beda": 0
+ },
+ {
+  "situs": "bengkulu",
+  "potong": "2024-03-07 13:35",
+  "jenis": "acak",
+  "mode": "gagal_dihitung_ulang",
+  "total_beda": 0,
+  "minggu_T_gagal_penuh_vs_terpotong": {
+   "suhu": [
+    false,
+    false
+   ],
+   "rh": [
+    false,
+    false
+   ],
+   "tekanan": [
+    false,
+    false
+   ],
+   "angin": [
+    false,
+    false
+   ],
+   "arah": [
+    false,
+    false
+   ]
+  }
+ },
+ {
+  "situs": "bengkulu",
+  "potong": "2025-06-19 12:25",
+  "jenis": "acak",
+  "mode": "gagal_dioper (uji asli)",
+  "total_beda": 0
+ },
+ {
+  "situs": "bengkulu",
+  "potong": "2025-06-19 12:25",
+  "jenis": "acak",
+  "mode": "gagal_dihitung_ulang",
+  "total_beda": 0,
+  "minggu_T_gagal_penuh_vs_terpotong": {
+   "suhu": [
+    false,
+    false
+   ],
+   "rh": [
+    false,
+    false
+   ],
+   "tekanan": [
+    false,
+    false
+   ],
+   "angin": [
+    true,
+    true
+   ],
+   "arah": [
+    false,
+    false
+   ]
+  }
+ },
+ {
+  "situs": "bengkulu",
+  "potong": "2022-04-27 12:05:00",
+  "jenis": "tengah minggu gagal suhu 202217",
+  "mode": "gagal_dioper (uji asli)",
+  "total_beda": 0
+ },
+ {
+  "situs": "bengkulu",
+  "potong": "2022-04-27 12:05:00",
+  "jenis": "tengah minggu gagal suhu 202217",
+  "mode": "gagal_dihitung_ulang",
+  "total_beda": 616,
+  "beda_T": 299,
+  "beda_T_minggu_T": 299,
+  "beda_T_paling_awal_jam_sebelum_T": 60.1,
+  "beda_D": 317,
+  "beda_D_minggu_T": 317,
+  "beda_D_paling_awal_jam_sebelum_T": 60.1,
+  "minggu_T_gagal_penuh_vs_terpotong": {
+   "suhu": [
+    true,
+    false
+   ],
+   "rh": [
+    false,
+    false
+   ],
+   "tekanan": [
+    true,
+    true
+   ],
+   "angin": [
+    true,
+    true
+   ],
+   "arah": [
+    true,
+    false
+   ]
+  }
+ },
+ {
+  "situs": "bengkulu",
+  "potong": "2022-05-11 12:05:00",
+  "jenis": "tengah minggu gagal suhu 202219",
+  "mode": "gagal_dioper (uji asli)",
+  "total_beda": 0
+ },
+ {
+  "situs": "bengkulu",
+  "potong": "2022-05-11 12:05:00",
+  "jenis": "tengah minggu gagal suhu 202219",
+  "mode": "gagal_dihitung_ulang",
+  "total_beda": 0,
+  "minggu_T_gagal_penuh_vs_terpotong": {
+   "suhu": [
+    true,
+    true
+   ],
+   "rh": [
+    false,
+    false
+   ],
+   "tekanan": [
+    true,
+    true
+   ],
+   "angin": [
+    false,
+    false
+   ],
+   "arah": [
+    false,
+    false
+   ]
+  }
+ },
+ {
+  "situs": "bengkulu",
+  "potong": "2024-06-12 12:05:00",
+  "jenis": "tengah minggu gagal suhu 202424",
+  "mode": "gagal_dioper (uji asli)",
+  "total_beda": 0
+ },
+ {
+  "situs": "bengkulu",
+  "potong": "2024-06-12 12:05:00",
+  "jenis": "tengah minggu gagal suhu 202424",
+  "mode": "gagal_dihitung_ulang",
+  "total_beda": 0,
+  "minggu_T_gagal_penuh_vs_terpotong": {
+   "suhu": [
+    true,
+    true
+   ],
+   "rh": [
+    true,
+    true
+   ],
+   "tekanan": [
+    false,
+    false
+   ],
+   "angin": [
+    false,
+    false
+   ],
+   "arah": [
+    false,
+    false
+   ]
+  }
+ },
+ {
+  "situs": "bengkulu",
+  "potong": "2024-06-05 12:05:00",
+  "jenis": "tengah minggu gagal rh 202423",
+  "mode": "gagal_dioper (uji asli)",
+  "total_beda": 0
+ },
+ {
+  "situs": "bengkulu",
+  "potong": "2024-06-05 12:05:00",
+  "jenis": "tengah minggu gagal rh 202423",
+  "mode": "gagal_dihitung_ulang",
+  "total_beda": 718,
+  "beda_T": 358,
+  "beda_T_minggu_T": 358,
+  "beda_T_paling_awal_jam_sebelum_T": 60.1,
+  "beda_H": 360,
+  "beda_H_minggu_T": 360,
+  "beda_H_paling_awal_jam_sebelum_T": 60.1,
+  "minggu_T_gagal_penuh_vs_terpotong": {
+   "suhu": [
+    true,
+    false
+   ],
+   "rh": [
+    true,
+    false
+   ],
+   "tekanan": [
+    false,
+    false
+   ],
+   "angin": [
+    false,
+    false
+   ],
+   "arah": [
+    false,
+    false
+   ]
+  }
+ },
+ {
+  "situs": "bengkulu",
+  "potong": "2024-06-12 12:05:00",
+  "jenis": "tengah minggu gagal rh 202424",
+  "mode": "gagal_dioper (uji asli)",
+  "total_beda": 0
+ },
+ {
+  "situs": "bengkulu",
+  "potong": "2024-06-12 12:05:00",
+  "jenis": "tengah minggu gagal rh 202424",
+  "mode": "gagal_dihitung_ulang",
+  "total_beda": 0,
+  "minggu_T_gagal_penuh_vs_terpotong": {
+   "suhu": [
+    true,
+    true
+   ],
+   "rh": [
+    true,
+    true
+   ],
+   "tekanan": [
+    false,
+    false
+   ],
+   "angin": [
+    false,
+    false
+   ],
+   "arah": [
+    false,
+    false
+   ]
+  }
+ },
+ {
+  "situs": "bengkulu",
+  "potong": "2022-04-27 12:05:00",
+  "jenis": "tengah minggu gagal tekanan 202217",
+  "mode": "gagal_dioper (uji asli)",
+  "total_beda": 0
+ },
+ {
+  "situs": "bengkulu",
+  "potong": "2022-04-27 12:05:00",
+  "jenis": "tengah minggu gagal tekanan 202217",
+  "mode": "gagal_dihitung_ulang",
+  "total_beda": 616,
+  "beda_T": 299,
+  "beda_T_minggu_T": 299,
+  "beda_T_paling_awal_jam_sebelum_T": 60.1,
+  "beda_D": 317,
+  "beda_D_minggu_T": 317,
+  "beda_D_paling_awal_jam_sebelum_T": 60.1,
+  "minggu_T_gagal_penuh_vs_terpotong": {
+   "suhu": [
+    true,
+    false
+   ],
+   "rh": [
+    false,
+    false
+   ],
+   "tekanan": [
+    true,
+    true
+   ],
+   "angin": [
+    true,
+    true
+   ],
+   "arah": [
+    true,
+    false
+   ]
+  }
+ },
+ {
+  "situs": "bengkulu",
+  "potong": "2022-05-04 12:05:00",
+  "jenis": "tengah minggu gagal tekanan 202218",
+  "mode": "gagal_dioper (uji asli)",
+  "total_beda": 0
+ },
+ {
+  "situs": "bengkulu",
+  "potong": "2022-05-04 12:05:00",
+  "jenis": "tengah minggu gagal tekanan 202218",
+  "mode": "gagal_dihitung_ulang",
+  "total_beda": 358,
+  "beda_P": 358,
+  "beda_P_minggu_T": 358,
+  "beda_P_paling_awal_jam_sebelum_T": 60.1,
+  "minggu_T_gagal_penuh_vs_terpotong": {
+   "suhu": [
+    false,
+    false
+   ],
+   "rh": [
+    false,
+    false
+   ],
+   "tekanan": [
+    true,
+    false
+   ],
+   "angin": [
+    false,
+    false
+   ],
+   "arah": [
+    false,
+    false
+   ]
+  }
+ },
+ {
+  "situs": "bengkulu",
+  "potong": "2022-10-12 12:05:00",
+  "jenis": "tengah minggu gagal tekanan 202241",
+  "mode": "gagal_dioper (uji asli)",
+  "total_beda": 0
+ },
+ {
+  "situs": "bengkulu",
+  "potong": "2022-10-12 12:05:00",
+  "jenis": "tengah minggu gagal tekanan 202241",
+  "mode": "gagal_dihitung_ulang",
+  "total_beda": 351,
+  "beda_P": 351,
+  "beda_P_minggu_T": 351,
+  "beda_P_paling_awal_jam_sebelum_T": 60.1,
+  "minggu_T_gagal_penuh_vs_terpotong": {
+   "suhu": [
+    false,
+    false
+   ],
+   "rh": [
+    false,
+    false
+   ],
+   "tekanan": [
+    true,
+    false
+   ],
+   "angin": [
+    false,
+    false
+   ],
+   "arah": [
+    false,
+    false
+   ]
+  }
+ },
+ {
+  "situs": "bengkulu",
+  "potong": "2022-04-27 12:05:00",
+  "jenis": "tengah minggu gagal angin 202217",
+  "mode": "gagal_dioper (uji asli)",
+  "total_beda": 0
+ },
+ {
+  "situs": "bengkulu",
+  "potong": "2022-04-27 12:05:00",
+  "jenis": "tengah minggu gagal angin 202217",
+  "mode": "gagal_dihitung_ulang",
+  "total_beda": 616,
+  "beda_T": 299,
+  "beda_T_minggu_T": 299,
+  "beda_T_paling_awal_jam_sebelum_T": 60.1,
+  "beda_D": 317,
+  "beda_D_minggu_T": 317,
+  "beda_D_paling_awal_jam_sebelum_T": 60.1,
+  "minggu_T_gagal_penuh_vs_terpotong": {
+   "suhu": [
+    true,
+    false
+   ],
+   "rh": [
+    false,
+    false
+   ],
+   "tekanan": [
+    true,
+    true
+   ],
+   "angin": [
+    true,
+    true
+   ],
+   "arah": [
+    true,
+    false
+   ]
+  }
+ },
+ {
+  "situs": "bengkulu",
+  "potong": "2025-01-22 12:05:00",
+  "jenis": "tengah minggu gagal angin 202504",
+  "mode": "gagal_dioper (uji asli)",
+  "total_beda": 0
+ },
+ {
+  "situs": "bengkulu",
+  "potong": "2025-01-22 12:05:00",
+  "jenis": "tengah minggu gagal angin 202504",
+  "mode": "gagal_dihitung_ulang",
+  "total_beda": 0,
+  "minggu_T_gagal_penuh_vs_terpotong": {
+   "suhu": [
+    false,
+    false
+   ],
+   "rh": [
+    false,
+    false
+   ],
+   "tekanan": [
+    false,
+    false
+   ],
+   "angin": [
+    true,
+    true
+   ],
+   "arah": [
+    false,
+    false
+   ]
+  }
+ },
+ {
+  "situs": "bengkulu",
+  "potong": "2025-08-27 12:05:00",
+  "jenis": "tengah minggu gagal angin 202535",
+  "mode": "gagal_dioper (uji asli)",
+  "total_beda": 0
+ },
+ {
+  "situs": "bengkulu",
+  "potong": "2025-08-27 12:05:00",
+  "jenis": "tengah minggu gagal angin 202535",
+  "mode": "gagal_dihitung_ulang",
+  "total_beda": 0,
+  "minggu_T_gagal_penuh_vs_terpotong": {
+   "suhu": [
+    false,
+    false
+   ],
+   "rh": [
+    false,
+    false
+   ],
+   "tekanan": [
+    false,
+    false
+   ],
+   "angin": [
+    true,
+    true
+   ],
+   "arah": [
+    false,
+    false
+   ]
+  }
+ },
+ {
+  "situs": "jambi",
+  "potong": "2024-03-04 08:15",
+  "jenis": "acak",
+  "mode": "gagal_dioper (uji asli)",
+  "total_beda": 0
+ },
+ {
+  "situs": "jambi",
+  "potong": "2024-03-04 08:15",
+  "jenis": "acak",
+  "mode": "gagal_dihitung_ulang",
+  "total_beda": 0,
+  "minggu_T_gagal_penuh_vs_terpotong": {
+   "suhu": [
+    false,
+    false
+   ],
+   "rh": [
+    false,
+    false
+   ],
+   "tekanan": [
+    false,
+    false
+   ],
+   "angin": [
+    false,
+    false
+   ],
+   "arah": [
+    false,
+    false
+   ]
+  }
+ },
+ {
+  "situs": "jambi",
+  "potong": "2024-03-07 13:35",
+  "jenis": "acak",
+  "mode": "gagal_dioper (uji asli)",
+  "total_beda": 0
+ },
+ {
+  "situs": "jambi",
+  "potong": "2024-03-07 13:35",
+  "jenis": "acak",
+  "mode": "gagal_dihitung_ulang",
+  "total_beda": 0,
+  "minggu_T_gagal_penuh_vs_terpotong": {
+   "suhu": [
+    false,
+    false
+   ],
+   "rh": [
+    false,
+    false
+   ],
+   "tekanan": [
+    false,
+    false
+   ],
+   "angin": [
+    false,
+    false
+   ],
+   "arah": [
+    false,
+    false
+   ]
+  }
+ },
+ {
+  "situs": "jambi",
+  "potong": "2025-06-19 12:25",
+  "jenis": "acak",
+  "mode": "gagal_dioper (uji asli)",
+  "total_beda": 0
+ },
+ {
+  "situs": "jambi",
+  "potong": "2025-06-19 12:25",
+  "jenis": "acak",
+  "mode": "gagal_dihitung_ulang",
+  "total_beda": 0,
+  "minggu_T_gagal_penuh_vs_terpotong": {
+   "suhu": [
+    false,
+    false
+   ],
+   "rh": [
+    false,
+    false
+   ],
+   "tekanan": [
+    false,
+    false
+   ],
+   "angin": [
+    false,
+    false
+   ],
+   "arah": [
+    false,
+    false
+   ]
+  }
+ },
+ {
+  "situs": "jogja",
+  "potong": "2024-03-04 08:15",
+  "jenis": "acak",
+  "mode": "gagal_dioper (uji asli)",
+  "total_beda": 0
+ },
+ {
+  "situs": "jogja",
+  "potong": "2024-03-04 08:15",
+  "jenis": "acak",
+  "mode": "gagal_dihitung_ulang",
+  "total_beda": 49,
+  "beda_P": 49,
+  "beda_P_minggu_T": 49,
+  "beda_P_paling_awal_jam_sebelum_T": 8.2,
+  "minggu_T_gagal_penuh_vs_terpotong": {
+   "suhu": [
+    false,
+    false
+   ],
+   "rh": [
+    false,
+    false
+   ],
+   "tekanan": [
+    true,
+    false
+   ],
+   "angin": [
+    false,
+    false
+   ],
+   "arah": [
+    false,
+    false
+   ]
+  }
+ },
+ {
+  "situs": "jogja",
+  "potong": "2024-03-07 13:35",
+  "jenis": "acak",
+  "mode": "gagal_dioper (uji asli)",
+  "total_beda": 0
+ },
+ {
+  "situs": "jogja",
+  "potong": "2024-03-07 13:35",
+  "jenis": "acak",
+  "mode": "gagal_dihitung_ulang",
+  "total_beda": 512,
+  "beda_P": 512,
+  "beda_P_minggu_T": 512,
+  "beda_P_paling_awal_jam_sebelum_T": 85.6,
+  "minggu_T_gagal_penuh_vs_terpotong": {
+   "suhu": [
+    false,
+    false
+   ],
+   "rh": [
+    false,
+    false
+   ],
+   "tekanan": [
+    true,
+    false
+   ],
+   "angin": [
+    false,
+    false
+   ],
+   "arah": [
+    false,
+    false
+   ]
+  }
+ },
+ {
+  "situs": "jogja",
+  "potong": "2025-06-19 12:25",
+  "jenis": "acak",
+  "mode": "gagal_dioper (uji asli)",
+  "total_beda": 0
+ },
+ {
+  "situs": "jogja",
+  "potong": "2025-06-19 12:25",
+  "jenis": "acak",
+  "mode": "gagal_dihitung_ulang",
+  "total_beda": 0,
+  "minggu_T_gagal_penuh_vs_terpotong": {
+   "suhu": [
+    false,
+    false
+   ],
+   "rh": [
+    false,
+    false
+   ],
+   "tekanan": [
+    false,
+    false
+   ],
+   "angin": [
+    false,
+    false
+   ],
+   "arah": [
+    false,
+    false
+   ]
+  }
+ },
+ {
+  "situs": "jogja",
+  "potong": "2024-03-06 12:05:00",
+  "jenis": "tengah minggu gagal tekanan 202410",
+  "mode": "gagal_dioper (uji asli)",
+  "total_beda": 0
+ },
+ {
+  "situs": "jogja",
+  "potong": "2024-03-06 12:05:00",
+  "jenis": "tengah minggu gagal tekanan 202410",
+  "mode": "gagal_dihitung_ulang",
+  "total_beda": 359,
+  "beda_P": 359,
+  "beda_P_minggu_T": 359,
+  "beda_P_paling_awal_jam_sebelum_T": 60.1,
+  "minggu_T_gagal_penuh_vs_terpotong": {
+   "suhu": [
+    false,
+    false
+   ],
+   "rh": [
+    false,
+    false
+   ],
+   "tekanan": [
+    true,
+    false
+   ],
+   "angin": [
+    false,
+    false
+   ],
+   "arah": [
+    false,
+    false
+   ]
+  }
+ },
+ {
+  "situs": "jogja",
+  "potong": "2025-01-15 12:05:00",
+  "jenis": "tengah minggu gagal tekanan 202503",
+  "mode": "gagal_dioper (uji asli)",
+  "total_beda": 0
+ },
+ {
+  "situs": "jogja",
+  "potong": "2025-01-15 12:05:00",
+  "jenis": "tengah minggu gagal tekanan 202503",
+  "mode": "gagal_dihitung_ulang",
+  "total_beda": 0,
+  "minggu_T_gagal_penuh_vs_terpotong": {
+   "suhu": [
+    false,
+    false
+   ],
+   "rh": [
+    false,
+    false
+   ],
+   "tekanan": [
+    true,
+    true
+   ],
+   "angin": [
+    false,
+    false
+   ],
+   "arah": [
+    false,
+    false
+   ]
+  }
+ },
+ {
+  "situs": "jogja",
+  "potong": "2025-10-01 12:05:00",
+  "jenis": "tengah minggu gagal tekanan 202540",
+  "mode": "gagal_dioper (uji asli)",
+  "total_beda": 0
+ },
+ {
+  "situs": "jogja",
+  "potong": "2025-10-01 12:05:00",
+  "jenis": "tengah minggu gagal tekanan 202540",
+  "mode": "gagal_dihitung_ulang",
+  "total_beda": 0,
+  "minggu_T_gagal_penuh_vs_terpotong": {
+   "suhu": [
+    false,
+    false
+   ],
+   "rh": [
+    false,
+    false
+   ],
+   "tekanan": [
+    true,
+    true
+   ],
+   "angin": [
+    false,
+    false
+   ],
+   "arah": [
+    false,
+    false
+   ]
+  }
+ },
+ {
+  "situs": "kalbar",
+  "potong": "2024-03-04 08:15",
+  "jenis": "acak",
+  "mode": "gagal_dioper (uji asli)",
+  "total_beda": 0
+ },
+ {
+  "situs": "kalbar",
+  "potong": "2024-03-04 08:15",
+  "jenis": "acak",
+  "mode": "gagal_dihitung_ulang",
+  "total_beda": 50,
+  "beda_T": 50,
+  "beda_T_minggu_T": 50,
+  "beda_T_paling_awal_jam_sebelum_T": 8.2,
+  "minggu_T_gagal_penuh_vs_terpotong": {
+   "suhu": [
+    true,
+    false
+   ],
+   "rh": [
+    false,
+    false
+   ],
+   "tekanan": [
+    false,
+    false
+   ],
+   "angin": [
+    false,
+    false
+   ],
+   "arah": [
+    false,
+    false
+   ]
+  }
+ },
+ {
+  "situs": "kalbar",
+  "potong": "2024-03-07 13:35",
+  "jenis": "acak",
+  "mode": "gagal_dioper (uji asli)",
+  "total_beda": 0
+ },
+ {
+  "situs": "kalbar",
+  "potong": "2024-03-07 13:35",
+  "jenis": "acak",
+  "mode": "gagal_dihitung_ulang",
+  "total_beda": 0,
+  "minggu_T_gagal_penuh_vs_terpotong": {
+   "suhu": [
+    true,
+    true
+   ],
+   "rh": [
+    false,
+    false
+   ],
+   "tekanan": [
+    false,
+    false
+   ],
+   "angin": [
+    false,
+    false
+   ],
+   "arah": [
+    false,
+    false
+   ]
+  }
+ },
+ {
+  "situs": "kalbar",
+  "potong": "2025-06-19 12:25",
+  "jenis": "acak",
+  "mode": "gagal_dioper (uji asli)",
+  "total_beda": 0
+ },
+ {
+  "situs": "kalbar",
+  "potong": "2025-06-19 12:25",
+  "jenis": "acak",
+  "mode": "gagal_dihitung_ulang",
+  "total_beda": 0,
+  "minggu_T_gagal_penuh_vs_terpotong": {
+   "suhu": [
+    false,
+    false
+   ],
+   "rh": [
+    false,
+    false
+   ],
+   "tekanan": [
+    false,
+    false
+   ],
+   "angin": [
+    false,
+    false
+   ],
+   "arah": [
+    false,
+    false
+   ]
+  }
+ },
+ {
+  "situs": "kalbar",
+  "potong": "2024-03-06 12:05:00",
+  "jenis": "tengah minggu gagal suhu 202410",
+  "mode": "gagal_dioper (uji asli)",
+  "total_beda": 0
+ },
+ {
+  "situs": "kalbar",
+  "potong": "2024-03-06 12:05:00",
+  "jenis": "tengah minggu gagal suhu 202410",
+  "mode": "gagal_dihitung_ulang",
+  "total_beda": 0,
+  "minggu_T_gagal_penuh_vs_terpotong": {
+   "suhu": [
+    true,
+    true
+   ],
+   "rh": [
+    false,
+    false
+   ],
+   "tekanan": [
+    false,
+    false
+   ],
+   "angin": [
+    false,
+    false
+   ],
+   "arah": [
+    false,
+    false
+   ]
+  }
+ },
+ {
+  "situs": "kalbar",
+  "potong": "2025-10-01 12:05:00",
+  "jenis": "tengah minggu gagal suhu 202540",
+  "mode": "gagal_dioper (uji asli)",
+  "total_beda": 0
+ },
+ {
+  "situs": "kalbar",
+  "potong": "2025-10-01 12:05:00",
+  "jenis": "tengah minggu gagal suhu 202540",
+  "mode": "gagal_dihitung_ulang",
+  "total_beda": 722,
+  "beda_T": 361,
+  "beda_T_minggu_T": 361,
+  "beda_T_paling_awal_jam_sebelum_T": 60.1,
+  "beda_W": 361,
+  "beda_W_minggu_T": 361,
+  "beda_W_paling_awal_jam_sebelum_T": 60.1,
+  "minggu_T_gagal_penuh_vs_terpotong": {
+   "suhu": [
+    true,
+    false
+   ],
+   "rh": [
+    false,
+    false
+   ],
+   "tekanan": [
+    false,
+    false
+   ],
+   "angin": [
+    false,
+    true
+   ],
+   "arah": [
+    false,
+    false
+   ]
+  }
+ },
+ {
+  "situs": "kalbar",
+  "potong": "2025-12-17 12:05:00",
+  "jenis": "tengah minggu gagal suhu 202551",
+  "mode": "gagal_dioper (uji asli)",
+  "total_beda": 0
+ },
+ {
+  "situs": "kalbar",
+  "potong": "2025-12-17 12:05:00",
+  "jenis": "tengah minggu gagal suhu 202551",
+  "mode": "gagal_dihitung_ulang",
+  "total_beda": 359,
+  "beda_P": 359,
+  "beda_P_minggu_T": 359,
+  "beda_P_paling_awal_jam_sebelum_T": 60.1,
+  "minggu_T_gagal_penuh_vs_terpotong": {
+   "suhu": [
+    true,
+    true
+   ],
+   "rh": [
+    false,
+    false
+   ],
+   "tekanan": [
+    true,
+    false
+   ],
+   "angin": [
+    true,
+    true
+   ],
+   "arah": [
+    false,
+    false
+   ]
+  }
+ },
+ {
+  "situs": "kalbar",
+  "potong": "2025-12-03 12:05:00",
+  "jenis": "tengah minggu gagal tekanan 202549",
+  "mode": "gagal_dioper (uji asli)",
+  "total_beda": 0
+ },
+ {
+  "situs": "kalbar",
+  "potong": "2025-12-03 12:05:00",
+  "jenis": "tengah minggu gagal tekanan 202549",
+  "mode": "gagal_dihitung_ulang",
+  "total_beda": 361,
+  "beda_W": 361,
+  "beda_W_minggu_T": 361,
+  "beda_W_paling_awal_jam_sebelum_T": 60.1,
+  "minggu_T_gagal_penuh_vs_terpotong": {
+   "suhu": [
+    true,
+    true
+   ],
+   "rh": [
+    false,
+    false
+   ],
+   "tekanan": [
+    true,
+    true
+   ],
+   "angin": [
+    true,
+    false
+   ],
+   "arah": [
+    false,
+    false
+   ]
+  }
+ },
+ {
+  "situs": "kalbar",
+  "potong": "2025-12-10 12:05:00",
+  "jenis": "tengah minggu gagal tekanan 202550",
+  "mode": "gagal_dioper (uji asli)",
+  "total_beda": 0
+ },
+ {
+  "situs": "kalbar",
+  "potong": "2025-12-10 12:05:00",
+  "jenis": "tengah minggu gagal tekanan 202550",
+  "mode": "gagal_dihitung_ulang",
+  "total_beda": 354,
+  "beda_P": 354,
+  "beda_P_minggu_T": 354,
+  "beda_P_paling_awal_jam_sebelum_T": 60.1,
+  "minggu_T_gagal_penuh_vs_terpotong": {
+   "suhu": [
+    true,
+    true
+   ],
+   "rh": [
+    false,
+    false
+   ],
+   "tekanan": [
+    true,
+    false
+   ],
+   "angin": [
+    true,
+    true
+   ],
+   "arah": [
+    false,
+    false
+   ]
+  }
+ },
+ {
+  "situs": "kalbar",
+  "potong": "2025-12-17 12:05:00",
+  "jenis": "tengah minggu gagal tekanan 202551",
+  "mode": "gagal_dioper (uji asli)",
+  "total_beda": 0
+ },
+ {
+  "situs": "kalbar",
+  "potong": "2025-12-17 12:05:00",
+  "jenis": "tengah minggu gagal tekanan 202551",
+  "mode": "gagal_dihitung_ulang",
+  "total_beda": 359,
+  "beda_P": 359,
+  "beda_P_minggu_T": 359,
+  "beda_P_paling_awal_jam_sebelum_T": 60.1,
+  "minggu_T_gagal_penuh_vs_terpotong": {
+   "suhu": [
+    true,
+    true
+   ],
+   "rh": [
+    false,
+    false
+   ],
+   "tekanan": [
+    true,
+    false
+   ],
+   "angin": [
+    true,
+    true
+   ],
+   "arah": [
+    false,
+    false
+   ]
+  }
+ },
+ {
+  "situs": "kalbar",
+  "potong": "2022-06-08 12:05:00",
+  "jenis": "tengah minggu gagal angin 202223",
+  "mode": "gagal_dioper (uji asli)",
+  "total_beda": 0
+ },
+ {
+  "situs": "kalbar",
+  "potong": "2022-06-08 12:05:00",
+  "jenis": "tengah minggu gagal angin 202223",
+  "mode": "gagal_dihitung_ulang",
+  "total_beda": 0,
+  "minggu_T_gagal_penuh_vs_terpotong": {
+   "suhu": [
+    false,
+    false
+   ],
+   "rh": [
+    false,
+    false
+   ],
+   "tekanan": [
+    false,
+    false
+   ],
+   "angin": [
+    true,
+    true
+   ],
+   "arah": [
+    false,
+    false
+   ]
+  }
+ },
+ {
+  "situs": "kalbar",
+  "potong": "2022-12-21 12:05:00",
+  "jenis": "tengah minggu gagal angin 202251",
+  "mode": "gagal_dioper (uji asli)",
+  "total_beda": 0
+ },
+ {
+  "situs": "kalbar",
+  "potong": "2022-12-21 12:05:00",
+  "jenis": "tengah minggu gagal angin 202251",
+  "mode": "gagal_dihitung_ulang",
+  "total_beda": 0,
+  "minggu_T_gagal_penuh_vs_terpotong": {
+   "suhu": [
+    false,
+    false
+   ],
+   "rh": [
+    false,
+    false
+   ],
+   "tekanan": [
+    false,
+    false
+   ],
+   "angin": [
+    true,
+    true
+   ],
+   "arah": [
+    false,
+    false
+   ]
+  }
+ },
+ {
+  "situs": "kalbar",
+  "potong": "2025-12-17 12:05:00",
+  "jenis": "tengah minggu gagal angin 202551",
+  "mode": "gagal_dioper (uji asli)",
+  "total_beda": 0
+ },
+ {
+  "situs": "kalbar",
+  "potong": "2025-12-17 12:05:00",
+  "jenis": "tengah minggu gagal angin 202551",
+  "mode": "gagal_dihitung_ulang",
+  "total_beda": 359,
+  "beda_P": 359,
+  "beda_P_minggu_T": 359,
+  "beda_P_paling_awal_jam_sebelum_T": 60.1,
+  "minggu_T_gagal_penuh_vs_terpotong": {
+   "suhu": [
+    true,
+    true
+   ],
+   "rh": [
+    false,
+    false
+   ],
+   "tekanan": [
+    true,
+    false
+   ],
+   "angin": [
+    true,
+    true
+   ],
+   "arah": [
+    false,
+    false
+   ]
+  }
+ },
+ {
+  "situs": "semarang",
+  "potong": "2024-03-04 08:15",
+  "jenis": "acak",
+  "mode": "gagal_dioper (uji asli)",
+  "total_beda": 0
+ },
+ {
+  "situs": "semarang",
+  "potong": "2024-03-04 08:15",
+  "jenis": "acak",
+  "mode": "gagal_dihitung_ulang",
+  "total_beda": 0,
+  "minggu_T_gagal_penuh_vs_terpotong": {
+   "suhu": [
+    false,
+    false
+   ],
+   "rh": [
+    false,
+    false
+   ],
+   "tekanan": [
+    false,
+    false
+   ],
+   "angin": [
+    false,
+    false
+   ],
+   "arah": [
+    false,
+    false
+   ]
+  }
+ },
+ {
+  "situs": "semarang",
+  "potong": "2024-03-07 13:35",
+  "jenis": "acak",
+  "mode": "gagal_dioper (uji asli)",
+  "total_beda": 0
+ },
+ {
+  "situs": "semarang",
+  "potong": "2024-03-07 13:35",
+  "jenis": "acak",
+  "mode": "gagal_dihitung_ulang",
+  "total_beda": 1020,
+  "beda_P": 506,
+  "beda_P_minggu_T": 506,
+  "beda_P_paling_awal_jam_sebelum_T": 85.6,
+  "beda_D": 514,
+  "beda_D_minggu_T": 514,
+  "beda_D_paling_awal_jam_sebelum_T": 85.6,
+  "minggu_T_gagal_penuh_vs_terpotong": {
+   "suhu": [
+    false,
+    false
+   ],
+   "rh": [
+    false,
+    false
+   ],
+   "tekanan": [
+    false,
+    true
+   ],
+   "angin": [
+    false,
+    false
+   ],
+   "arah": [
+    false,
+    true
+   ]
+  }
+ },
+ {
+  "situs": "semarang",
+  "potong": "2025-06-19 12:25",
+  "jenis": "acak",
+  "mode": "gagal_dioper (uji asli)",
+  "total_beda": 0
+ },
+ {
+  "situs": "semarang",
+  "potong": "2025-06-19 12:25",
+  "jenis": "acak",
+  "mode": "gagal_dihitung_ulang",
+  "total_beda": 0,
+  "minggu_T_gagal_penuh_vs_terpotong": {
+   "suhu": [
+    false,
+    false
+   ],
+   "rh": [
+    false,
+    false
+   ],
+   "tekanan": [
+    false,
+    false
+   ],
+   "angin": [
+    false,
+    false
+   ],
+   "arah": [
+    false,
+    false
+   ]
+  }
+ },
+ {
+  "situs": "semarang",
+  "potong": "2022-05-11 12:05:00",
+  "jenis": "tengah minggu gagal rh 202219",
+  "mode": "gagal_dioper (uji asli)",
+  "total_beda": 0
+ },
+ {
+  "situs": "semarang",
+  "potong": "2022-05-11 12:05:00",
+  "jenis": "tengah minggu gagal rh 202219",
+  "mode": "gagal_dihitung_ulang",
+  "total_beda": 0,
+  "minggu_T_gagal_penuh_vs_terpotong": {
+   "suhu": [
+    false,
+    false
+   ],
+   "rh": [
+    true,
+    true
+   ],
+   "tekanan": [
+    false,
+    false
+   ],
+   "angin": [
+    false,
+    false
+   ],
+   "arah": [
+    false,
+    false
+   ]
+  }
+ },
+ {
+  "situs": "semarang",
+  "potong": "2022-06-15 12:05:00",
+  "jenis": "tengah minggu gagal rh 202224",
+  "mode": "gagal_dioper (uji asli)",
+  "total_beda": 0
+ },
+ {
+  "situs": "semarang",
+  "potong": "2022-06-15 12:05:00",
+  "jenis": "tengah minggu gagal rh 202224",
+  "mode": "gagal_dihitung_ulang",
+  "total_beda": 360,
+  "beda_H": 360,
+  "beda_H_minggu_T": 360,
+  "beda_H_paling_awal_jam_sebelum_T": 60.1,
+  "minggu_T_gagal_penuh_vs_terpotong": {
+   "suhu": [
+    false,
+    false
+   ],
+   "rh": [
+    true,
+    false
+   ],
+   "tekanan": [
+    false,
+    false
+   ],
+   "angin": [
+    false,
+    false
+   ],
+   "arah": [
+    false,
+    false
+   ]
+  }
+ },
+ {
+  "situs": "semarang",
+  "potong": "2022-11-30 12:05:00",
+  "jenis": "tengah minggu gagal angin 202248",
+  "mode": "gagal_dioper (uji asli)",
+  "total_beda": 2,
+  "beda_P": 1,
+  "beda_P_minggu_T": 1,
+  "beda_P_paling_awal_jam_sebelum_T": 0.1,
+  "beda_met_bias_tekanan": 1
+ },
+ {
+  "situs": "semarang",
+  "potong": "2022-11-30 12:05:00",
+  "jenis": "tengah minggu gagal angin 202248",
+  "mode": "gagal_dihitung_ulang",
+  "total_beda": 2,
+  "beda_P": 1,
+  "beda_P_minggu_T": 1,
+  "beda_P_paling_awal_jam_sebelum_T": 0.1,
+  "beda_met_bias_tekanan": 1,
+  "minggu_T_gagal_penuh_vs_terpotong": {
+   "suhu": [
+    false,
+    false
+   ],
+   "rh": [
+    false,
+    false
+   ],
+   "tekanan": [
+    false,
+    false
+   ],
+   "angin": [
+    true,
+    true
+   ],
+   "arah": [
+    false,
+    false
+   ]
+  }
+ },
+ {
+  "situs": "semarang",
+  "potong": "2022-12-07 12:05:00",
+  "jenis": "tengah minggu gagal angin 202249",
+  "mode": "gagal_dioper (uji asli)",
+  "total_beda": 0
+ },
+ {
+  "situs": "semarang",
+  "potong": "2022-12-07 12:05:00",
+  "jenis": "tengah minggu gagal angin 202249",
+  "mode": "gagal_dihitung_ulang",
+  "total_beda": 0,
+  "minggu_T_gagal_penuh_vs_terpotong": {
+   "suhu": [
+    false,
+    false
+   ],
+   "rh": [
+    false,
+    false
+   ],
+   "tekanan": [
+    false,
+    false
+   ],
+   "angin": [
+    true,
+    true
+   ],
+   "arah": [
+    false,
+    false
+   ]
+  }
+ },
+ {
+  "situs": "semarang",
+  "potong": "2022-12-21 12:05:00",
+  "jenis": "tengah minggu gagal angin 202251",
+  "mode": "gagal_dioper (uji asli)",
+  "total_beda": 0
+ },
+ {
+  "situs": "semarang",
+  "potong": "2022-12-21 12:05:00",
+  "jenis": "tengah minggu gagal angin 202251",
+  "mode": "gagal_dihitung_ulang",
+  "total_beda": 0,
+  "minggu_T_gagal_penuh_vs_terpotong": {
+   "suhu": [
+    false,
+    false
+   ],
+   "rh": [
+    false,
+    false
+   ],
+   "tekanan": [
+    false,
+    false
+   ],
+   "angin": [
+    true,
+    true
+   ],
+   "arah": [
+    false,
+    false
+   ]
+  }
+ }
+]

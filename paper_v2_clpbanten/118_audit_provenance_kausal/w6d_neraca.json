@@ -1,0 +1,278 @@
+{
+ "neraca": [
+  {
+   "situs": "banten",
+   "tahun": 2022,
+   "v611_rasio": 1.015,
+   "v611_dalam_8pct": 0.994,
+   "v611_n": 19280,
+   "logger_rasio": 1.022,
+   "logger_dalam_8pct": 0.978,
+   "logger_n": 13763
+  },
+  {
+   "situs": "banten",
+   "tahun": 2023,
+   "v611_rasio": 1.021,
+   "v611_dalam_8pct": 0.986,
+   "v611_n": 19672,
+   "logger_rasio": 1.022,
+   "logger_dalam_8pct": 0.913,
+   "logger_n": 19467
+  },
+  {
+   "situs": "banten",
+   "tahun": 2024,
+   "v611_rasio": 1.02,
+   "v611_dalam_8pct": 0.999,
+   "v611_n": 19413,
+   "logger_rasio": 1.013,
+   "logger_dalam_8pct": 0.961,
+   "logger_n": 19415
+  },
+  {
+   "situs": "banten",
+   "tahun": 2025,
+   "v611_rasio": 1.017,
+   "v611_dalam_8pct": 0.998,
+   "v611_n": 19297,
+   "logger_rasio": 1.021,
+   "logger_dalam_8pct": 0.985,
+   "logger_n": 15110
+  },
+  {
+   "situs": "bengkulu",
+   "tahun": 2022,
+   "v611_rasio": 1.0,
+   "v611_dalam_8pct": 1.0,
+   "v611_n": 19739,
+   "logger_rasio": 1.139,
+   "logger_dalam_8pct": 0.63,
+   "logger_n": 18899
+  },
+  {
+   "situs": "bengkulu",
+   "tahun": 2023,
+   "v611_rasio": 1.0,
+   "v611_dalam_8pct": 1.0,
+   "v611_n": 19918,
+   "logger_rasio": 1.167,
+   "logger_dalam_8pct": 0.348,
+   "logger_n": 19718
+  },
+  {
+   "situs": "bengkulu",
+   "tahun": 2024,
+   "v611_rasio": 1.0,
+   "v611_dalam_8pct": 1.0,
+   "v611_n": 19718,
+   "logger_rasio": 1.172,
+   "logger_dalam_8pct": 0.363,
+   "logger_n": 19685
+  },
+  {
+   "situs": "bengkulu",
+   "tahun": 2025,
+   "v611_rasio": 1.021,
+   "v611_dalam_8pct": 0.985,
+   "v611_n": 19799,
+   "logger_rasio": 1.039,
+   "logger_dalam_8pct": 0.887,
+   "logger_n": 19767
+  },
+  {
+   "situs": "jambi",
+   "tahun": 2022,
+   "v611_rasio": 1.029,
+   "v611_dalam_8pct": 0.987,
+   "v611_n": 19711,
+   "logger_rasio": 1.043,
+   "logger_dalam_8pct": 0.914,
+   "logger_n": 18197
+  },
+  {
+   "situs": "jambi",
+   "tahun": 2023,
+   "v611_rasio": 1.03,
+   "v611_dalam_8pct": 0.996,
+   "v611_n": 19617,
+   "logger_rasio": 1.034,
+   "logger_dalam_8pct": 0.946,
+   "logger_n": 19573
+  },
+  {
+   "situs": "jambi",
+   "tahun": 2024,
+   "v611_rasio": 1.004,
+   "v611_dalam_8pct": 1.0,
+   "v611_n": 19656,
+   "logger_rasio": 1.008,
+   "logger_dalam_8pct": 0.987,
+   "logger_n": 15136
+  },
+  {
+   "situs": "jambi",
+   "tahun": 2025,
+   "v611_rasio": 1.021,
+   "v611_dalam_8pct": 0.984,
+   "v611_n": 19581,
+   "logger_rasio": 1.032,
+   "logger_dalam_8pct": 0.942,
+   "logger_n": 16667
+  },
+  {
+   "situs": "jogja",
+   "tahun": 2022,
+   "v611_rasio": 1.006,
+   "v611_dalam_8pct": 0.993,
+   "v611_n": 19190,
+   "logger_rasio": 0.949,
+   "logger_dalam_8pct": 0.757,
+   "logger_n": 11146
+  },
+  {
+   "situs": "jogja",
+   "tahun": 2023,
+   "v611_rasio": 1.001,
+   "v611_dalam_8pct": 0.992,
+   "v611_n": 19558,
+   "logger_rasio": 0.836,
+   "logger_dalam_8pct": 0.639,
+   "logger_n": 19490
+  },
+  {
+   "situs": "jogja",
+   "tahun": 2024,
+   "v611_rasio": 1.003,
+   "v611_dalam_8pct": 0.992,
+   "v611_n": 19333,
+   "logger_rasio": 0.924,
+   "logger_dalam_8pct": 0.82,
+   "logger_n": 19303
+  },
+  {
+   "situs": "jogja",
+   "tahun": 2025,
+   "v611_rasio": 1.001,
+   "v611_dalam_8pct": 0.994,
+   "v611_n": 19197,
+   "logger_rasio": 0.87,
+   "logger_dalam_8pct": 0.728,
+   "logger_n": 19188
+  },
+  {
+   "situs": "kalbar",
+   "tahun": 2022,
+   "v611_rasio": 1.023,
+   "v611_dalam_8pct": 0.997,
+   "v611_n": 19626,
+   "logger_rasio": 1.314,
+   "logger_dalam_8pct": 0.104,
+   "logger_n": 481
+  },
+  {
+   "situs": "kalbar",
+   "tahun": 2023,
+   "v611_rasio": 1.009,
+   "v611_dalam_8pct": 0.991,
+   "v611_n": 19722,
+   "logger_rasio": 1.017,
+   "logger_dalam_8pct": 0.829,
+   "logger_n": 15558
+  },
+  {
+   "situs": "kalbar",
+   "tahun": 2024,
+   "v611_rasio": 1.005,
+   "v611_dalam_8pct": 0.993,
+   "v611_n": 19694,
+   "logger_rasio": 0.993,
+   "logger_dalam_8pct": 0.908,
+   "logger_n": 16247
+  },
+  {
+   "situs": "kalbar",
+   "tahun": 2025,
+   "v611_rasio": 1.019,
+   "v611_dalam_8pct": 0.993,
+   "v611_n": 19703,
+   "logger_rasio": 1.074,
+   "logger_dalam_8pct": 0.837,
+   "logger_n": 15305
+  },
+  {
+   "situs": "semarang",
+   "tahun": 2022,
+   "v611_rasio": 1.024,
+   "v611_dalam_8pct": 0.995,
+   "v611_n": 19527,
+   "logger_rasio": 1.037,
+   "logger_dalam_8pct": 0.958,
+   "logger_n": 8222
+  },
+  {
+   "situs": "semarang",
+   "tahun": 2023,
+   "v611_rasio": 1.019,
+   "v611_dalam_8pct": 0.98,
+   "v611_n": 19817,
+   "logger_rasio": 1.006,
+   "logger_dalam_8pct": 0.678,
+   "logger_n": 16133
+  },
+  {
+   "situs": "semarang",
+   "tahun": 2024,
+   "v611_rasio": 1.018,
+   "v611_dalam_8pct": 0.986,
+   "v611_n": 19739,
+   "logger_rasio": 1.213,
+   "logger_dalam_8pct": 0.135,
+   "logger_n": 19520
+  },
+  {
+   "situs": "semarang",
+   "tahun": 2025,
+   "v611_rasio": 1.014,
+   "v611_dalam_8pct": 0.989,
+   "v611_n": 19555,
+   "logger_rasio": 1.103,
+   "logger_dalam_8pct": 0.157,
+   "logger_n": 19182
+  }
+ ],
+ "label_bengkulu_2022": {
+  "slot": 23636,
+  "sama_DBv2": 15468,
+  "label": {
+   "ghi_sumber": {
+    "sama_DBv2": {
+     "logger": 15468
+    },
+    "beda_DBv2": {
+     "logger": 8168
+    }
+   },
+   "ghi_origin_v2": {
+    "sama_DBv2": {
+     "measured": 15465,
+     "qc_filled_aws_calibrated": 3
+    },
+    "beda_DBv2": {
+     "measured": 8164,
+     "qc_filled_aws_calibrated": 4
+    }
+   },
+   "qc_ghi": {
+    "sama_DBv2": {
+     "0": 15468
+    },
+    "beda_DBv2": {
+     "0": 8168
+    }
+   },
+   "v5_ralat83_sama_DBv2": 0.0058,
+   "v5_valid85_sama_DBv2": 0.6544
+  }
+ }
+}

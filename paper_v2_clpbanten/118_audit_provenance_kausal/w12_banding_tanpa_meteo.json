@@ -1,0 +1,615 @@
+{
+ "ringkas": {
+  "n": 30,
+  "dR2_rerata_min": -0.00604,
+  "dR2_rerata_maks": 0.00325,
+  "dR2_rerata_median": 0.00043999999999999996,
+  "dR2_ensambel_min": -0.00648,
+  "dR2_ensambel_maks": 0.00318,
+  "n_dR2_ensambel_negatif": 13,
+  "n_CI_ensambel_memuat_nol": 20,
+  "n_abs_dR2_rerata_lebih_kecil_dari_sd_seed": 16
+ },
+ "rinci": [
+  {
+   "situs": "banten",
+   "model": "MLP",
+   "R2_naskah_rerata": 0.84478,
+   "R2_kausal_rerata": 0.83874,
+   "dR2_per_seed": [
+    -0.00466,
+    -0.00698,
+    -0.00609,
+    -0.00676,
+    -0.00572
+   ],
+   "dR2_rerata": -0.00604,
+   "sd_antar_seed_naskah": 0.00154,
+   "dR2_ensambel": -0.00648,
+   "dR2_ensambel_CI95": [
+    -0.00967,
+    -0.00324
+   ]
+  },
+  {
+   "situs": "banten",
+   "model": "LSTM",
+   "R2_naskah_rerata": 0.83939,
+   "R2_kausal_rerata": 0.8394,
+   "dR2_per_seed": [
+    -0.00097,
+    0.00036,
+    0.00224,
+    0.00081,
+    -0.00241
+   ],
+   "dR2_rerata": 1e-05,
+   "sd_antar_seed_naskah": 0.00084,
+   "dR2_ensambel": 0.0003,
+   "dR2_ensambel_CI95": [
+    -0.00344,
+    0.00383
+   ]
+  },
+  {
+   "situs": "banten",
+   "model": "Transformer",
+   "R2_naskah_rerata": 0.84173,
+   "R2_kausal_rerata": 0.84139,
+   "dR2_per_seed": [
+    7e-05,
+    -0.00216,
+    0.00149,
+    0.00047,
+    -0.00159
+   ],
+   "dR2_rerata": -0.00034,
+   "sd_antar_seed_naskah": 0.00085,
+   "dR2_ensambel": -0.00035,
+   "dR2_ensambel_CI95": [
+    -0.00399,
+    0.00344
+   ]
+  },
+  {
+   "situs": "banten",
+   "model": "LSTM_hybrid",
+   "R2_naskah_rerata": 0.84103,
+   "R2_kausal_rerata": 0.84046,
+   "dR2_per_seed": [
+    -0.00119,
+    -0.00316,
+    0.00388,
+    6e-05,
+    -0.00246
+   ],
+   "dR2_rerata": -0.00057,
+   "sd_antar_seed_naskah": 0.00197,
+   "dR2_ensambel": -0.00156,
+   "dR2_ensambel_CI95": [
+    -0.00547,
+    0.00248
+   ]
+  },
+  {
+   "situs": "banten",
+   "model": "Transformer_hybrid",
+   "R2_naskah_rerata": 0.8452,
+   "R2_kausal_rerata": 0.84204,
+   "dR2_per_seed": [
+    -0.00542,
+    -0.00083,
+    -0.00133,
+    -0.00579,
+    -0.00243
+   ],
+   "dR2_rerata": -0.00316,
+   "sd_antar_seed_naskah": 0.00164,
+   "dR2_ensambel": -0.00294,
+   "dR2_ensambel_CI95": [
+    -0.00647,
+    0.00065
+   ]
+  },
+  {
+   "situs": "bengkulu",
+   "model": "MLP",
+   "R2_naskah_rerata": 0.9062,
+   "R2_kausal_rerata": 0.90439,
+   "dR2_per_seed": [
+    -0.00192,
+    -0.00182,
+    -0.00295,
+    -0.00045,
+    -0.00193
+   ],
+   "dR2_rerata": -0.00181,
+   "sd_antar_seed_naskah": 0.00093,
+   "dR2_ensambel": -0.00253,
+   "dR2_ensambel_CI95": [
+    -0.00406,
+    -0.00114
+   ]
+  },
+  {
+   "situs": "bengkulu",
+   "model": "LSTM",
+   "R2_naskah_rerata": 0.90418,
+   "R2_kausal_rerata": 0.90661,
+   "dR2_per_seed": [
+    0.00202,
+    0.00312,
+    0.00504,
+    0.00135,
+    0.00062
+   ],
+   "dR2_rerata": 0.00243,
+   "sd_antar_seed_naskah": 0.00195,
+   "dR2_ensambel": 0.00179,
+   "dR2_ensambel_CI95": [
+    0.00059,
+    0.00286
+   ]
+  },
+  {
+   "situs": "bengkulu",
+   "model": "Transformer",
+   "R2_naskah_rerata": 0.9054,
+   "R2_kausal_rerata": 0.90492,
+   "dR2_per_seed": [
+    -0.00184,
+    -0.00305,
+    -0.00061,
+    0.00072,
+    0.00242
+   ],
+   "dR2_rerata": -0.00047,
+   "sd_antar_seed_naskah": 0.00165,
+   "dR2_ensambel": -0.0007,
+   "dR2_ensambel_CI95": [
+    -0.00229,
+    0.00072
+   ]
+  },
+  {
+   "situs": "bengkulu",
+   "model": "LSTM_hybrid",
+   "R2_naskah_rerata": 0.90669,
+   "R2_kausal_rerata": 0.90501,
+   "dR2_per_seed": [
+    -0.00327,
+    -0.00153,
+    -0.00144,
+    0.00095,
+    -0.0031
+   ],
+   "dR2_rerata": -0.00168,
+   "sd_antar_seed_naskah": 0.00199,
+   "dR2_ensambel": -0.00206,
+   "dR2_ensambel_CI95": [
+    -0.00386,
+    -0.00045
+   ]
+  },
+  {
+   "situs": "bengkulu",
+   "model": "Transformer_hybrid",
+   "R2_naskah_rerata": 0.90596,
+   "R2_kausal_rerata": 0.90677,
+   "dR2_per_seed": [
+    0.00095,
+    0.00109,
+    -0.00131,
+    0.0016,
+    0.00173
+   ],
+   "dR2_rerata": 0.00081,
+   "sd_antar_seed_naskah": 0.00096,
+   "dR2_ensambel": 0.00031,
+   "dR2_ensambel_CI95": [
+    -0.00122,
+    0.00167
+   ]
+  },
+  {
+   "situs": "jambi",
+   "model": "MLP",
+   "R2_naskah_rerata": 0.87191,
+   "R2_kausal_rerata": 0.87371,
+   "dR2_per_seed": [
+    0.00253,
+    0.00224,
+    0.00181,
+    0.00069,
+    0.00171
+   ],
+   "dR2_rerata": 0.0018,
+   "sd_antar_seed_naskah": 0.00037,
+   "dR2_ensambel": 0.00131,
+   "dR2_ensambel_CI95": [
+    5e-05,
+    0.00256
+   ]
+  },
+  {
+   "situs": "jambi",
+   "model": "LSTM",
+   "R2_naskah_rerata": 0.8724,
+   "R2_kausal_rerata": 0.87541,
+   "dR2_per_seed": [
+    0.00454,
+    0.0035,
+    0.00206,
+    0.00174,
+    0.0032
+   ],
+   "dR2_rerata": 0.00301,
+   "sd_antar_seed_naskah": 0.0007,
+   "dR2_ensambel": 0.00318,
+   "dR2_ensambel_CI95": [
+    0.00094,
+    0.00542
+   ]
+  },
+  {
+   "situs": "jambi",
+   "model": "Transformer",
+   "R2_naskah_rerata": 0.87207,
+   "R2_kausal_rerata": 0.87532,
+   "dR2_per_seed": [
+    0.00207,
+    0.0036,
+    0.00269,
+    0.00625,
+    0.00166
+   ],
+   "dR2_rerata": 0.00325,
+   "sd_antar_seed_naskah": 0.00182,
+   "dR2_ensambel": 0.00289,
+   "dR2_ensambel_CI95": [
+    0.00101,
+    0.00483
+   ]
+  },
+  {
+   "situs": "jambi",
+   "model": "LSTM_hybrid",
+   "R2_naskah_rerata": 0.87261,
+   "R2_kausal_rerata": 0.87504,
+   "dR2_per_seed": [
+    0.00056,
+    0.00205,
+    0.00163,
+    0.00458,
+    0.00332
+   ],
+   "dR2_rerata": 0.00243,
+   "sd_antar_seed_naskah": 0.00126,
+   "dR2_ensambel": 0.00196,
+   "dR2_ensambel_CI95": [
+    0.00011,
+    0.00392
+   ]
+  },
+  {
+   "situs": "jambi",
+   "model": "Transformer_hybrid",
+   "R2_naskah_rerata": 0.87337,
+   "R2_kausal_rerata": 0.87512,
+   "dR2_per_seed": [
+    0.0006,
+    0.00427,
+    0.00201,
+    0.00073,
+    0.00114
+   ],
+   "dR2_rerata": 0.00175,
+   "sd_antar_seed_naskah": 0.00177,
+   "dR2_ensambel": 0.00219,
+   "dR2_ensambel_CI95": [
+    0.0005,
+    0.00396
+   ]
+  },
+  {
+   "situs": "jogja",
+   "model": "MLP",
+   "R2_naskah_rerata": 0.8677,
+   "R2_kausal_rerata": 0.86659,
+   "dR2_per_seed": [
+    -0.00096,
+    -0.00098,
+    -0.00213,
+    -0.00081,
+    -0.00069
+   ],
+   "dR2_rerata": -0.00111,
+   "sd_antar_seed_naskah": 0.0009,
+   "dR2_ensambel": -0.00127,
+   "dR2_ensambel_CI95": [
+    -0.00289,
+    0.00032
+   ]
+  },
+  {
+   "situs": "jogja",
+   "model": "LSTM",
+   "R2_naskah_rerata": 0.86147,
+   "R2_kausal_rerata": 0.86286,
+   "dR2_per_seed": [
+    0.0009,
+    0.00062,
+    0.0019,
+    0.00317,
+    0.00039
+   ],
+   "dR2_rerata": 0.0014,
+   "sd_antar_seed_naskah": 0.00107,
+   "dR2_ensambel": 0.0007,
+   "dR2_ensambel_CI95": [
+    -0.00154,
+    0.00294
+   ]
+  },
+  {
+   "situs": "jogja",
+   "model": "Transformer",
+   "R2_naskah_rerata": 0.86296,
+   "R2_kausal_rerata": 0.86479,
+   "dR2_per_seed": [
+    0.00086,
+    8e-05,
+    0.00632,
+    0.00123,
+    0.00064
+   ],
+   "dR2_rerata": 0.00182,
+   "sd_antar_seed_naskah": 0.00231,
+   "dR2_ensambel": 0.00083,
+   "dR2_ensambel_CI95": [
+    -0.0015,
+    0.00322
+   ]
+  },
+  {
+   "situs": "jogja",
+   "model": "LSTM_hybrid",
+   "R2_naskah_rerata": 0.86689,
+   "R2_kausal_rerata": 0.86705,
+   "dR2_per_seed": [
+    1e-05,
+    0.00075,
+    0.00055,
+    0.00026,
+    -0.00076
+   ],
+   "dR2_rerata": 0.00016,
+   "sd_antar_seed_naskah": 0.00023,
+   "dR2_ensambel": -0.00022,
+   "dR2_ensambel_CI95": [
+    -0.00207,
+    0.00151
+   ]
+  },
+  {
+   "situs": "jogja",
+   "model": "Transformer_hybrid",
+   "R2_naskah_rerata": 0.86838,
+   "R2_kausal_rerata": 0.86769,
+   "dR2_per_seed": [
+    -0.00262,
+    0.00071,
+    -0.00146,
+    -0.00268,
+    0.00258
+   ],
+   "dR2_rerata": -0.00069,
+   "sd_antar_seed_naskah": 0.00213,
+   "dR2_ensambel": -0.00081,
+   "dR2_ensambel_CI95": [
+    -0.0026,
+    0.00102
+   ]
+  },
+  {
+   "situs": "kalbar",
+   "model": "MLP",
+   "R2_naskah_rerata": 0.89512,
+   "R2_kausal_rerata": 0.89513,
+   "dR2_per_seed": [
+    -0.00133,
+    0.001,
+    -0.00023,
+    -0.00102,
+    0.00163
+   ],
+   "dR2_rerata": 1e-05,
+   "sd_antar_seed_naskah": 0.00077,
+   "dR2_ensambel": -8e-05,
+   "dR2_ensambel_CI95": [
+    -0.00141,
+    0.00115
+   ]
+  },
+  {
+   "situs": "kalbar",
+   "model": "LSTM",
+   "R2_naskah_rerata": 0.89522,
+   "R2_kausal_rerata": 0.89672,
+   "dR2_per_seed": [
+    0.00225,
+    7e-05,
+    0.00242,
+    0.00173,
+    0.00103
+   ],
+   "dR2_rerata": 0.0015,
+   "sd_antar_seed_naskah": 0.00095,
+   "dR2_ensambel": 0.00176,
+   "dR2_ensambel_CI95": [
+    0.00031,
+    0.00318
+   ]
+  },
+  {
+   "situs": "kalbar",
+   "model": "Transformer",
+   "R2_naskah_rerata": 0.89644,
+   "R2_kausal_rerata": 0.8965,
+   "dR2_per_seed": [
+    -0.0006,
+    0.00053,
+    0.00248,
+    0.00035,
+    -0.00245
+   ],
+   "dR2_rerata": 6e-05,
+   "sd_antar_seed_naskah": 0.00056,
+   "dR2_ensambel": 0.00057,
+   "dR2_ensambel_CI95": [
+    -0.00084,
+    0.00191
+   ]
+  },
+  {
+   "situs": "kalbar",
+   "model": "LSTM_hybrid",
+   "R2_naskah_rerata": 0.89643,
+   "R2_kausal_rerata": 0.89769,
+   "dR2_per_seed": [
+    0.00251,
+    0.00195,
+    -0.00024,
+    0.001,
+    0.00106
+   ],
+   "dR2_rerata": 0.00126,
+   "sd_antar_seed_naskah": 0.00079,
+   "dR2_ensambel": 0.0005,
+   "dR2_ensambel_CI95": [
+    -0.00092,
+    0.00186
+   ]
+  },
+  {
+   "situs": "kalbar",
+   "model": "Transformer_hybrid",
+   "R2_naskah_rerata": 0.89849,
+   "R2_kausal_rerata": 0.89803,
+   "dR2_per_seed": [
+    -0.00198,
+    0.00059,
+    -9e-05,
+    -0.00102,
+    0.00025
+   ],
+   "dR2_rerata": -0.00045,
+   "sd_antar_seed_naskah": 0.00094,
+   "dR2_ensambel": -0.00086,
+   "dR2_ensambel_CI95": [
+    -0.00217,
+    0.00036
+   ]
+  },
+  {
+   "situs": "semarang",
+   "model": "MLP",
+   "R2_naskah_rerata": 0.90109,
+   "R2_kausal_rerata": 0.9015,
+   "dR2_per_seed": [
+    0.00143,
+    0.00092,
+    0.00044,
+    -0.00044,
+    -0.0003
+   ],
+   "dR2_rerata": 0.00041,
+   "sd_antar_seed_naskah": 0.00076,
+   "dR2_ensambel": 0.00016,
+   "dR2_ensambel_CI95": [
+    -0.00102,
+    0.00129
+   ]
+  },
+  {
+   "situs": "semarang",
+   "model": "LSTM",
+   "R2_naskah_rerata": 0.89757,
+   "R2_kausal_rerata": 0.89966,
+   "dR2_per_seed": [
+    0.00033,
+    0.00242,
+    0.00139,
+    0.00295,
+    0.00337
+   ],
+   "dR2_rerata": 0.00209,
+   "sd_antar_seed_naskah": 0.001,
+   "dR2_ensambel": 0.00152,
+   "dR2_ensambel_CI95": [
+    -0.00014,
+    0.00307
+   ]
+  },
+  {
+   "situs": "semarang",
+   "model": "Transformer",
+   "R2_naskah_rerata": 0.8986,
+   "R2_kausal_rerata": 0.90007,
+   "dR2_per_seed": [
+    0.00054,
+    0.00251,
+    0.0002,
+    0.00169,
+    0.00242
+   ],
+   "dR2_rerata": 0.00147,
+   "sd_antar_seed_naskah": 0.0014,
+   "dR2_ensambel": 0.00049,
+   "dR2_ensambel_CI95": [
+    -0.00082,
+    0.00184
+   ]
+  },
+  {
+   "situs": "semarang",
+   "model": "LSTM_hybrid",
+   "R2_naskah_rerata": 0.90033,
+   "R2_kausal_rerata": 0.9008,
+   "dR2_per_seed": [
+    5e-05,
+    0.00038,
+    0.00017,
+    0.00198,
+    -0.00022
+   ],
+   "dR2_rerata": 0.00047,
+   "sd_antar_seed_naskah": 0.00104,
+   "dR2_ensambel": 0.00019,
+   "dR2_ensambel_CI95": [
+    -0.00125,
+    0.00157
+   ]
+  },
+  {
+   "situs": "semarang",
+   "model": "Transformer_hybrid",
+   "R2_naskah_rerata": 0.90025,
+   "R2_kausal_rerata": 0.90073,
+   "dR2_per_seed": [
+    -0.00052,
+    -0.00024,
+    0.00443,
+    -0.00044,
+    -0.00081
+   ],
+   "dR2_rerata": 0.00048,
+   "sd_antar_seed_naskah": 0.00205,
+   "dR2_ensambel": -0.0001,
+   "dR2_ensambel_CI95": [
+    -0.00149,
+    0.00135
+   ]
+  }
+ ]
+}

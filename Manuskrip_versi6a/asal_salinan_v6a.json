@@ -1,0 +1,410 @@
+{
+ "keterangan": "Salinan apa adanya dari folder kerja penulis (akar = vault Obsidian). SHA-256 dihitung atas berkas sumber; di repositori akhir baris dinormalkan ke LF oleh .gitattributes.",
+ "berkas": [
+  {
+   "berkas": "paper_v2_clpbanten/118_audit_provenance_kausal/jalankan.ps1",
+   "sumber": "solardata_new_v2/paper_v2_clpbanten/118_audit_provenance_kausal/jalankan.ps1",
+   "sha256_sumber": "2f2ef6a9c434912525cf1525b7f7b49c57dde5c6ff030e5279aec377867c982c"
+  },
+  {
+   "berkas": "paper_v2_clpbanten/118_audit_provenance_kausal/w10_bangun_kausal.json",
+   "sumber": "solardata_new_v2/paper_v2_clpbanten/118_audit_provenance_kausal/w10_bangun_kausal.json",
+   "sha256_sumber": "b9dca979d16b7d775de09e370c0a334355fe6939508b41e93abae1f10bfe597c"
+  },
+  {
+   "berkas": "paper_v2_clpbanten/118_audit_provenance_kausal/w10_bangun_kausal.py",
+   "sumber": "solardata_new_v2/paper_v2_clpbanten/118_audit_provenance_kausal/w10_bangun_kausal.py",
+   "sha256_sumber": "a843ed5fe8f40178b4b88c4847c035a41b23d3b96c0a877bb48f9f1a56670dfd"
+  },
+  {
+   "berkas": "paper_v2_clpbanten/118_audit_provenance_kausal/w10b_latih.json",
+   "sumber": "solardata_new_v2/paper_v2_clpbanten/118_audit_provenance_kausal/w10b_latih.json",
+   "sha256_sumber": "1cfa02db47d86beb07e59aef496015b76d0ef67d3e7b90f362eaf5797daba740"
+  },
+  {
+   "berkas": "paper_v2_clpbanten/118_audit_provenance_kausal/w10b_latih.py",
+   "sumber": "solardata_new_v2/paper_v2_clpbanten/118_audit_provenance_kausal/w10b_latih.py",
+   "sha256_sumber": "4003f0054685332a5d1a3dda9f363483e9d2d0e9fbb984f25f068ace19709410"
+  },
+  {
+   "berkas": "paper_v2_clpbanten/118_audit_provenance_kausal/w11_asal_skrip.json",
+   "sumber": "solardata_new_v2/paper_v2_clpbanten/118_audit_provenance_kausal/w11_asal_skrip.json",
+   "sha256_sumber": "ed4b5eb61df22be8906d1f4211ad0c3072309c5d76fd586134a157959e2888de"
+  },
+  {
+   "berkas": "paper_v2_clpbanten/118_audit_provenance_kausal/w11_nn.py",
+   "sumber": "solardata_new_v2/paper_v2_clpbanten/118_audit_provenance_kausal/w11_nn.py",
+   "sha256_sumber": "88e60ff536a7d05fb2b0c0082853a0318214aa1d8eb81d89caaf3fc49f3ba5ec"
+  },
+  {
+   "berkas": "paper_v2_clpbanten/118_audit_provenance_kausal/w11_siapkan.py",
+   "sumber": "solardata_new_v2/paper_v2_clpbanten/118_audit_provenance_kausal/w11_siapkan.py",
+   "sha256_sumber": "aee0d7f71b239a2035e8bf16a2c8d72acc92ef1f81fff845a8d90eff17e65f97"
+  },
+  {
+   "berkas": "paper_v2_clpbanten/118_audit_provenance_kausal/w11b_banding.json",
+   "sumber": "solardata_new_v2/paper_v2_clpbanten/118_audit_provenance_kausal/w11b_banding.json",
+   "sha256_sumber": "c3a84b7ecd9e1cdabe124a9d17789cba52b211c7817a8ca53206913a53778372"
+  },
+  {
+   "berkas": "paper_v2_clpbanten/118_audit_provenance_kausal/w11b_banding.py",
+   "sumber": "solardata_new_v2/paper_v2_clpbanten/118_audit_provenance_kausal/w11b_banding.py",
+   "sha256_sumber": "799c1a2491daf60ee039e16bc244dcbdfbab4da3abfccfaf6e6c497ea04a25bd"
+  },
+  {
+   "berkas": "paper_v2_clpbanten/118_audit_provenance_kausal/w12_banding_tanpa_meteo.json",
+   "sumber": "solardata_new_v2/paper_v2_clpbanten/118_audit_provenance_kausal/w12_banding_tanpa_meteo.json",
+   "sha256_sumber": "8589ade85eac7a4bea3b0a090b0970ee6eb09d0388527bc10b5b13fd5e5812c1"
+  },
+  {
+   "berkas": "paper_v2_clpbanten/118_audit_provenance_kausal/w1_audit_versi.json",
+   "sumber": "solardata_new_v2/paper_v2_clpbanten/118_audit_provenance_kausal/w1_audit_versi.json",
+   "sha256_sumber": "0c25c75e21372290ab54b7bfe3e2bc8517b6ec2647360c2c034e5d5844ca1d9d"
+  },
+  {
+   "berkas": "paper_v2_clpbanten/118_audit_provenance_kausal/w1_audit_versi.py",
+   "sumber": "solardata_new_v2/paper_v2_clpbanten/118_audit_provenance_kausal/w1_audit_versi.py",
+   "sha256_sumber": "00517cb50e2a35373b6f4a2fa81c675cf403a27dc97d01c4b72811bb5c20910b"
+  },
+  {
+   "berkas": "paper_v2_clpbanten/118_audit_provenance_kausal/w2_uji_kausal.json",
+   "sumber": "solardata_new_v2/paper_v2_clpbanten/118_audit_provenance_kausal/w2_uji_kausal.json",
+   "sha256_sumber": "f4ae8005433a02a288816dd927e1c9e04853ea6786578796413c1c1cabd3c02e"
+  },
+  {
+   "berkas": "paper_v2_clpbanten/118_audit_provenance_kausal/w2_uji_kausal.py",
+   "sumber": "solardata_new_v2/paper_v2_clpbanten/118_audit_provenance_kausal/w2_uji_kausal.py",
+   "sha256_sumber": "d64c20de045ba9b2a469a9301379d05a002d704c031aa6061484e2e9f8f21787"
+  },
+  {
+   "berkas": "paper_v2_clpbanten/118_audit_provenance_kausal/w3_uji_kausal_kontrol.json",
+   "sumber": "solardata_new_v2/paper_v2_clpbanten/118_audit_provenance_kausal/w3_uji_kausal_kontrol.json",
+   "sha256_sumber": "310b5396fa29f5f2e88f6da6092bb779a92b234d7124ab74d29c2769391b7300"
+  },
+  {
+   "berkas": "paper_v2_clpbanten/118_audit_provenance_kausal/w3_uji_kausal_kontrol.py",
+   "sumber": "solardata_new_v2/paper_v2_clpbanten/118_audit_provenance_kausal/w3_uji_kausal_kontrol.py",
+   "sha256_sumber": "ed20583f938b5e61ffbb04068bf0e45bcfa6f15bac45c34e2b9695bb9375ea3e"
+  },
+  {
+   "berkas": "paper_v2_clpbanten/118_audit_provenance_kausal/w4_uji_kausal_gbm.json",
+   "sumber": "solardata_new_v2/paper_v2_clpbanten/118_audit_provenance_kausal/w4_uji_kausal_gbm.json",
+   "sha256_sumber": "4fd871700ec6773dc7c132e23a643303df988554f999d4161d8417442de054fd"
+  },
+  {
+   "berkas": "paper_v2_clpbanten/118_audit_provenance_kausal/w4_uji_kausal_gbm.py",
+   "sumber": "solardata_new_v2/paper_v2_clpbanten/118_audit_provenance_kausal/w4_uji_kausal_gbm.py",
+   "sha256_sumber": "8cc3fa54e6f48c3cc3bbd8e6a64cb9e648895913f1c9e8731d1a25f8bf291d25"
+  },
+  {
+   "berkas": "paper_v2_clpbanten/118_audit_provenance_kausal/w5_uji_kausal_cv.json",
+   "sumber": "solardata_new_v2/paper_v2_clpbanten/118_audit_provenance_kausal/w5_uji_kausal_cv.json",
+   "sha256_sumber": "dd6d17350c00f8862cf86c68ec59afd07dca86768ffa5b23844543a9ae09ff2a"
+  },
+  {
+   "berkas": "paper_v2_clpbanten/118_audit_provenance_kausal/w5_uji_kausal_cv.py",
+   "sumber": "solardata_new_v2/paper_v2_clpbanten/118_audit_provenance_kausal/w5_uji_kausal_cv.py",
+   "sha256_sumber": "4aa9564d23d505733a029b90a938e1c1ebd367a227601f9bceae43f2f2d49464"
+  },
+  {
+   "berkas": "paper_v2_clpbanten/118_audit_provenance_kausal/w6_arsip_mentah.json",
+   "sumber": "solardata_new_v2/paper_v2_clpbanten/118_audit_provenance_kausal/w6_arsip_mentah.json",
+   "sha256_sumber": "645a079b504cf17b1c4211b1b94bd928e5ca70129e526d41bb89bcf9e7046105"
+  },
+  {
+   "berkas": "paper_v2_clpbanten/118_audit_provenance_kausal/w6_arsip_mentah.py",
+   "sumber": "solardata_new_v2/paper_v2_clpbanten/118_audit_provenance_kausal/w6_arsip_mentah.py",
+   "sha256_sumber": "6c968f8768398ca6092bfca1140dd072ca18a4305bde4c71d2dd584f7171a991"
+  },
+  {
+   "berkas": "paper_v2_clpbanten/118_audit_provenance_kausal/w6b_telusur_radiasi.json",
+   "sumber": "solardata_new_v2/paper_v2_clpbanten/118_audit_provenance_kausal/w6b_telusur_radiasi.json",
+   "sha256_sumber": "56fdeeae61f89bba5c74b0a19109fa94a649816c6da73697e728c153524da525"
+  },
+  {
+   "berkas": "paper_v2_clpbanten/118_audit_provenance_kausal/w6b_telusur_radiasi.py",
+   "sumber": "solardata_new_v2/paper_v2_clpbanten/118_audit_provenance_kausal/w6b_telusur_radiasi.py",
+   "sha256_sumber": "4ef2ea9def50afee2c19498eeb47dee3ccaffb5eecdb1e1db07350031c5324a8"
+  },
+  {
+   "berkas": "paper_v2_clpbanten/118_audit_provenance_kausal/w6c_sifat_selisih.json",
+   "sumber": "solardata_new_v2/paper_v2_clpbanten/118_audit_provenance_kausal/w6c_sifat_selisih.json",
+   "sha256_sumber": "d701d3c599967e5e5e274ce191b1e382423ce74f817b85a089f4a43f95561700"
+  },
+  {
+   "berkas": "paper_v2_clpbanten/118_audit_provenance_kausal/w6c_sifat_selisih.py",
+   "sumber": "solardata_new_v2/paper_v2_clpbanten/118_audit_provenance_kausal/w6c_sifat_selisih.py",
+   "sha256_sumber": "a2d0b281d5f7042a8b0f7227f559ff6878cf2cbc312cd62d359c16897e7e81d6"
+  },
+  {
+   "berkas": "paper_v2_clpbanten/118_audit_provenance_kausal/w6d_neraca.json",
+   "sumber": "solardata_new_v2/paper_v2_clpbanten/118_audit_provenance_kausal/w6d_neraca.json",
+   "sha256_sumber": "6d4e4692cbb175796466086531859a326fd48f026884dc09f70689cab97e3979"
+  },
+  {
+   "berkas": "paper_v2_clpbanten/118_audit_provenance_kausal/w6d_neraca.py",
+   "sumber": "solardata_new_v2/paper_v2_clpbanten/118_audit_provenance_kausal/w6d_neraca.py",
+   "sha256_sumber": "7e9414ecfe5a0839b6a688f9d4c924158741f1151954207c17c8d80e9f912bbd"
+  },
+  {
+   "berkas": "paper_v2_clpbanten/118_audit_provenance_kausal/w7_uji_hujan.json",
+   "sumber": "solardata_new_v2/paper_v2_clpbanten/118_audit_provenance_kausal/w7_uji_hujan.json",
+   "sha256_sumber": "b9cea284fc0ee150227a454b652805db85076d4ca2e93ef1f16c279f60a61183"
+  },
+  {
+   "berkas": "paper_v2_clpbanten/118_audit_provenance_kausal/w7_uji_hujan.py",
+   "sumber": "solardata_new_v2/paper_v2_clpbanten/118_audit_provenance_kausal/w7_uji_hujan.py",
+   "sha256_sumber": "f40377d24a756780cc2a68c550c13e3e2645806c496a05b0d9d13fe196b50aa3"
+  },
+  {
+   "berkas": "paper_v2_clpbanten/118_audit_provenance_kausal/w8_uji_bias_logger.json",
+   "sumber": "solardata_new_v2/paper_v2_clpbanten/118_audit_provenance_kausal/w8_uji_bias_logger.json",
+   "sha256_sumber": "21f02131217c5d073f24de61036dfdc656f29778bd20536862cf47a97875ecd6"
+  },
+  {
+   "berkas": "paper_v2_clpbanten/118_audit_provenance_kausal/w8_uji_bias_logger.py",
+   "sumber": "solardata_new_v2/paper_v2_clpbanten/118_audit_provenance_kausal/w8_uji_bias_logger.py",
+   "sha256_sumber": "06313a1436ea0f8e3dd92523a535aea93eb7c613b44871414aab2b605ed1a5df"
+  },
+  {
+   "berkas": "paper_v2_clpbanten/118_audit_provenance_kausal/w9_uji_potong_v65.json",
+   "sumber": "solardata_new_v2/paper_v2_clpbanten/118_audit_provenance_kausal/w9_uji_potong_v65.json",
+   "sha256_sumber": "2f76d1f77cb65157ab8ca169f516fee5af3f6bf60ce12beb677ce70fa3758b9f"
+  },
+  {
+   "berkas": "paper_v2_clpbanten/118_audit_provenance_kausal/w9_uji_potong_v65.py",
+   "sumber": "solardata_new_v2/paper_v2_clpbanten/118_audit_provenance_kausal/w9_uji_potong_v65.py",
+   "sha256_sumber": "c6ef825114e69880dba11efeb6b1850f189a02520d0f66cc897d8e8188ab9076"
+  },
+  {
+   "berkas": "paper_v2_clpbanten/118_audit_provenance_kausal/hasil/w12_tanpa_meteo/metrik_banten.csv",
+   "sumber": "solardata_new_v2/paper_v2_clpbanten/118_audit_provenance_kausal/hasil/w12_tanpa_meteo/metrik_banten.csv",
+   "sha256_sumber": "b5045e4306056d22568e22fc24f7ca6abb3e0fc6d7fbf05e6d2749d7290f32e0"
+  },
+  {
+   "berkas": "paper_v2_clpbanten/118_audit_provenance_kausal/hasil/w12_tanpa_meteo/metrik_bengkulu.csv",
+   "sumber": "solardata_new_v2/paper_v2_clpbanten/118_audit_provenance_kausal/hasil/w12_tanpa_meteo/metrik_bengkulu.csv",
+   "sha256_sumber": "bed74cdbe269672f9e8213403123a7a9dc6615283ed4be5785e1d8e8c4f5d6fe"
+  },
+  {
+   "berkas": "paper_v2_clpbanten/118_audit_provenance_kausal/hasil/w12_tanpa_meteo/metrik_jambi.csv",
+   "sumber": "solardata_new_v2/paper_v2_clpbanten/118_audit_provenance_kausal/hasil/w12_tanpa_meteo/metrik_jambi.csv",
+   "sha256_sumber": "ff8263da84b5c2765a8f4977091373753afc9d8caa6f74030458c232d49866e0"
+  },
+  {
+   "berkas": "paper_v2_clpbanten/118_audit_provenance_kausal/hasil/w12_tanpa_meteo/metrik_jogja.csv",
+   "sumber": "solardata_new_v2/paper_v2_clpbanten/118_audit_provenance_kausal/hasil/w12_tanpa_meteo/metrik_jogja.csv",
+   "sha256_sumber": "1c2ba7ea551b7a2968391b2661bb37a578a285be9324b50a8ca9e1de8124ab75"
+  },
+  {
+   "berkas": "paper_v2_clpbanten/118_audit_provenance_kausal/hasil/w12_tanpa_meteo/metrik_kalbar.csv",
+   "sumber": "solardata_new_v2/paper_v2_clpbanten/118_audit_provenance_kausal/hasil/w12_tanpa_meteo/metrik_kalbar.csv",
+   "sha256_sumber": "35c9c275c1968732a23ade0e7b8ed324eaca46c3cb2c9118013da9e3c36e88b6"
+  },
+  {
+   "berkas": "paper_v2_clpbanten/118_audit_provenance_kausal/hasil/w12_tanpa_meteo/metrik_semarang.csv",
+   "sumber": "solardata_new_v2/paper_v2_clpbanten/118_audit_provenance_kausal/hasil/w12_tanpa_meteo/metrik_semarang.csv",
+   "sha256_sumber": "5b80eb38aebfbce111ad1e73cb2e487a505246b5f43db026511357acdc8ab7b3"
+  },
+  {
+   "berkas": "paper_v2_clpbanten/79_banten_rebuild/h3_estimasi_aws.py",
+   "sumber": "solardata_new_v2/paper_v2_clpbanten/79_banten_rebuild/h3_estimasi_aws.py",
+   "sha256_sumber": "d206cfe3fd6902aa18a85331c214e95e7961f1a81763eb452ee6d7d4fab545ee"
+  },
+  {
+   "berkas": "Manuskrip_versi6/pycharm_manuskrip_v6/skrip/_env.py",
+   "sumber": "solardata_new_v2/Manuskrip_versi6/pycharm_manuskrip_v6/skrip/_env.py",
+   "sha256_sumber": "94e18046bca9d9f09995ec702363c35d4775a455b3bb2f2c7f8854250aad3cd7"
+  },
+  {
+   "berkas": "Manuskrip_versi6a/v6a_latensi/a01_latensi_v6a.py",
+   "sumber": "copilot/projects/citasi Ver6/outputs/v6a_latensi/a01_latensi_v6a.py",
+   "sha256_sumber": "97a267894f851c64afb056ed4a06fccfd150b2afdc2dbb0220e2673b9d55217b"
+  },
+  {
+   "berkas": "Manuskrip_versi6a/v6a_latensi/a02_ringkas.py",
+   "sumber": "copilot/projects/citasi Ver6/outputs/v6a_latensi/a02_ringkas.py",
+   "sha256_sumber": "880629a75543e54276a647697f727fc663cc7f5da0af82e0379115a0aefd51fa"
+  },
+  {
+   "berkas": "Manuskrip_versi6a/v6a_latensi/a05_angin_banten.py",
+   "sumber": "copilot/projects/citasi Ver6/outputs/v6a_latensi/a05_angin_banten.py",
+   "sha256_sumber": "8a9f1df290849afa8eb68f7d56797530bda92dcf08cbd577aef654398def87b9"
+  },
+  {
+   "berkas": "Manuskrip_versi6a/v6a_latensi/a06_sensor_gain_banten.py",
+   "sumber": "copilot/projects/citasi Ver6/outputs/v6a_latensi/a06_sensor_gain_banten.py",
+   "sha256_sumber": "2629307f2d97cbd148015917444b7015b47119e26bfe97fe4f9a9a85c23d93fa"
+  },
+  {
+   "berkas": "Manuskrip_versi6a/v6a_latensi/a07_cek_arah.py",
+   "sumber": "copilot/projects/citasi Ver6/outputs/v6a_latensi/a07_cek_arah.py",
+   "sha256_sumber": "65cafb0df35287b2ac2bc6882450c4845b201fd9133dd698ad9e73c10a048920"
+  },
+  {
+   "berkas": "Manuskrip_versi6a/v6a_latensi/a08_sensor_rinci.py",
+   "sumber": "copilot/projects/citasi Ver6/outputs/v6a_latensi/a08_sensor_rinci.py",
+   "sha256_sumber": "240f32d27223579717f057152843d5d8e1077793e0bb8633a0458700f154089c"
+  },
+  {
+   "berkas": "Manuskrip_versi6a/v6a_latensi/a09_uji_arah.py",
+   "sumber": "copilot/projects/citasi Ver6/outputs/v6a_latensi/a09_uji_arah.py",
+   "sha256_sumber": "a1a8463a0a7eb0e7e2b4b2e665007ad433e6b88e7bf563bee240e74ab5c7a53e"
+  },
+  {
+   "berkas": "Manuskrip_versi6a/v6a_latensi/a10_uji_penyebab.py",
+   "sumber": "copilot/projects/citasi Ver6/outputs/v6a_latensi/a10_uji_penyebab.py",
+   "sha256_sumber": "09d314d142fed697a1f6b515824e3b3db92f128d6aa7e51ab13c4427d0997dc9"
+  },
+  {
+   "berkas": "Manuskrip_versi6a/v6a_latensi/b01_ulang_bersih.py",
+   "sumber": "copilot/projects/citasi Ver6/outputs/v6a_latensi/b01_ulang_bersih.py",
+   "sha256_sumber": "a59915079d7e666800d8aae09073bb06ef1530e683f1efbb636c293f205899f9"
+  },
+  {
+   "berkas": "Manuskrip_versi6a/v6a_latensi/b02_independen.py",
+   "sumber": "copilot/projects/citasi Ver6/outputs/v6a_latensi/b02_independen.py",
+   "sha256_sumber": "84555384bbe22f2cf13fd7d1b8c51f50a94428bd1405ca01cd838284cd9eca34"
+  },
+  {
+   "berkas": "Manuskrip_versi6a/v6a_latensi/b03_lima_seed.py",
+   "sumber": "copilot/projects/citasi Ver6/outputs/v6a_latensi/b03_lima_seed.py",
+   "sha256_sumber": "8a6ed0d05262075e3e9fdc49f2289a9d6322f79d6aa0808ca0adcbbb60fb2cd4"
+  },
+  {
+   "berkas": "Manuskrip_versi6a/v6a_latensi/b04_audit_waktu.py",
+   "sumber": "copilot/projects/citasi Ver6/outputs/v6a_latensi/b04_audit_waktu.py",
+   "sha256_sumber": "58031e34369c442e3da9e68b1f2450b8552078438b4e6b0a54c6d6842f21a54c"
+  },
+  {
+   "berkas": "Manuskrip_versi6a/v6a_latensi/b05_audit_waktu_sumber.py",
+   "sumber": "copilot/projects/citasi Ver6/outputs/v6a_latensi/b05_audit_waktu_sumber.py",
+   "sha256_sumber": "29259c99a8cfea1508c6ebd760ea0af247f4fe7a34d33e7eb91f6e113f5f5421"
+  },
+  {
+   "berkas": "Manuskrip_versi6a/v6a_latensi/c01_dni_jambi.py",
+   "sumber": "copilot/projects/citasi Ver6/outputs/v6a_latensi/c01_dni_jambi.py",
+   "sha256_sumber": "687003e7e3d508055cf09a6ea09afb46b28f866ae4a91684a1face3777d707ba"
+  },
+  {
+   "berkas": "Manuskrip_versi6a/v6a_latensi/e01_target_nonlogger.py",
+   "sumber": "copilot/projects/citasi Ver6/outputs/v6a_latensi/e01_target_nonlogger.py",
+   "sha256_sumber": "89f8aaa329a1a4ac8079a80e7844031ab33b185d7488f7b8b919936549e6ee48"
+  },
+  {
+   "berkas": "Manuskrip_versi6a/v6a_latensi/e02_tanpa_dni.py",
+   "sumber": "copilot/projects/citasi Ver6/outputs/v6a_latensi/e02_tanpa_dni.py",
+   "sha256_sumber": "db6b9e311ba909b4074dd20ce49afc4fd0d31fc7c9df412f7c6e7a0e39b97421"
+  },
+  {
+   "berkas": "Manuskrip_versi6a/v6a_latensi/jalankan_verifikasi.bat",
+   "sumber": "copilot/projects/citasi Ver6/outputs/v6a_latensi/jalankan_verifikasi.bat",
+   "sha256_sumber": "c0df651716f75076a564d62a5468b902dcda3ce46158dd530c8e3eadb61a267e"
+  },
+  {
+   "berkas": "Manuskrip_versi6a/v6a_latensi/latensi_ci.csv",
+   "sumber": "copilot/projects/citasi Ver6/outputs/v6a_latensi/latensi_ci.csv",
+   "sha256_sumber": "d9a55ca1fbde6600779731a963c2d74d61b39a6f0c603955ab0551799afc6cb2"
+  },
+  {
+   "berkas": "Manuskrip_versi6a/v6a_latensi/penalti_strata.csv",
+   "sumber": "copilot/projects/citasi Ver6/outputs/v6a_latensi/penalti_strata.csv",
+   "sha256_sumber": "4ec1e512a9ef7beb18aaa284dc07a81c209ce669c2a317eb12c6e3c185e1c799"
+  },
+  {
+   "berkas": "Manuskrip_versi6a/v6a_latensi/uji_arah.csv",
+   "sumber": "copilot/projects/citasi Ver6/outputs/v6a_latensi/uji_arah.csv",
+   "sha256_sumber": "619daf95699fd99d22d82607679a8aee7d156c71f3a285e424c2fe6f958c2705"
+  },
+  {
+   "berkas": "Manuskrip_versi6a/v6a_latensi/tanpa_dni.csv",
+   "sumber": "copilot/projects/citasi Ver6/outputs/v6a_latensi/tanpa_dni.csv",
+   "sha256_sumber": "ee715405590846511839b7aa360fe73892d016d86c8d1ac3df4f7d70a962d2b0"
+  },
+  {
+   "berkas": "Manuskrip_versi6a/v6a_latensi/ulang/b02_independen.csv",
+   "sumber": "copilot/projects/citasi Ver6/outputs/v6a_latensi/ulang/b02_independen.csv",
+   "sha256_sumber": "fc472733cdc8148b3cef4c5acb986862314f998966f7d39d5e3a5dd93cbf2993"
+  },
+  {
+   "berkas": "Manuskrip_versi6a/v6a_latensi/ulang/b03_lima_seed.csv",
+   "sumber": "copilot/projects/citasi Ver6/outputs/v6a_latensi/ulang/b03_lima_seed.csv",
+   "sha256_sumber": "21ec9d9d7770fb258d74914607d80c7074b0b0271c30e49c93f9374096bfcefb"
+  },
+  {
+   "berkas": "Manuskrip_versi6a/v6a_latensi/ulang/latensi_ci.csv",
+   "sumber": "copilot/projects/citasi Ver6/outputs/v6a_latensi/ulang/latensi_ci.csv",
+   "sha256_sumber": "d9a55ca1fbde6600779731a963c2d74d61b39a6f0c603955ab0551799afc6cb2"
+  },
+  {
+   "berkas": "Manuskrip_versi6a/v6a_latensi/ulang/penalti_strata.csv",
+   "sumber": "copilot/projects/citasi Ver6/outputs/v6a_latensi/ulang/penalti_strata.csv",
+   "sha256_sumber": "4ec1e512a9ef7beb18aaa284dc07a81c209ce669c2a317eb12c6e3c185e1c799"
+  },
+  {
+   "berkas": "Manuskrip_versi6a/audit_20261206/verifikasi.py",
+   "sumber": "copilot/projects/citasi Ver6/outputs/audit_v6a_20261206/verifikasi.py",
+   "sha256_sumber": "53f01791ad31984f2d7b8a206129e2b2e57ab825b1b8e4e2fdc92e028daeec2c"
+  },
+  {
+   "berkas": "Manuskrip_versi6a/audit_20261206/skor_240.csv",
+   "sumber": "copilot/projects/citasi Ver6/outputs/audit_v6a_20261206/skor_240.csv",
+   "sha256_sumber": "a5cacfe69858fb07640e3fb3d22e06e30b83b27f153766b75eb9a741b62acefc"
+  },
+  {
+   "berkas": "Manuskrip_versi6a/audit_20261206/ablasi_60.csv",
+   "sumber": "copilot/projects/citasi Ver6/outputs/audit_v6a_20261206/ablasi_60.csv",
+   "sha256_sumber": "9540f483b177f2d5eb55ac25dd9946dbf9f954cf09b485ba1aba1b9085aa5b92"
+  },
+  {
+   "berkas": "Manuskrip_versi6a/audit_20261206/split.csv",
+   "sumber": "copilot/projects/citasi Ver6/outputs/audit_v6a_20261206/split.csv",
+   "sha256_sumber": "395446d0e73dfe9ecafcac0c50aaf92e15c9519b90b4cf6d78f194d6751ec16a"
+  },
+  {
+   "berkas": "Manuskrip_versi6a/audit_20261206/skill_cp.csv",
+   "sumber": "copilot/projects/citasi Ver6/outputs/audit_v6a_20261206/skill_cp.csv",
+   "sha256_sumber": "2de6869cd8138c7b99e6394a842ddc459fc0190aa32fbfc4bbfc6305081927c4"
+  },
+  {
+   "berkas": "Manuskrip_versi6a/audit_20261206/batas_fold.csv",
+   "sumber": "copilot/projects/citasi Ver6/outputs/audit_v6a_20261206/batas_fold.csv",
+   "sha256_sumber": "71fc25a52eb21c977efc3ae01ee4859a2997ca4f24696054d8c566142ae30b38"
+  },
+  {
+   "berkas": "Manuskrip_versi6a/audit_20261206/ulang_fold.py",
+   "sumber": "copilot/projects/citasi Ver6/outputs/audit_v6a_20261206/ulang_fold.py",
+   "sha256_sumber": "422eae6c27958f71a6576d8cda3119abbe6c75580d911217a14d0799bd3908f7"
+  },
+  {
+   "berkas": "Manuskrip_versi6a/audit_20261206/sensitivitas_banten.py",
+   "sumber": "copilot/projects/citasi Ver6/outputs/audit_v6a_20261206/sensitivitas_banten.py",
+   "sha256_sumber": "7bc97ac54bba41ab94a34ab777e8014e603af343f29294070ee5444381705e30"
+  },
+  {
+   "berkas": "Manuskrip_versi6a/audit_20261206/banten_filter.csv",
+   "sumber": "copilot/projects/citasi Ver6/outputs/audit_v6a_20261206/banten_filter.csv",
+   "sha256_sumber": "af0a62b174536ad7b8da21255421c0696933fda6b906d37b587bd89f67a7d4c7"
+  },
+  {
+   "berkas": "Manuskrip_versi6a/audit_20261206/banten_clp_filter.csv",
+   "sumber": "copilot/projects/citasi Ver6/outputs/audit_v6a_20261206/banten_clp_filter.csv",
+   "sha256_sumber": "46c1ca0237a135d6561343703b90843f89429807cea9f43fca4f6e3403f8868f"
+  },
+  {
+   "berkas": "Manuskrip_versi6a/audit_20261206/banten_arsitektur_filter.csv",
+   "sumber": "copilot/projects/citasi Ver6/outputs/audit_v6a_20261206/banten_arsitektur_filter.csv",
+   "sha256_sumber": "d39334e784fcae94f926a7cd1a49071783156c4263d925892c7c9d717e1a3041"
+  },
+  {
+   "berkas": "Manuskrip_versi6a/audit_20261206/perbandingan_clp_spread.py",
+   "sumber": "copilot/projects/citasi Ver6/outputs/audit_v6a_20261206/perbandingan_clp_spread.py",
+   "sha256_sumber": "3e1c1cdbc695e8aad9f53ea32ddd1346d0c673e6ca828461f7b0fadf820af131"
+  },
+  {
+   "berkas": "Manuskrip_versi6a/audit_20261206/perbandingan_clp_spread.csv",
+   "sumber": "copilot/projects/citasi Ver6/outputs/audit_v6a_20261206/perbandingan_clp_spread.csv",
+   "sha256_sumber": "2c0d1004068719d3c87ca5f241c438f6105f522ae7af719967c3d795bc29a0b3"
+  }
+ ]
+}

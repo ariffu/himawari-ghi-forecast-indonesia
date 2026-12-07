@@ -1,5 +1,27 @@
 # Changelog
 
+## v0.2.0 — 2026-12-07
+
+**Accompanies manuscript version 6a**, *Improved Hour-Ahead Solar Irradiance Forecasts at Six Indonesian Stations Based on Himawari-8/9 Cloud Retrievals*. Database version 6.10 is unchanged, and all code and results of v0.1.0 are retained. `Manuskrip_versi6a/README.md` maps every number that is new or corrected in version 6a to its script and result file.
+
+**Correction: walk-forward test (Table S12).** The six-station walk-forward runs behind manuscript version 6 were not part of v0.1.0. They split the daytime record into blocks by origin count, so the last five training origins before each test block had target hours that overlapped the first forecasts of that block; the three-architecture comparison had the same overlap at its internal training–validation boundary. `a6_walkforward_6situs.py` and `a7_walkforward_arsitektur.py` now use an earlier origin only if its target hour has ended when the first forecast of the following block or part is issued. With this rule CLP raised R² in all 30 station-folds, by +0.0066 to +0.0459, and exceeded the spread of LightGBM, CatBoost and LSTM in 26 of them (29 in the uncorrected runs).
+
+**Correction: Table 3.** The skill score against the CP reference is computed from full-precision RMSE: 0.154 instead of 0.155 at Bengkulu; the other stations are unchanged at three decimals.
+
+**Added**
+- Stage 114: `a6`–`a8` (six-station walk-forward with the target-hour boundary, summary for Table S12; results in `a6a7_batas/`) and `a9` (sensitivity of the Banten CLP gain to the AWS-based GHI estimates; results in `a9_sensitivitas_banten/`); `asal_a6a7.json` records the sources and every change; `jalankan.ps1` passes arguments to the scripts.
+- Stage 118 (`paper_v2_clpbanten/118_audit_provenance_kausal/`): audit of the database version chain, causality tests and the causal rebuild of the quality-control decisions with retraining of trees and neural networks.
+- Stage 79: the AWS-based estimator of Banten GHI, `h3_estimasi_aws.py`. It uses AWS values up to 20 min after the filled slot and is therefore not causal.
+- `Manuskrip_versi6a/`: further CLP delay of 10–60 min with five seeds and its independent verification (S15), added error by tercile of the $k_c$ variability (S16), wind-direction and AWS checks (S14a–b), DNI checks (S13), and the scripts and results of the audit of 6 December 2026.
+- `Manuskrip_versi6/pycharm_manuskrip_v6/skrip/_env.py`, the shared environment imported by the version-6a scripts.
+
+**Documentation and metadata**
+- README: manuscript title and author list of version 6a; study design, headline results and the manuscript-item table updated to version 6a (supplement numbering S11–S16, walk-forward at six stations, 0.002 in R² as a descriptive reference, CLP delay with five seeds, combination gain 1.3–3.5%); the phrase "leakage-free protocol" removed; data-request route aligned with the manuscript.
+- Keywords: *source attribution* replaces *value of information*.
+- Creators: Prawito Prajitno and Muhammad Rezza Ferdiansyah added, matching the author list of manuscript version 6a.
+
+**Not distributed** (unchanged policy, plus): scripts that build or edit the manuscript and the authors' notes; the audit's sentence and cell registers, which contain manuscript text; the read and build scripts and notes of stage 79, which contain personal storage paths and internal notes on the provider's database; the narrative summary of stage 118; logs.
+
 ## v0.1.0 — 2026-11-17
 
 **Pre-submission release under a new name.** The repository is renamed from `ghi-forecast-benchmark-6sites` to `himawari-ghi-forecast-indonesia`, and the version series restarts at 0 because the manuscript has not yet been submitted. The archived version of record will be issued as v1.0.0 after acceptance.

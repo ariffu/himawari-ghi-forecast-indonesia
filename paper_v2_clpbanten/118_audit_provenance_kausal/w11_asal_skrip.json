@@ -1,0 +1,18 @@
+{
+ "sumber": "Manuskrip_versi6\\protokol\\01_rerun_jaringan_saraf.py",
+ "sha256": "1608ec61ace123ba4eb923c2620c3b98a0d165efa1ea5e5efcfa3257ce13c811",
+ "ganti": [
+  [
+   "assert _os.path.normcase(_os.environ.get(\"DATA_DIR\", \"\")) == _os.path.normcase(_os.path.join(_V, \"00_data\")), \"DATA_DIR harus Balai_data_v6_10/00_data\"",
+   "_DD = _os.path.normpath(_os.environ.get(\"DATA_DIR\", \"\")); assert _os.path.normcase(_DD) == _os.path.normcase(_os.path.join(_V, \"00_data\")) or (_os.path.basename(_DD) == \"00_data\" and _os.path.basename(_os.path.dirname(_DD)) == \"kausal\"), \"w11: DATA_DIR harus V6.10 atau varian kausal w10\""
+  ],
+  [
+   "OUT = os.path.join(HERE, \"hasil\", \"nn\"); os.makedirs(OUT, exist_ok=True)",
+   "OUT = os.environ[\"W11_OUT\"]; os.makedirs(OUT, exist_ok=True)"
+  ],
+  [
+   "df, feats, yr = prepare(site, l_filter=5); tr, va, te = split_idx(df, yr, tgt=\"mean\")",
+   "df, feats, yr = prepare(site, l_filter=5); tr, va, te = split_idx(df, yr, tgt=\"mean\")\n    if os.environ.get(\"W11_TANPA_METEO\") == \"1\":\n        assert _os.path.basename(_os.path.dirname(_DD)) != \"kausal\", \"w11: ablasi hanya pada V6.10\"\n        _AWS = [\"aws_temp_c\", \"aws_rh_pct\", \"aws_pressure_hpa\", \"aws_wind_speed_ms\", \"aws_wind_dir_sin\", \"aws_wind_dir_cos\", \"aws_temp_delta_60m\", \"aws_rh_delta_60m\", \"aws_pressure_delta_60m\"]\n        assert set(_AWS) <= set(feats), \"w11: prediktor meteo AWS tidak lengkap\"; df[_AWS] = np.nan; log(f\"{site}: ablasi tanpa meteo AWS ({len(_AWS)} prediktor)\")"
+  ]
+ ]
+}

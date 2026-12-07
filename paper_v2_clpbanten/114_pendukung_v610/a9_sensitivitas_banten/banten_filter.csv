@@ -1,0 +1,4 @@
+split,original,origin_aws_fill,removed,remaining
+train,49429,56,360,49069
+validation,24800,0,0,24800
+test,24670,571,1000,23670

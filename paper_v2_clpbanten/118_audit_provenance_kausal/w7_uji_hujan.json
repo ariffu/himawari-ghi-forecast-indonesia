@@ -1,0 +1,38 @@
+{
+ "replikasi": [
+  {
+   "situs": "jogja",
+   "slot_isian": 15844,
+   "terisi": 12782,
+   "sama_dengan_aturan_kausal": 1.0,
+   "isian_kosong": 3062
+  },
+  {
+   "situs": "semarang",
+   "slot_isian": 8140,
+   "terisi": 4909,
+   "sama_dengan_aturan_kausal": 1.0,
+   "isian_kosong": 3231
+  }
+ ],
+ "antisipasi": [
+  {
+   "situs": "jogja",
+   "n": 9796,
+   "r_v6_11": -0.0,
+   "r_v6_7_bocor": 0.339
+  },
+  {
+   "situs": "semarang",
+   "n": 3010,
+   "r_v6_11": -0.001,
+   "r_v6_7_bocor": 0.01
+  }
+ ],
+ "mlati": {
+  "rr3_keduanya": 7305,
+  "rr3_sama": 7013,
+  "rr6_keduanya": 2829,
+  "rr6_sama": 2623
+ }
+}

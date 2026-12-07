@@ -1,0 +1,82 @@
+[
+ {
+  "situs": "jogja",
+  "var": "tekanan",
+  "n": 1512,
+  "minggu": 25,
+  "v6_11": {
+   "gain_relatif_residu_rata2": -0.682,
+   "min": -2.071,
+   "maks": 0.176
+  },
+  "bocor": {
+   "gain_relatif_residu_rata2": 0.9,
+   "min": 0.73,
+   "maks": 0.975
+  }
+ },
+ {
+  "situs": "banten",
+  "var": "tekanan",
+  "n": 1088,
+  "minggu": 31,
+  "v6_11": {
+   "gain_relatif_residu_rata2": -0.229,
+   "min": -0.658,
+   "maks": -0.027
+  },
+  "bocor": {
+   "gain_relatif_residu_rata2": 0.948,
+   "min": 0.896,
+   "maks": 0.989
+  }
+ },
+ {
+  "situs": "kalbar",
+  "var": "tekanan",
+  "n": 279,
+  "minggu": 5,
+  "v6_11": {
+   "gain_relatif_residu_rata2": -0.164,
+   "min": -0.421,
+   "maks": 0.095
+  },
+  "bocor": {
+   "gain_relatif_residu_rata2": 0.702,
+   "min": 0.373,
+   "maks": 0.893
+  }
+ },
+ {
+  "situs": "kalbar",
+  "var": "suhu",
+  "n": 1413,
+  "minggu": 23,
+  "v6_11": {
+   "gain_relatif_residu_rata2": -0.117,
+   "min": -0.449,
+   "maks": 0.109
+  },
+  "bocor": {
+   "gain_relatif_residu_rata2": 0.967,
+   "min": 0.891,
+   "maks": 0.994
+  }
+ },
+ {
+  "situs": "bengkulu",
+  "var": "suhu",
+  "n": 260,
+  "minggu": 6,
+  "v6_11": {
+   "gain_relatif_residu_rata2": 0.058,
+   "min": -0.224,
+   "maks": 0.189
+  },
+  "bocor": {
+   "gain_relatif_residu_rata2": 0.854,
+   "min": 0.6,
+   "maks": 0.982
+  }
+ }
+]

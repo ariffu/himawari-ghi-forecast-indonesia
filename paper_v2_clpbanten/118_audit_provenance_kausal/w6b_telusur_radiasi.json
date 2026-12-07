@@ -1,0 +1,758 @@
+{
+ "ghi_pilihan_berkas": [
+  {
+   "situs": "banten",
+   "tahun": 2023,
+   "slot_logger": 24487,
+   "tidak_cocok_median": 14,
+   "sama_salah_satu_berkas_1p5": 13,
+   "konvensi_berkas_yang_cocok": {
+    "rata[t,t+9]": 13
+   },
+   "tetap_tak_terjelaskan": 1
+  },
+  {
+   "situs": "banten",
+   "tahun": 2024,
+   "slot_logger": 24730,
+   "tidak_cocok_median": 22,
+   "sama_salah_satu_berkas_1p5": 22,
+   "konvensi_berkas_yang_cocok": {
+    "rata[t,t+9]": 22
+   },
+   "tetap_tak_terjelaskan": 0
+  },
+  {
+   "situs": "banten",
+   "tahun": 2025,
+   "slot_logger": 19191,
+   "tidak_cocok_median": 42,
+   "sama_salah_satu_berkas_1p5": 42,
+   "konvensi_berkas_yang_cocok": {
+    "rata[t,t+9]": 42
+   },
+   "tetap_tak_terjelaskan": 0
+  },
+  {
+   "situs": "bengkulu",
+   "tahun": 2022,
+   "slot_logger": 23636,
+   "tidak_cocok_median": 18031,
+   "sama_salah_satu_berkas_1p5": 426,
+   "konvensi_berkas_yang_cocok": {
+    "rata[t-5,t+4]": 221,
+    "menit t": 205
+   },
+   "tetap_tak_terjelaskan": 17605
+  },
+  {
+   "situs": "bengkulu",
+   "tahun": 2023,
+   "slot_logger": 24456,
+   "tidak_cocok_median": 2945,
+   "sama_salah_satu_berkas_1p5": 2927,
+   "konvensi_berkas_yang_cocok": {
+    "rata[t,t+9]": 2927
+   },
+   "tetap_tak_terjelaskan": 18
+  },
+  {
+   "situs": "jambi",
+   "tahun": 2022,
+   "slot_logger": 22848,
+   "tidak_cocok_median": 43,
+   "sama_salah_satu_berkas_1p5": 23,
+   "konvensi_berkas_yang_cocok": {
+    "rata[t-5,t+4]": 11,
+    "rata[t,t+9]": 8,
+    "menit t": 4
+   },
+   "tetap_tak_terjelaskan": 20
+  },
+  {
+   "situs": "jambi",
+   "tahun": 2023,
+   "slot_logger": 24710,
+   "tidak_cocok_median": 18,
+   "sama_salah_satu_berkas_1p5": 5,
+   "konvensi_berkas_yang_cocok": {
+    "menit t": 3,
+    "rata[t-5,t+4]": 2
+   },
+   "tetap_tak_terjelaskan": 13
+  },
+  {
+   "situs": "jambi",
+   "tahun": 2024,
+   "slot_logger": 19197,
+   "tidak_cocok_median": 11,
+   "sama_salah_satu_berkas_1p5": 3,
+   "konvensi_berkas_yang_cocok": {
+    "rata[t-5,t+4]": 2,
+    "menit t": 1
+   },
+   "tetap_tak_terjelaskan": 8
+  },
+  {
+   "situs": "jambi",
+   "tahun": 2025,
+   "slot_logger": 20919,
+   "tidak_cocok_median": 1192,
+   "sama_salah_satu_berkas_1p5": 1184,
+   "konvensi_berkas_yang_cocok": {
+    "rata[t,t+9]": 1177,
+    "rata[t-5,t+4]": 5,
+    "menit t": 2
+   },
+   "tetap_tak_terjelaskan": 8
+  },
+  {
+   "situs": "jogja",
+   "tahun": 2022,
+   "slot_logger": 14347,
+   "tidak_cocok_median": 7,
+   "sama_salah_satu_berkas_1p5": 7,
+   "konvensi_berkas_yang_cocok": {
+    "rata[t,t+9]": 7
+   },
+   "tetap_tak_terjelaskan": 0
+  },
+  {
+   "situs": "kalbar",
+   "tahun": 2023,
+   "slot_logger": 19432,
+   "tidak_cocok_median": 2277,
+   "sama_salah_satu_berkas_1p5": 2222,
+   "konvensi_berkas_yang_cocok": {
+    "rata[t,t+9]": 2219,
+    "rata[t-5,t+4]": 2,
+    "menit t": 1
+   },
+   "tetap_tak_terjelaskan": 55
+  },
+  {
+   "situs": "kalbar",
+   "tahun": 2024,
+   "slot_logger": 20244,
+   "tidak_cocok_median": 320,
+   "sama_salah_satu_berkas_1p5": 320,
+   "konvensi_berkas_yang_cocok": {
+    "rata[t,t+9]": 320
+   },
+   "tetap_tak_terjelaskan": 0
+  },
+  {
+   "situs": "kalbar",
+   "tahun": 2025,
+   "slot_logger": 22841,
+   "tidak_cocok_median": 2,
+   "sama_salah_satu_berkas_1p5": 2,
+   "konvensi_berkas_yang_cocok": {
+    "rata[t,t+9]": 2
+   },
+   "tetap_tak_terjelaskan": 0
+  },
+  {
+   "situs": "semarang",
+   "tahun": 2023,
+   "slot_logger": 20229,
+   "tidak_cocok_median": 3147,
+   "sama_salah_satu_berkas_1p5": 3147,
+   "konvensi_berkas_yang_cocok": {
+    "rata[t,t+9]": 2991,
+    "menit t": 83,
+    "rata[t-5,t+4]": 73
+   },
+   "tetap_tak_terjelaskan": 0
+  },
+  {
+   "situs": "semarang",
+   "tahun": 2024,
+   "slot_logger": 24520,
+   "tidak_cocok_median": 20,
+   "sama_salah_satu_berkas_1p5": 20,
+   "konvensi_berkas_yang_cocok": {
+    "rata[t,t+9]": 20
+   },
+   "tetap_tak_terjelaskan": 0
+  }
+ ],
+ "konvensi_dhi_dni": [
+  {
+   "situs": "banten",
+   "kanal": "dhi",
+   "tahun": 2022,
+   "slot_asli": 17546,
+   "rata[t,t+9]": 0.998,
+   "rata[t-5,t+4]": 0.085,
+   "rata[t-9,t]": 0.05,
+   "menit t": 0.093,
+   "menit t-1": 0.077,
+   "menit t+9": 0.091
+  },
+  {
+   "situs": "banten",
+   "kanal": "dhi",
+   "tahun": 2023,
+   "slot_asli": 24627,
+   "rata[t,t+9]": 1.0,
+   "rata[t-5,t+4]": 0.076,
+   "rata[t-9,t]": 0.044,
+   "menit t": 0.083,
+   "menit t-1": 0.068,
+   "menit t+9": 0.082
+  },
+  {
+   "situs": "banten",
+   "kanal": "dhi",
+   "tahun": 2024,
+   "slot_asli": 24672,
+   "rata[t,t+9]": 1.0,
+   "rata[t-5,t+4]": 0.082,
+   "rata[t-9,t]": 0.047,
+   "menit t": 0.088,
+   "menit t-1": 0.072,
+   "menit t+9": 0.086
+  },
+  {
+   "situs": "banten",
+   "kanal": "dhi",
+   "tahun": 2025,
+   "slot_asli": 23795,
+   "rata[t,t+9]": 0.997,
+   "rata[t-5,t+4]": 0.085,
+   "rata[t-9,t]": 0.05,
+   "menit t": 0.088,
+   "menit t-1": 0.073,
+   "menit t+9": 0.087
+  },
+  {
+   "situs": "banten",
+   "kanal": "dni",
+   "tahun": 2022,
+   "slot_asli": 17226,
+   "rata[t,t+9]": 0.998,
+   "rata[t-5,t+4]": 0.323,
+   "rata[t-9,t]": 0.283,
+   "menit t": 0.328,
+   "menit t-1": 0.319,
+   "menit t+9": 0.329
+  },
+  {
+   "situs": "banten",
+   "kanal": "dni",
+   "tahun": 2023,
+   "slot_asli": 23121,
+   "rata[t,t+9]": 0.986,
+   "rata[t-5,t+4]": 0.275,
+   "rata[t-9,t]": 0.236,
+   "menit t": 0.282,
+   "menit t-1": 0.271,
+   "menit t+9": 0.284
+  },
+  {
+   "situs": "banten",
+   "kanal": "dni",
+   "tahun": 2024,
+   "slot_asli": 23706,
+   "rata[t,t+9]": 0.983,
+   "rata[t-5,t+4]": 0.295,
+   "rata[t-9,t]": 0.258,
+   "menit t": 0.305,
+   "menit t-1": 0.294,
+   "menit t+9": 0.303
+  },
+  {
+   "situs": "banten",
+   "kanal": "dni",
+   "tahun": 2025,
+   "slot_asli": 23284,
+   "rata[t,t+9]": 0.997,
+   "rata[t-5,t+4]": 0.332,
+   "rata[t-9,t]": 0.289,
+   "menit t": 0.331,
+   "menit t-1": 0.32,
+   "menit t+9": 0.327
+  },
+  {
+   "situs": "bengkulu",
+   "kanal": "dhi",
+   "tahun": 2022,
+   "slot_asli": 24712,
+   "rata[t,t+9]": 0.138,
+   "rata[t-5,t+4]": 0.049,
+   "rata[t-9,t]": 0.035,
+   "menit t": 0.049,
+   "menit t-1": 0.044,
+   "menit t+9": 0.058
+  },
+  {
+   "situs": "bengkulu",
+   "kanal": "dhi",
+   "tahun": 2023,
+   "slot_asli": 24714,
+   "rata[t,t+9]": 0.15,
+   "rata[t-5,t+4]": 0.041,
+   "rata[t-9,t]": 0.027,
+   "menit t": 0.043,
+   "menit t-1": 0.039,
+   "menit t+9": 0.043
+  },
+  {
+   "situs": "bengkulu",
+   "kanal": "dhi",
+   "tahun": 2024,
+   "slot_asli": 24783,
+   "rata[t,t+9]": 0.186,
+   "rata[t-5,t+4]": 0.048,
+   "rata[t-9,t]": 0.037,
+   "menit t": 0.053,
+   "menit t-1": 0.045,
+   "menit t+9": 0.054
+  },
+  {
+   "situs": "bengkulu",
+   "kanal": "dhi",
+   "tahun": 2025,
+   "slot_asli": 24714,
+   "rata[t,t+9]": 0.928,
+   "rata[t-5,t+4]": 0.117,
+   "rata[t-9,t]": 0.072,
+   "menit t": 0.122,
+   "menit t-1": 0.102,
+   "menit t+9": 0.119
+  },
+  {
+   "situs": "bengkulu",
+   "kanal": "dni",
+   "tahun": 2022,
+   "slot_asli": 24687,
+   "rata[t,t+9]": 0.083,
+   "rata[t-5,t+4]": 0.084,
+   "rata[t-9,t]": 0.081,
+   "menit t": 0.083,
+   "menit t-1": 0.082,
+   "menit t+9": 0.081
+  },
+  {
+   "situs": "bengkulu",
+   "kanal": "dni",
+   "tahun": 2023,
+   "slot_asli": 24714,
+   "rata[t,t+9]": 0.049,
+   "rata[t-5,t+4]": 0.048,
+   "rata[t-9,t]": 0.048,
+   "menit t": 0.047,
+   "menit t-1": 0.047,
+   "menit t+9": 0.047
+  },
+  {
+   "situs": "bengkulu",
+   "kanal": "dni",
+   "tahun": 2024,
+   "slot_asli": 24783,
+   "rata[t,t+9]": 0.065,
+   "rata[t-5,t+4]": 0.065,
+   "rata[t-9,t]": 0.064,
+   "menit t": 0.063,
+   "menit t-1": 0.063,
+   "menit t+9": 0.063
+  },
+  {
+   "situs": "bengkulu",
+   "kanal": "dni",
+   "tahun": 2025,
+   "slot_asli": 22825,
+   "rata[t,t+9]": 0.916,
+   "rata[t-5,t+4]": 0.286,
+   "rata[t-9,t]": 0.249,
+   "menit t": 0.287,
+   "menit t-1": 0.276,
+   "menit t+9": 0.287
+  },
+  {
+   "situs": "jambi",
+   "kanal": "dhi",
+   "tahun": 2022,
+   "slot_asli": 24758,
+   "rata[t,t+9]": 0.812,
+   "rata[t-5,t+4]": 0.068,
+   "rata[t-9,t]": 0.039,
+   "menit t": 0.07,
+   "menit t-1": 0.06,
+   "menit t+9": 0.07
+  },
+  {
+   "situs": "jambi",
+   "kanal": "dhi",
+   "tahun": 2023,
+   "slot_asli": 24724,
+   "rata[t,t+9]": 0.887,
+   "rata[t-5,t+4]": 0.067,
+   "rata[t-9,t]": 0.041,
+   "menit t": 0.068,
+   "menit t-1": 0.058,
+   "menit t+9": 0.068
+  },
+  {
+   "situs": "jambi",
+   "kanal": "dhi",
+   "tahun": 2024,
+   "slot_asli": 24804,
+   "rata[t,t+9]": 0.495,
+   "rata[t-5,t+4]": 0.058,
+   "rata[t-9,t]": 0.033,
+   "menit t": 0.062,
+   "menit t-1": 0.051,
+   "menit t+9": 0.062
+  },
+  {
+   "situs": "jambi",
+   "kanal": "dhi",
+   "tahun": 2025,
+   "slot_asli": 24746,
+   "rata[t,t+9]": 0.96,
+   "rata[t-5,t+4]": 0.077,
+   "rata[t-9,t]": 0.046,
+   "menit t": 0.083,
+   "menit t-1": 0.066,
+   "menit t+9": 0.081
+  },
+  {
+   "situs": "jambi",
+   "kanal": "dni",
+   "tahun": 2022,
+   "slot_asli": 22872,
+   "rata[t,t+9]": 0.772,
+   "rata[t-5,t+4]": 0.276,
+   "rata[t-9,t]": 0.247,
+   "menit t": 0.281,
+   "menit t-1": 0.27,
+   "menit t+9": 0.28
+  },
+  {
+   "situs": "jambi",
+   "kanal": "dni",
+   "tahun": 2023,
+   "slot_asli": 23613,
+   "rata[t,t+9]": 0.873,
+   "rata[t-5,t+4]": 0.297,
+   "rata[t-9,t]": 0.257,
+   "menit t": 0.296,
+   "menit t-1": 0.287,
+   "menit t+9": 0.296
+  },
+  {
+   "situs": "jambi",
+   "kanal": "dni",
+   "tahun": 2024,
+   "slot_asli": 24575,
+   "rata[t,t+9]": 0.465,
+   "rata[t-5,t+4]": 0.152,
+   "rata[t-9,t]": 0.139,
+   "menit t": 0.153,
+   "menit t-1": 0.15,
+   "menit t+9": 0.153
+  },
+  {
+   "situs": "jambi",
+   "kanal": "dni",
+   "tahun": 2025,
+   "slot_asli": 23389,
+   "rata[t,t+9]": 0.886,
+   "rata[t-5,t+4]": 0.341,
+   "rata[t-9,t]": 0.303,
+   "menit t": 0.345,
+   "menit t-1": 0.332,
+   "menit t+9": 0.342
+  },
+  {
+   "situs": "jogja",
+   "kanal": "dhi",
+   "tahun": 2022,
+   "slot_asli": 23551,
+   "rata[t,t+9]": 0.18,
+   "rata[t-5,t+4]": 0.065,
+   "rata[t-9,t]": 0.044,
+   "menit t": 0.071,
+   "menit t-1": 0.062,
+   "menit t+9": 0.078
+  },
+  {
+   "situs": "jogja",
+   "kanal": "dhi",
+   "tahun": 2023,
+   "slot_asli": 23327,
+   "rata[t,t+9]": 0.211,
+   "rata[t-5,t+4]": 0.067,
+   "rata[t-9,t]": 0.039,
+   "menit t": 0.069,
+   "menit t-1": 0.061,
+   "menit t+9": 0.064
+  },
+  {
+   "situs": "jogja",
+   "kanal": "dhi",
+   "tahun": 2024,
+   "slot_asli": 23421,
+   "rata[t,t+9]": 0.225,
+   "rata[t-5,t+4]": 0.09,
+   "rata[t-9,t]": 0.055,
+   "menit t": 0.091,
+   "menit t-1": 0.08,
+   "menit t+9": 0.081
+  },
+  {
+   "situs": "jogja",
+   "kanal": "dhi",
+   "tahun": 2025,
+   "slot_asli": 23195,
+   "rata[t,t+9]": 0.218,
+   "rata[t-5,t+4]": 0.077,
+   "rata[t-9,t]": 0.045,
+   "menit t": 0.078,
+   "menit t-1": 0.069,
+   "menit t+9": 0.075
+  },
+  {
+   "situs": "jogja",
+   "kanal": "dni",
+   "tahun": 2022,
+   "slot_asli": 18643,
+   "rata[t,t+9]": 0.447,
+   "rata[t-5,t+4]": 0.391,
+   "rata[t-9,t]": 0.362,
+   "menit t": 0.425,
+   "menit t-1": 0.407,
+   "menit t+9": 0.422
+  },
+  {
+   "situs": "jogja",
+   "kanal": "dni",
+   "tahun": 2023,
+   "slot_asli": 16511,
+   "rata[t,t+9]": 0.331,
+   "rata[t-5,t+4]": 0.272,
+   "rata[t-9,t]": 0.246,
+   "menit t": 0.29,
+   "menit t-1": 0.29,
+   "menit t+9": 0.292
+  },
+  {
+   "situs": "jogja",
+   "kanal": "dni",
+   "tahun": 2024,
+   "slot_asli": 16480,
+   "rata[t,t+9]": 0.353,
+   "rata[t-5,t+4]": 0.302,
+   "rata[t-9,t]": 0.278,
+   "menit t": 0.319,
+   "menit t-1": 0.318,
+   "menit t+9": 0.319
+  },
+  {
+   "situs": "jogja",
+   "kanal": "dni",
+   "tahun": 2025,
+   "slot_asli": 16388,
+   "rata[t,t+9]": 0.403,
+   "rata[t-5,t+4]": 0.356,
+   "rata[t-9,t]": 0.328,
+   "menit t": 0.374,
+   "menit t-1": 0.373,
+   "menit t+9": 0.375
+  },
+  {
+   "situs": "kalbar",
+   "kanal": "dhi",
+   "tahun": 2022,
+   "slot_asli": 14363,
+   "rata[t,t+9]": 0.091,
+   "rata[t-5,t+4]": 0.831,
+   "rata[t-9,t]": 0.103,
+   "menit t": 0.326,
+   "menit t-1": 0.333,
+   "menit t+9": 0.052
+  },
+  {
+   "situs": "kalbar",
+   "kanal": "dhi",
+   "tahun": 2023,
+   "slot_asli": 23433,
+   "rata[t,t+9]": 0.158,
+   "rata[t-5,t+4]": 0.626,
+   "rata[t-9,t]": 0.097,
+   "menit t": 0.276,
+   "menit t-1": 0.271,
+   "menit t+9": 0.07
+  },
+  {
+   "situs": "kalbar",
+   "kanal": "dhi",
+   "tahun": 2024,
+   "slot_asli": 22996,
+   "rata[t,t+9]": 0.133,
+   "rata[t-5,t+4]": 0.788,
+   "rata[t-9,t]": 0.099,
+   "menit t": 0.292,
+   "menit t-1": 0.292,
+   "menit t+9": 0.059
+  },
+  {
+   "situs": "kalbar",
+   "kanal": "dhi",
+   "tahun": 2025,
+   "slot_asli": 24703,
+   "rata[t,t+9]": 0.762,
+   "rata[t-5,t+4]": 0.081,
+   "rata[t-9,t]": 0.046,
+   "menit t": 0.084,
+   "menit t-1": 0.066,
+   "menit t+9": 0.078
+  },
+  {
+   "situs": "kalbar",
+   "kanal": "dni",
+   "tahun": 2022,
+   "slot_asli": 14778,
+   "rata[t,t+9]": 0.316,
+   "rata[t-5,t+4]": 0.907,
+   "rata[t-9,t]": 0.317,
+   "menit t": 0.353,
+   "menit t-1": 0.349,
+   "menit t+9": 0.283
+  },
+  {
+   "situs": "kalbar",
+   "kanal": "dni",
+   "tahun": 2023,
+   "slot_asli": 16367,
+   "rata[t,t+9]": 0.278,
+   "rata[t-5,t+4]": 0.429,
+   "rata[t-9,t]": 0.248,
+   "menit t": 0.275,
+   "menit t-1": 0.27,
+   "menit t+9": 0.246
+  },
+  {
+   "situs": "kalbar",
+   "kanal": "dni",
+   "tahun": 2024,
+   "slot_asli": 15692,
+   "rata[t,t+9]": 0.331,
+   "rata[t-5,t+4]": 0.568,
+   "rata[t-9,t]": 0.311,
+   "menit t": 0.332,
+   "menit t-1": 0.334,
+   "menit t+9": 0.299
+  },
+  {
+   "situs": "kalbar",
+   "kanal": "dni",
+   "tahun": 2025,
+   "slot_asli": 23130,
+   "rata[t,t+9]": 0.857,
+   "rata[t-5,t+4]": 0.268,
+   "rata[t-9,t]": 0.235,
+   "menit t": 0.27,
+   "menit t-1": 0.259,
+   "menit t+9": 0.267
+  },
+  {
+   "situs": "semarang",
+   "kanal": "dhi",
+   "tahun": 2022,
+   "slot_asli": 24453,
+   "rata[t,t+9]": 0.136,
+   "rata[t-5,t+4]": 0.125,
+   "rata[t-9,t]": 0.078,
+   "menit t": 0.124,
+   "menit t-1": 0.11,
+   "menit t+9": 0.096
+  },
+  {
+   "situs": "semarang",
+   "kanal": "dhi",
+   "tahun": 2023,
+   "slot_asli": 24269,
+   "rata[t,t+9]": 0.143,
+   "rata[t-5,t+4]": 0.138,
+   "rata[t-9,t]": 0.083,
+   "menit t": 0.14,
+   "menit t-1": 0.126,
+   "menit t+9": 0.099
+  },
+  {
+   "situs": "semarang",
+   "kanal": "dhi",
+   "tahun": 2024,
+   "slot_asli": 24159,
+   "rata[t,t+9]": 0.402,
+   "rata[t-5,t+4]": 0.132,
+   "rata[t-9,t]": 0.077,
+   "menit t": 0.134,
+   "menit t-1": 0.115,
+   "menit t+9": 0.117
+  },
+  {
+   "situs": "semarang",
+   "kanal": "dhi",
+   "tahun": 2025,
+   "slot_asli": 23821,
+   "rata[t,t+9]": 0.294,
+   "rata[t-5,t+4]": 0.094,
+   "rata[t-9,t]": 0.052,
+   "menit t": 0.1,
+   "menit t-1": 0.082,
+   "menit t+9": 0.089
+  },
+  {
+   "situs": "semarang",
+   "kanal": "dni",
+   "tahun": 2022,
+   "slot_asli": 21092,
+   "rata[t,t+9]": 0.089,
+   "rata[t-5,t+4]": 0.056,
+   "rata[t-9,t]": 0.045,
+   "menit t": 0.064,
+   "menit t-1": 0.052,
+   "menit t+9": 0.061
+  },
+  {
+   "situs": "semarang",
+   "kanal": "dni",
+   "tahun": 2023,
+   "slot_asli": 17740,
+   "rata[t,t+9]": 0.084,
+   "rata[t-5,t+4]": 0.047,
+   "rata[t-9,t]": 0.032,
+   "menit t": 0.049,
+   "menit t-1": 0.046,
+   "menit t+9": 0.045
+  },
+  {
+   "situs": "semarang",
+   "kanal": "dni",
+   "tahun": 2024,
+   "slot_asli": 18451,
+   "rata[t,t+9]": 0.003,
+   "rata[t-5,t+4]": 0.003,
+   "rata[t-9,t]": 0.003,
+   "menit t": 0.004,
+   "menit t-1": 0.003,
+   "menit t+9": 0.003
+  },
+  {
+   "situs": "semarang",
+   "kanal": "dni",
+   "tahun": 2025,
+   "slot_asli": 17831,
+   "rata[t,t+9]": 0.004,
+   "rata[t-5,t+4]": 0.004,
+   "rata[t-9,t]": 0.003,
+   "menit t": 0.003,
+   "menit t-1": 0.004,
+   "menit t+9": 0.003
+  }
+ ]
+}
